@@ -1,7 +1,50 @@
 {
- "atualizadoEm": "2026-11-28T01:41:20.906Z",
+ "atualizadoEm": "2026-11-28T17:33:33.140Z",
  "aviso": "Títulos e links de notícias públicas; o conteúdo pertence a cada veículo.",
  "itens": [
+  {
+   "id": "0aba047be359",
+   "titulo": "Abin propõe estratégia nacional de criptografia pós-quântica com metas para 2029 e 2035",
+   "fonte": "sentidohorario.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSTlYUlRfM1hpV19iVmljOV81TmlRT0hTRzBOUlNIUkRwb19zdHpJVkVNdV9sSjczUGdoTUN3RDB1Z3VxLUltWk9oVXV5Z0hkOEdfQjZYa2sweHA5bzJlRFdGVUx0OWVKN2ZoWmFrT1dBajRaWjFzdHZJYkZ4VEdDc1hyMkFPZXhncHpzZFNjeVctZU80dzBGZ3VVTjM1REY2cmZtNGw4NVZkeGJOWFl3Rzd5RFpqY2twRWc?oc=5",
+   "data": "2026-11-28T11:10:27.000Z",
+   "temas": [
+    "quantica",
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Abin propõe estratégia nacional de criptografia pós-quântica com metas para 2029 e 2035 sentidohorario.com.br",
+   "coletadoEm": "2026-11-28T17:33:00.516Z"
+  },
+  {
+   "id": "df5b805bbac3",
+   "titulo": "Abin propõe estratégia para proteger sistemas brasileiros de ameaças da computação quântica",
+   "fonte": "Revista Oeste",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLWswclVoMkZNcXdBS0VCank3V2dJMVp1R09UMlFmdHdvdDVLa1ZReHB4cGJta3pTbkZycWhWSktPdjA3dFIzN3VUTk82WnJOaDd4U1hndjhQTGd6OXpKVGJxNFlTMEY0YkEwZkt3VXBySUpITVdTTWpKQ0ZBZm1SSzUwX3Y4ZnplRFVFNFFiT0tPOUdETjJnN19GWWtIXzBnamJZblZoaUxQUHdvakVLeWtGWlJIMmlRNmcyeHQzX2NQRUlOM1p3?oc=5",
+   "data": "2026-11-28T09:25:46.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Abin propõe estratégia para proteger sistemas brasileiros de ameaças da computação quântica Revista Oeste",
+   "coletadoEm": "2026-11-28T17:33:00.516Z"
+  },
+  {
+   "id": "8dc228e23f22",
+   "titulo": "Abin apresenta estratégia para proteção contra computação quântica",
+   "fonte": "Poder360",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcUNTMXctaTV5TWFWbGhPQ2VMX3g0U20tN05FMk1lcW9ON1FSMTNZY01HRnJ4eWtSMGlMc3g0TUtiUHlLRUhvbTQ5aEVtZVgzTFMyTmtLZ2ZMNEFER3ZJODRQajZIbnZKSWl5RllZYS1nU2NBX3ZFSmh5cS1RVFNEOTFXRWRsMUdvVnNkOHB1Wkhsa21abzBBZTNyWWJWbEw3NDBjWVhwRTM2Zw?oc=5",
+   "data": "2026-11-28T08:51:48.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Abin apresenta estratégia para proteção contra computação quântica Poder360",
+   "coletadoEm": "2026-11-28T17:33:00.515Z"
+  },
   {
    "id": "2bdd662e9059",
    "titulo": "Ethereum vai suar criptografia Keccak-256 para combater ameaça da computação quântica",
@@ -9,7 +52,8 @@
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWkJ2WHlrMktfS1JDT2cyMk14TExUVTI0bUl5NlhGaWtJWVQxbFNqTWpraktpS0c5TWxuXzFKeDgwVG9LeGhZTV9TTWd3ckVzVVFZTnRYWFEtdDJNdzlsX1Z5Y2FtNURxcUY5X1lVM1VJQUoxT1BEZnp4S3JiSDZ0WE1n?oc=5",
    "data": "2026-11-27T21:00:02.000Z",
    "temas": [
-    "quantica"
+    "quantica",
+    "financeiro"
    ],
    "orgs": [],
    "edital": false,
@@ -186,6 +230,20 @@
    "coletadoEm": "2026-11-26T19:00:03.401Z"
   },
   {
+   "id": "f72770cdf211",
+   "titulo": "União Europeia propõe legislação para tecnologias quânticas",
+   "fonte": "IT Insight",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcjRoRks2eGE4dG5odEkwVnhMdEtkdXZCSl85aXdxVVViQkdzdmI3dU1Ed2JEWWs4Tl9GNjNxdnZBLUg5QTZnbHJUSUthdUdMZVc0WXA4aFVlSUVvREJsMWJMUEE4UW5OSzg0RmpYbVUyX2dxNGc5TUpWa3g0MEE1eVFpZ3R0NnRqMFRTbk5uYTczQm1l?oc=5",
+   "data": "2026-11-26T13:32:40.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "União Europeia propõe legislação para tecnologias quânticas IT Insight",
+   "coletadoEm": "2026-11-28T17:33:02.399Z"
+  },
+  {
    "id": "8c95b4f486a7",
    "titulo": "BYD reforça investimentos em tecnologia com lançamento do Denza Bao 3",
    "fonte": "93 Notícias",
@@ -240,6 +298,20 @@
    "edital": false,
    "resumo": "Ethereum recomenda Keccak-256 para segurança pós-quântica Webitcoin",
    "coletadoEm": "2026-11-26T19:00:01.508Z"
+  },
+  {
+   "id": "7eb8b466d620",
+   "titulo": "Governo lança edital de R$ 120 milhões e traça estratégias para expansão da pesquisa clínica",
+   "fonte": "Futuro da Saúde",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHRrTTM5UmVtb2o0MXlTUC1iRzNFdW14VGtiWlY5LVVTeC03UnFjOEJSeTVBUm8xVG9fR2xVRjVBOHNxV0hDRFhlMzgwT09kYThJSmgzbklIWlhHTVo0eGIxbE9kTXNxOEd4UjZEdFJzQmRMbG42dzZ6Y190OVNIVGE0bU1MNGhJYzNwdnp3VENzZ1NwM2IwN0dnSG5tQ2poTkE?oc=5",
+   "data": "2026-11-26T01:47:41.000Z",
+   "temas": [
+    "edital"
+   ],
+   "orgs": [],
+   "edital": true,
+   "resumo": "Governo lança edital de R$ 120 milhões e traça estratégias para expansão da pesquisa clínica Futuro da Saúde",
+   "coletadoEm": "2026-11-28T17:33:23.044Z"
   },
   {
    "id": "6ee83c65e8a2",
@@ -2701,6 +2773,20 @@
    "coletadoEm": "2026-11-24T20:10:18.032Z"
   },
   {
+   "id": "b295edbe3fdc",
+   "titulo": "Com o tema “O futuro é coletivo”, Semana de Inovação 2026 está com inscrições abertas",
+   "fonte": "IFPE",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR1d1U0Y1M0FKWk05Q0dvZmpfd0xPdm5KSy1DZmN1emd5aUtkMkFkTmJKNjAyM3c5aWZuMU95OWFHOWExV3BNckRtLWI5YzJXVjg2VGhoR0hWWTBMS3BsckZUQU8tTUtDTE5JYXJvYTY2aVhjeUxkR1lYRlNsbGJfZW4wU3NEQzN4YkhEMV82YVh5bERhUWhCaE8tQzNKY1I5RzFwSFFyU3d2UHcyZXdLRVItN1J5Q1JHc1ZZ?oc=5",
+   "data": "2026-11-17T08:00:00.000Z",
+   "temas": [
+    "edital"
+   ],
+   "orgs": [],
+   "edital": true,
+   "resumo": "Com o tema “O futuro é coletivo”, Semana de Inovação 2026 está com inscrições abertas IFPE",
+   "coletadoEm": "2026-11-28T17:33:21.111Z"
+  },
+  {
    "id": "d5a187d74c1d",
    "titulo": "Além de atrair investimentos, o Vietnã precisa dominar a pesquisa e o desenvolvimento na indústria de semicondutores.",
    "fonte": "Vietnam.vn",
@@ -2853,7 +2939,8 @@
    "temas": [
     "quantica",
     "saude",
-    "ciquanta"
+    "ciquanta",
+    "energia"
    ],
    "orgs": [],
    "edital": false,

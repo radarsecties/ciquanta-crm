@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-28T01:41:20.907Z",
+ "atualizadoEm": "2026-11-28T17:33:33.142Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
   {
@@ -41,6 +41,16 @@
    "prazo": "",
    "fonte": "Google Notícias",
    "coletadoEm": "2026-11-28T01:41:11.605Z"
+  },
+  {
+   "id": "ed-7eb8b466d620",
+   "titulo": "Governo lança edital de R$ 120 milhões e traça estratégias para expansão da pesquisa clínica",
+   "orgao": "Futuro da Saúde",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHRrTTM5UmVtb2o0MXlTUC1iRzNFdW14VGtiWlY5LVVTeC03UnFjOEJSeTVBUm8xVG9fR2xVRjVBOHNxV0hDRFhlMzgwT09kYThJSmgzbklIWlhHTVo0eGIxbE9kTXNxOEd4UjZEdFJzQmRMbG42dzZ6Y190OVNIVGE0bU1MNGhJYzNwdnp3VENzZ1NwM2IwN0dnSG5tQ2poTkE?oc=5",
+   "publicado": "2026-11-26T01:47:41.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-11-28T17:33:23.044Z"
   },
   {
    "id": "ed-702d262262eb",
@@ -221,6 +231,16 @@
    "prazo": "",
    "fonte": "Google Notícias",
    "coletadoEm": "2026-11-25T02:47:43.096Z"
+  },
+  {
+   "id": "ed-b295edbe3fdc",
+   "titulo": "Com o tema “O futuro é coletivo”, Semana de Inovação 2026 está com inscrições abertas",
+   "orgao": "IFPE",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR1d1U0Y1M0FKWk05Q0dvZmpfd0xPdm5KSy1DZmN1emd5aUtkMkFkTmJKNjAyM3c5aWZuMU95OWFHOWExV3BNckRtLWI5YzJXVjg2VGhoR0hWWTBMS3BsckZUQU8tTUtDTE5JYXJvYTY2aVhjeUxkR1lYRlNsbGJfZW4wU3NEQzN4YkhEMV82YVh5bERhUWhCaE8tQzNKY1I5RzFwSFFyU3d2UHcyZXdLRVItN1J5Q1JHc1ZZ?oc=5",
+   "publicado": "2026-11-17T08:00:00.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-11-28T17:33:21.110Z"
   },
   {
    "id": "ed-be8a08359b46",

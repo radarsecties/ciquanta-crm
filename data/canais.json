@@ -2012,7 +2012,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://pt.linkedin.com/company/boschbrasil"
+   "linkedin": "https://pt.linkedin.com/company/boschbrasil",
+   "buscaWebEm": "2026-11-28T17:33:34.847Z"
   },
   "ref-magazine-luiza": {
    "verificadoEm": "2026-11-28T01:41:21.394Z",
@@ -2021,7 +2022,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-11-28T17:33:34.963Z"
   },
   "ref-volkswagen-do-brasil": {
    "verificadoEm": "2026-11-18T01:20:24.512Z",
@@ -2039,7 +2041,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-11-28T17:33:35.048Z"
   },
   "ref-porto-de-suape": {
    "verificadoEm": "2026-11-18T01:20:25.496Z",
@@ -2056,7 +2059,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-11-28T17:33:35.218Z"
   },
   "ref-embraer": {
    "verificadoEm": "2026-11-18T01:20:29.311Z",
@@ -2139,7 +2143,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "04601397000128",
-   "linkedin": "https://www.linkedin.com/company/brisanettelecom"
+   "linkedin": "https://www.linkedin.com/company/brisanettelecom",
+   "buscaWebEm": "2026-11-28T17:33:35.398Z"
   },
   "ref-ericsson-brasil": {
    "verificadoEm": "2026-11-28T01:41:22.127Z",
@@ -2148,7 +2153,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-11-28T17:33:35.651Z"
   },
   "ref-tim-brasil": {
    "verificadoEm": "2026-11-18T01:20:44.570Z",
@@ -2194,7 +2200,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/nokia"
+   "linkedin": "https://www.linkedin.com/company/nokia",
+   "buscaWebEm": "2026-11-28T17:33:35.735Z"
   },
   "ref-huawei-do-brasil": {
    "verificadoEm": "2026-11-18T01:20:56.164Z",
@@ -2202,7 +2209,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-11-28T17:33:35.821Z"
   },
   "ref-iti-instituto-nacional-de-tecnologia-da-": {
    "verificadoEm": "2026-11-18T01:20:58.840Z",
@@ -2287,7 +2295,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "71208516000174",
-   "linkedin": "https://br.linkedin.com/company/algar-oficial"
+   "linkedin": "https://br.linkedin.com/company/algar-oficial",
+   "buscaWebEm": "2026-11-28T17:33:35.306Z"
   },
   "ref-amazon-web-services-brasil": {
    "verificadoEm": "2026-11-18T01:21:09.247Z",
@@ -3653,7 +3662,22 @@
    "emails": [],
    "status": "ok",
    "buscaWebEm": "2026-11-28T01:41:50.130Z"
+  },
+  "ref-atech": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-11-28T17:33:35.133Z"
+  },
+  "ref-v-tal": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-11-28T17:33:35.481Z"
+  },
+  "ref-furukawa-electric-latam": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-11-28T17:33:35.568Z"
   }
  },
- "atualizadoEm": "2026-11-28T01:41:50.263Z"
+ "atualizadoEm": "2026-11-28T17:33:35.903Z"
 }
