@@ -1,7 +1,36 @@
 {
- "atualizadoEm": "2026-11-28T17:33:33.140Z",
+ "atualizadoEm": "2026-11-29T17:51:46.861Z",
  "aviso": "Títulos e links de notícias públicas; o conteúdo pertence a cada veículo.",
  "itens": [
+  {
+   "id": "f47723b455d2",
+   "titulo": "Dominar a tecnologia e aumentar o valor criado pelos vietnamitas em projetos de investimento*",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONFd2b0J4dTQ0eGN1MWdsQldYRS1BNXlJZW96M3VjS0dZeldDeXJQUkdjR2w5TVlhTEJtdklDLVc4Zmh3bG1DcWxpclJVUTQ5VnhLWGFOeG1yRXhTNENZbmlfakcwRHBLN0FMY1lXd1RkYlMxQW5UTmo3WnNXQk0xTlYtN3hGNUMyY3hJbVdsY3pLWTQ4Uk04ZW1nTHJma2swVVFEYlFKVDZsdnJV?oc=5",
+   "data": "2026-11-29T10:39:30.000Z",
+   "temas": [
+    "pdi"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Dominar a tecnologia e aumentar o valor criado pelos vietnamitas em projetos de investimento* Vietnam.vn",
+   "coletadoEm": "2026-11-29T17:51:34.012Z"
+  },
+  {
+   "id": "22bcecf4b757",
+   "titulo": "‘Em 2029, computação quântica já pode ter escala comercial’, diz presidente da IBM América Latina",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTkNJTWNFUF9xak1WX0x5bW5ubGtmbENvQU9tb1pTUGU2YWg5a3FvZ2RSSHBnQnJtQ3IyR3UwamVrYklYTVI5R2UxeEE2dEVabWYxR01nc1dRWWNQNnZjLVdiMGJsZmZmd1A0M0N5N3NwTk5OamZrYmd6ZlRQUXRZZlFHWmRXS0NrUi1xRlJjaVZuWGd3V21DLXR3ejRLejRPU0NROG5WdGx2c0I1cTFBU2s0YkVhaXplQ2RydDhJc09WaVA0a2ZxR2Zoa3ZKbUtVby1JWTVYTXFUVGRtUzF2Sjl6dGJrYTVPaWk3QlNMUGNwZTjSAYICQVVfeXFMTzFWdHR6X1hTNEF6bzVYUFVXWXUtV0VqNmZrNWxHRjU5eFFKSEhfOFFxdUZXNEtBMTN0eU05aGduVFJRU0o5d3pJV1JwSEp2TV9OVjhKOVN2SzJndU5XRFRZTDlMSUdzTjg1QnBBQ1pTWnBFeHNBanNsZUFrRy1yZk9pZVVVUzBmc2dfeEtBSFd6RFRRekxzNmVPQUFjd2FlUk1DM3BxeTdjWkllTjVvNWpyTGJSdTZfaXl4YlRUemZKeEMzeElTcTJfLXkwMHgyelJoS1laLVhiRnpuc0lLR3IwaWlQX2FfTGVUdTRSX1ZCSldpR3Q3UFk1TFpkQmpLbWZB?oc=5",
+   "data": "2026-11-29T07:00:00.000Z",
+   "temas": [
+    "quantica",
+    "saude"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "‘Em 2029, computação quântica já pode ter escala comercial’, diz presidente da IBM América Latina O GLOBO",
+   "coletadoEm": "2026-11-29T17:51:15.382Z"
+  },
   {
    "id": "0aba047be359",
    "titulo": "Abin propõe estratégia nacional de criptografia pós-quântica com metas para 2029 e 2035",
@@ -146,7 +175,8 @@
    "temas": [
     "quantica",
     "financeiro",
-    "saude"
+    "saude",
+    "energia"
    ],
    "orgs": [],
    "edital": false,
@@ -242,6 +272,20 @@
    "edital": false,
    "resumo": "União Europeia propõe legislação para tecnologias quânticas IT Insight",
    "coletadoEm": "2026-11-28T17:33:02.399Z"
+  },
+  {
+   "id": "0aea30c83fe4",
+   "titulo": "Bruxelas propõe legislação para tecnologia quântica",
+   "fonte": "IT Insight",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcjRoRks2eGE4dG5odEkwVnhMdEtkdXZCSl85aXdxVVViQkdzdmI3dU1Ed2JEWWs4Tl9GNjNxdnZBLUg5QTZnbHJUSUthdUdMZVc0WXA4aFVlSUVvREJsMWJMUEE4UW5OSzg0RmpYbVUyX2dxNGc5TUpWa3g0MEE1eVFpZ3R0NnRqMFRTbk5uYTczQm1l?oc=5",
+   "data": "2026-11-26T13:32:40.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Bruxelas propõe legislação para tecnologia quântica IT Insight",
+   "coletadoEm": "2026-11-29T17:51:17.309Z"
   },
   {
    "id": "8c95b4f486a7",
@@ -472,6 +516,20 @@
    "edital": false,
    "resumo": "UE anuncia plano de fundo de €50 bilhões para IA e computação quântica O Cafezinho",
    "coletadoEm": "2026-11-25T19:15:46.604Z"
+  },
+  {
+   "id": "ff019668e130",
+   "titulo": "UE propõe fundo de tecnologia de €50 bilhões e Lei Quântica em meio a riscos para as criptomoedas",
+   "fonte": "CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV0lJRUp2MW45QmhiYkUyNVQ0anZzYlhKYmpjYmZ2cDItXy1YcnpIc015T1Y2SVVsSHVoSTRNOGFpOTN6VFNVRmkxaE1aTUZvUDRsR25TcElkZG1CeXUtdGMwVlZHeUtTMk9MQlA4RkdYTnNYd2pINUYzUjR4NmR2LXhEVG4xN1lWN0RSUWpJZWpQTkk?oc=5",
+   "data": "2026-11-25T16:27:21.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "UE propõe fundo de tecnologia de €50 bilhões e Lei Quântica em meio a riscos para as criptomoedas CoinMarketCap",
+   "coletadoEm": "2026-11-29T17:51:15.383Z"
   },
   {
    "id": "b238d76bbb77",
@@ -737,7 +795,8 @@
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaGJ4WlluaHNKTVA2Q2JDWTFPRlZWQU1MaEhZS3N6d1ZzbEpPUUlOZk1WakdvX0hnM1NmNjBoS1NMMUdQNmlmWGcwRVYxZGFoZkdGQ2dpcHJ6VGY4MndUck4xZWdTVnJWRmlScy1uTTRkSkJCeXptM0JCaFgzLU1OSlphLVh1NTkzWDFLUUt3RnBlSEROMWdFYy04NTQzWWpOd2NNN095TmRxRXo2YmJUcEhLVDk3NXExN3FCdVJkbmphaUU?oc=5",
    "data": "2026-11-25T11:17:00.000Z",
    "temas": [
-    "financeiro"
+    "financeiro",
+    "quantica"
    ],
    "orgs": [],
    "edital": false,
@@ -1351,7 +1410,8 @@
     "quantica",
     "seguranca",
     "saude",
-    "financeiro"
+    "financeiro",
+    "energia"
    ],
    "orgs": [],
    "edital": false,
@@ -4665,7 +4725,8 @@
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZWduSFBESjhiM2FmNUlpOU56RGRjb2RjUVV1MmRZZDZoRWhvc01oV2xoTTI3My1jN0xqZVdfTmpvUDBrWkY4bFozRXkwbkt3bTFMNkFyanFhUFZDWDRvdDZkY2dnWmZzVzBiVHRSTFcxT1JFVGRkcUxGNGRlVG5WeTBTSlpoX0VTbmRBTG55bzdlY1lsU2owV2l0VnlibDlfQkttcUdMdWNxOTBKV2s3OFF6ZjR5QmVoakN0NU9iaDc?oc=5",
    "data": "2026-11-07T08:00:00.000Z",
    "temas": [
-    "saude"
+    "saude",
+    "energia"
    ],
    "orgs": [],
    "edital": false,

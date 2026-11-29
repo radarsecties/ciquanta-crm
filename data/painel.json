@@ -1,21 +1,21 @@
 {
- "coletadoEm": "2026-11-28T17:33:00.162Z",
+ "coletadoEm": "2026-11-29T17:51:14.994Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-11-28T14:32",
-  "total": 89,
-  "pessoas": 80,
+  "atualizado": "2026-11-29T14:51",
+  "total": 90,
+  "pessoas": 81,
   "instituicoes": 9,
   "ufs": 14,
   "cidades": 36,
-  "fora": 0.5617977528089888,
+  "fora": 0.5555555555555556,
   "porUf": [
    {
     "uf": "PB",
-    "pessoas": 36,
+    "pessoas": 37,
     "insts": 3,
-    "total": 39
+    "total": 40
    },
    {
     "uf": "SP",
@@ -99,7 +99,7 @@
   "regioes": [
    {
     "r": "Nordeste",
-    "n": 57
+    "n": 58
    },
    {
     "r": "Sudeste",
@@ -243,9 +243,14 @@
     "dia": "2026-11-28",
     "n": 1,
     "acum": 89
+   },
+   {
+    "dia": "2026-11-29",
+    "n": 1,
+    "acum": 90
    }
   ],
-  "cad7": 16,
+  "cad7": 14,
   "prev": 120,
   "rec": 329,
   "img": 0.8770491803278688,
@@ -362,7 +367,7 @@
   ],
   "exp": [
    19,
-   30,
+   31,
    27
   ],
   "atuantesUf": [
@@ -402,22 +407,22 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 64,
+    "n": 65,
     "b": 8
    },
    {
     "r": "IA e computação quântica",
-    "n": 59,
+    "n": 60,
     "b": 8
    },
    {
     "r": "Algoritmos e software quântico",
-    "n": 58,
+    "n": 59,
     "b": 8
    },
    {
     "r": "Otimização",
-    "n": 43,
+    "n": 44,
     "b": 8
    },
    {
@@ -437,7 +442,7 @@
    },
    {
     "r": "Hardware e qubits supercondutores",
-    "n": 23,
+    "n": 24,
     "b": 2
    },
    {
@@ -454,7 +459,7 @@
   "categorias": [
    {
     "r": "Estudante de graduação",
-    "n": 17
+    "n": 18
    },
    {
     "r": "Empreendedor(a)",
@@ -626,6 +631,15 @@
    "dia": "2026-11-28",
    "cadastros": 89,
    "pessoas": 80,
+   "instituicoes": 9,
+   "ufs": 14,
+   "previstos": 120,
+   "recebidos": 329
+  },
+  {
+   "dia": "2026-11-29",
+   "cadastros": 90,
+   "pessoas": 81,
    "instituicoes": 9,
    "ufs": 14,
    "previstos": 120,
