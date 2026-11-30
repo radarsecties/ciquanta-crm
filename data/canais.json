@@ -858,7 +858,7 @@
    "linkedin": "https://www.linkedin.com/company/saomartinho"
   },
   "ref-re-green": {
-   "verificadoEm": "2026-11-27T18:59:46.610Z",
+   "verificadoEm": "2026-11-30T22:36:12.965Z",
    "versao": 2,
    "status": "erro",
    "erro": "fetch failed",
@@ -876,7 +876,7 @@
    "buscaWebEm": "2026-11-19T18:18:28.787Z"
   },
   "ref-moss": {
-   "verificadoEm": "2026-11-27T18:59:40.553Z",
+   "verificadoEm": "2026-11-30T22:36:07.369Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
@@ -1044,14 +1044,14 @@
    "linkedin": "https://br.linkedin.com/company/energisa"
   },
   "ref-equatorial": {
-   "verificadoEm": "2026-11-27T18:59:41.280Z",
+   "verificadoEm": "2026-11-30T22:36:07.652Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-11-27T19:00:08.637Z"
+   "buscaWebEm": "2026-11-30T22:36:34.927Z"
   },
   "ref-energisa-paraiba": {
    "verificadoEm": "2026-11-17T18:35:52.921Z",
@@ -1172,14 +1172,14 @@
    "buscaWebEm": "2026-11-26T01:57:38.295Z"
   },
   "ref-auren-energia": {
-   "verificadoEm": "2026-11-27T18:59:40.669Z",
+   "verificadoEm": "2026-11-30T22:36:07.019Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-11-27T19:00:08.737Z"
+   "buscaWebEm": "2026-11-30T22:36:35.145Z"
   },
   "ref-casa-dos-ventos": {
    "verificadoEm": "2026-11-17T18:36:17.669Z",
@@ -1190,14 +1190,14 @@
    "linkedin": "http://linkedin.com/company/casa-dos-ventos-energias-renov-veis"
   },
   "ref-petrobras": {
-   "verificadoEm": "2026-11-27T18:59:41.424Z",
+   "verificadoEm": "2026-11-30T22:36:08.089Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-11-27T19:00:08.579Z"
+   "buscaWebEm": "2026-11-30T22:36:34.839Z"
   },
   "ref-isa-energia-brasil": {
    "verificadoEm": "2026-11-17T18:36:20.599Z",
@@ -1242,24 +1242,24 @@
    "buscaWebEm": "2026-11-20T00:56:21.057Z"
   },
   "ref-taesa": {
-   "verificadoEm": "2026-11-27T19:00:06.756Z",
+   "verificadoEm": "2026-11-30T22:36:32.721Z",
    "versao": 2,
    "status": "erro",
    "erro": "fetch failed",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-11-27T19:00:08.707Z"
+   "buscaWebEm": "2026-11-30T22:36:35.071Z"
   },
   "ref-prio": {
-   "verificadoEm": "2026-11-27T18:59:40.813Z",
+   "verificadoEm": "2026-11-30T22:36:07.159Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-11-27T19:00:08.773Z"
+   "buscaWebEm": "2026-11-30T22:36:35.222Z"
   },
   "ref-totalenergies-brasil": {
    "verificadoEm": "2026-11-17T18:36:35.772Z",
@@ -1271,14 +1271,14 @@
    "buscaWebEm": "2026-11-20T00:56:21.150Z"
   },
   "ref-acelen": {
-   "verificadoEm": "2026-11-27T18:59:40.949Z",
+   "verificadoEm": "2026-11-30T22:36:07.308Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-11-27T19:00:08.802Z"
+   "buscaWebEm": "2026-11-30T22:36:35.303Z"
   },
   "ref-repsol-sinopec-brasil": {
    "verificadoEm": "2026-11-17T18:36:38.460Z",
@@ -1299,14 +1299,14 @@
    "buscaWebEm": "2026-11-26T19:00:38.139Z"
   },
   "ref-ibp-instituto-brasileiro-de-petroleo-e-g": {
-   "verificadoEm": "2026-11-27T18:59:41.153Z",
+   "verificadoEm": "2026-11-30T22:36:07.487Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-11-27T19:00:08.842Z"
+   "buscaWebEm": "2026-11-30T22:36:35.383Z"
   },
   "ref-edp-brasil": {
    "verificadoEm": "2026-11-17T18:36:45.779Z",
@@ -1333,14 +1333,14 @@
    "buscaWebEm": "2026-11-26T19:00:37.773Z"
   },
   "ref-gerdau": {
-   "verificadoEm": "2026-11-27T18:59:41.461Z",
+   "verificadoEm": "2026-11-30T22:36:08.098Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-11-27T19:00:08.876Z"
+   "buscaWebEm": "2026-11-30T22:36:35.459Z"
   },
   "ref-vibra-energia": {
    "verificadoEm": "2026-11-17T18:36:50.249Z",
@@ -1375,7 +1375,7 @@
    "buscaWebEm": "2026-11-20T00:56:21.334Z"
   },
   "ref-nexa-resources": {
-   "verificadoEm": "2026-11-27T18:59:41.008Z",
+   "verificadoEm": "2026-11-30T22:36:07.353Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
@@ -1513,14 +1513,14 @@
    "buscaWebEm": "2026-11-20T17:49:54.168Z"
   },
   "ref-weg": {
-   "verificadoEm": "2026-11-27T18:59:41.326Z",
+   "verificadoEm": "2026-11-30T22:36:07.637Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-11-27T19:00:08.672Z"
+   "buscaWebEm": "2026-11-30T22:36:34.999Z"
   },
   "ref-usiminas": {
    "verificadoEm": "2026-11-17T18:37:11.058Z",
@@ -1550,17 +1550,17 @@
    "buscaWebEm": "2026-11-27T01:56:50.554Z"
   },
   "ref-ambev": {
-   "verificadoEm": "2026-11-27T18:59:41.421Z",
+   "verificadoEm": "2026-11-30T22:36:08.240Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-11-27T19:00:08.914Z"
+   "buscaWebEm": "2026-11-30T22:36:35.526Z"
   },
   "ref-alpargatas": {
-   "verificadoEm": "2026-11-27T18:59:41.569Z",
+   "verificadoEm": "2026-11-30T22:36:08.046Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
@@ -2323,7 +2323,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "53113791000122",
-   "linkedin": "https://www.linkedin.com/company/totvs"
+   "linkedin": "https://www.linkedin.com/company/totvs",
+   "buscaWebEm": "2026-11-30T22:36:35.590Z"
   },
   "ref-stefanini": {
    "verificadoEm": "2026-11-18T01:21:15.582Z",
@@ -3692,7 +3693,12 @@
    "emails": [],
    "status": "ok",
    "buscaWebEm": "2026-11-29T17:52:17.312Z"
+  },
+  "ref-sidia": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-11-30T22:36:35.660Z"
   }
  },
- "atualizadoEm": "2026-11-29T17:52:17.372Z"
+ "atualizadoEm": "2026-11-30T22:36:35.724Z"
 }
