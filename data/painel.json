@@ -1,9 +1,9 @@
 {
- "coletadoEm": "2026-11-30T22:35:34.260Z",
+ "coletadoEm": "2026-12-01T08:44:58.934Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-11-30T19:35",
+  "atualizado": "2026-12-01T05:44",
   "total": 95,
   "pessoas": 86,
   "instituicoes": 9,
@@ -253,32 +253,19 @@
     "dia": "2026-11-30",
     "n": 3,
     "acum": 95
+   },
+   {
+    "dia": "2026-12-01",
+    "n": 0,
+    "acum": 95
    }
   ],
-  "cad7": 16,
-  "prev": 120,
+  "cad7": 11,
+  "prev": 81,
   "rec": 329,
   "img": 0.8770491803278688,
   "not": 0.7049180327868853,
   "sessoes": [
-   {
-    "data": "2026-11-30",
-    "hora": "09:00",
-    "conf": 0,
-    "pend": 5
-   },
-   {
-    "data": "2026-11-30",
-    "hora": "14:00",
-    "conf": 0,
-    "pend": 19
-   },
-   {
-    "data": "2026-11-30",
-    "hora": "15:30",
-    "conf": 0,
-    "pend": 15
-   },
    {
     "data": "2026-12-01",
     "hora": "14:00",
@@ -657,6 +644,15 @@
    "instituicoes": 9,
    "ufs": 14,
    "previstos": 120,
+   "recebidos": 329
+  },
+  {
+   "dia": "2026-12-01",
+   "cadastros": 95,
+   "pessoas": 86,
+   "instituicoes": 9,
+   "ufs": 14,
+   "previstos": 81,
    "recebidos": 329
   }
  ]

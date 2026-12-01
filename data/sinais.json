@@ -1,7 +1,80 @@
 {
- "atualizadoEm": "2026-11-30T22:36:06.791Z",
+ "atualizadoEm": "2026-12-01T08:45:31.273Z",
  "aviso": "Títulos e links de notícias públicas; o conteúdo pertence a cada veículo.",
  "itens": [
+  {
+   "id": "ecb96e2937be",
+   "titulo": "Instituto Serrapilheira abre chamada para colaborações entre cientistas, jornalistas e estudantes",
+   "fonte": "Agência FAPESP",
+   "link": "https://agencia.fapesp.br/instituto-serrapilheira-abre-chamada-para-colaboracoes-entre-cientistas-jornalistas-e-estudantes/59721",
+   "data": "2026-12-01T08:45:31.213Z",
+   "temas": [
+    "edital"
+   ],
+   "orgs": [],
+   "edital": true,
+   "resumo": "Iniciativa destinará R$ 300 mil a 12 projetos inéditos de grantees e alunos de programas da instituição",
+   "coletadoEm": "2026-12-01T08:45:31.213Z"
+  },
+  {
+   "id": "e426fa4e8a99",
+   "titulo": "Anthropic relata avanço em criptografia pós-quântica, sem efeito imediato",
+   "fonte": "Jornal Diário do Povo",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa2xDeVQwX01tRG9qUURiNWtzTElUQXZwMU0xRkhuUjdCOGx3YkRCcmZXWUN6U1hMN2c0RXY2WlhSb0ktZjN1WDduZzhKWG5nMHhWMXcwdzllNGE3bkplakM4VmxCdU8zeDBWYWYyQWItaGxBaEJQNHNZSFIwajRjRnRMaU5lREI1Z0RwRTBYdUNSaE9EQXl5d1ZCWTJGZWhSZVdMWEdXRXJSWWVxNGNPdjZ6aw?oc=5",
+   "data": "2026-12-01T05:33:00.000Z",
+   "temas": [
+    "seguranca",
+    "energia"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Anthropic relata avanço em criptografia pós-quântica, sem efeito imediato Jornal Diário do Povo",
+   "coletadoEm": "2026-12-01T08:45:06.555Z"
+  },
+  {
+   "id": "4c95bfdcae51",
+   "titulo": "'Pós-quântica': Anthropic relata avanços em criptografia em meio a temores sobre riscos aos dados",
+   "fonte": "O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQjNrWHNGY2NPejdzVkJUWjBLeDBVRVBHLUlpTHZfOUpyUjI5bDhYendGdFZ0eFduaFV6eGtPMC1qcFRHUXhuSm9VVDdET2tPSGxvSlRlS1hXXzRQd2ZiUkhJeVp0aDJOSXlMNWN3cnZpRUkwWXJoUmdRSG1RMkl1azVGVEY0Sll6Qm4wdmlObGpkVFkxVnhiY09SaFl0N1M3QVpLdXVndWUxRERSWXZLSzltNzgwakJqV3V3NkJMMXl4a090azV4amI2RU9QYi1IT0NpODlPTlJRbG4tYU5xbGpMaUxubndrLWhjcVRuM2pzSTZ2eHhn0gGGAkFVX3lxTFBSV2Z2OUtMaUlSdlFYTF9mTmZHMzhkLVBmbnpwQmlIYmNodGxHQV8xUGR5aEVVT0lJdUpXcHFHVi1pODFpaVRSME84TFlETHVLMDJPaDZwSmNob2NTMjllTzVvbjlWSkVaZkZPRlhYSzFENjNEQmllUXNxZy1yOGVfQ3RNZk1GZnZDRURwMEpCYzZ2eFh3MUxvNDdTSzJQc3hGNFdVeDF3UVMySEt6RjRMMDE3cEFuU2xXY1lOdVR2MmZBX3I3cmJYT1o1OGFJelprT3VRSHhvV3NyN2h5ajVDRmNPdFFmdndPdWp1QzVSTnprNklDZG0zNk1EbmhrdTFFZ1ViaEE?oc=5",
+   "data": "2026-12-01T03:55:25.000Z",
+   "temas": [
+    "quantica",
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "'Pós-quântica': Anthropic relata avanços em criptografia em meio a temores sobre riscos aos dados O GLOBO",
+   "coletadoEm": "2026-12-01T08:44:59.248Z"
+  },
+  {
+   "id": "3b113b8515ce",
+   "titulo": "Anthropic revela método teórico que poderia ameaçar criptografia pós-quântica",
+   "fonte": "Diário de São Paulo",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUNiVGVRN0oxaDd4RjlvbjI2a2RKNzc0a3ZjVjVDQVlCT1RiRjdCczM1WDRXc1czMWtESHVrcDJ3SVQxWGJrMFh0MzljSXdPVlI5Mzl2VHlXN2xJbEl3eE9kMUFvLTlEbkdSR3BpZGJGWjdNQjFBUVJYUFZTY3J4bm4yb3luNlZDRFpQZNIBkgFBVV95cUxNVWk1T1RVd01qNzE4anN6dzNsWHlFTmtuNTB4N2ZycFVoZ0RyUFdUSXJEdVYyVnB1VU16clQ0VzhnX1VVQU1LSDJOQ3BoWTZyMW5OOUFCeldSaTU1RFFXelBpZHN2T3VIdGc5VGdBbm44ZGQ5MFA3a3ZIMUZqdy0xd1Nucmh1eEZ2TTFOUTRqVEVVQQ?oc=5",
+   "data": "2026-11-30T23:41:00.000Z",
+   "temas": [
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Anthropic revela método teórico que poderia ameaçar criptografia pós-quântica Diário de São Paulo",
+   "coletadoEm": "2026-12-01T08:45:06.555Z"
+  },
+  {
+   "id": "98dbd859221b",
+   "titulo": "USP Inaugura o primeiro Laboratório Didático em Ciências e Tecnologias Quânticas para seus alunos de…",
+   "fonte": "Portal SCDN - Porque a informação não para!",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ1pVTWRLR1ZfQklKRklpMkg1d0Nfd3F1WmhNWWZ4VnNiNk8xZ3RRd25CdkQxX0F3dWhtVTVYRU1iLU43bjhNTGJBZGxRNjRMdll5UU51OVpzTXJXei1Ca1F3bHE0Tjc5aTRUMHZFWWY3SkNnQ2dhWDNhX2NCdGw5ejN5dGprbERZaDVEbExhYXRHQWUzM2kzLWJWdXJhRHp3WUZsbGlncWxZYkJNbUdNUmJ3OFJDckhFLUFsT09UaFVpVnJiNHJleXNvQmY?oc=5",
+   "data": "2026-11-30T22:14:33.000Z",
+   "temas": [
+    "quantica",
+    "saude"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "USP Inaugura o primeiro Laboratório Didático em Ciências e Tecnologias Quânticas para seus alunos de… Portal SCDN - Porque a informação não para!",
+   "coletadoEm": "2026-12-01T08:45:01.088Z"
+  },
   {
    "id": "766c4daf2240",
    "titulo": "Bitcoin: Localhost Research propõe NAEST pós-quântico",
@@ -146,6 +219,21 @@
    "coletadoEm": "2026-11-30T22:35:42.072Z"
   },
   {
+   "id": "865611c703b0",
+   "titulo": "Anthropic planeja anúncio sobre segurança de criptografia pós-quântica",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUQtNXJuUTdaT09ya1BYY2FVSWxELU9lZTNLVHpzbFJ1eVhMZnNWaTN1VmZPQXl4T0hHcXpFYTdadnA2dUlBTUpQUE8zZVNlYUZ5dkU5NkQzdUM4YkRxTlVXRHpiMWZhVk5ZQ3FYUXBEVm9wdGItLWlvdlFNR3ZnSGxRaS1RSUtoeVFRMWNqUERFdmt3VVlyM05oSVZJSDNMQmhLVV8yN1M0VnRCdm5jSERQTG5ob0ZiaE9EX0RjT3ZWVHBw?oc=5",
+   "data": "2026-11-30T17:24:04.000Z",
+   "temas": [
+    "seguranca",
+    "financeiro"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Anthropic planeja anúncio sobre segurança de criptografia pós-quântica CNN Brasil",
+   "coletadoEm": "2026-12-01T08:45:06.555Z"
+  },
+  {
    "id": "7914d1447869",
    "titulo": "Anthropic planeja fazer anúncio sobre segurança de criptografia pós-quântica, dizem fontes Por Reuters",
    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
@@ -288,6 +376,20 @@
    "coletadoEm": "2026-11-30T22:35:42.072Z"
   },
   {
+   "id": "2540ca78cc8e",
+   "titulo": "Eliminar os obstáculos para incentivar as empresas a investir em inovação.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1ZmMy1RdTVpdHVsQTVoNi1JX3k1ZWo3OTVyZ2s5YVd1UlRScERNX1VDMTl5ZkFMb01GYmdKSkVBQ2s4VHRSdEFRSU04aDlOYmJxVDZLVW12RkUxQU1zRWRoRzRWZDVJRTVxR0p4Z1k0M0Nsb050OGFPVmctb2tPSDFxMm5OSHJmSEIwd2VTR3BUdw?oc=5",
+   "data": "2026-11-30T12:34:55.000Z",
+   "temas": [
+    "pdi"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Eliminar os obstáculos para incentivar as empresas a investir em inovação. Vietnam.vn",
+   "coletadoEm": "2026-12-01T08:45:17.769Z"
+  },
+  {
    "id": "8684f2be3cd1",
    "titulo": "Windows 11 27H2 prepara Secure Boot para criptografia pós-quântica",
    "fonte": "TecStudio",
@@ -316,6 +418,20 @@
    "coletadoEm": "2026-11-30T22:35:34.613Z"
   },
   {
+   "id": "e4eb931905ba",
+   "titulo": "Avra capta US$ 6 milhões em rodada seed para ampliar P&D em IA de crédito e antifraude",
+   "fonte": "Business Moment",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wRnNkU2pkQ2c0Zm01bWgyWnRuZTNKQXRDY2EyNDJzV0kxNEU3ekktNHRjUHNPSDNEZUhVRU0ybEs3WVZuVmlYOWJYbldhQUtpeDN3U0Z3YVlHcE5NWTFnSWp4MXVQWWE4LW5URlpqQlcxMTladGpBRnZB0gGCAUFVX3lxTE9Dc2NDaTA1VHJHcmhyQXdtZW5lanN6cENGdHpPTmd5dU4wYWhoLWlCYkF5UkRiTTh5UXltYk5tSjkzaGFTYjVJWHdfOTNUbWpyd2xmWHpLZkxvcjVhcDVXaF9fbVhwbm94bUQ1UU1ENmxwU3Q0OGxQX2NSZzdHUkNCa3c?oc=5",
+   "data": "2026-11-30T08:33:35.000Z",
+   "temas": [
+    "pdi"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Avra capta US$ 6 milhões em rodada seed para ampliar P&D em IA de crédito e antifraude Business Moment",
+   "coletadoEm": "2026-12-01T08:45:17.769Z"
+  },
+  {
    "id": "4af4d60b4335",
    "titulo": "A Riverlane, startup britânica de computação quântica apoiada pela Nvidia, foi avaliada em US$ 1,2 bilhão após uma rodada de captação de recursos",
    "fonte": "TradingView",
@@ -328,6 +444,20 @@
    "edital": false,
    "resumo": "A Riverlane, startup britânica de computação quântica apoiada pela Nvidia, foi avaliada em US$ 1,2 bilhão após uma rodada de captação de recursos TradingView",
    "coletadoEm": "2026-11-30T22:35:34.612Z"
+  },
+  {
+   "id": "6de6e9649525",
+   "titulo": "A UE propõe a Lei Quântica e um fundo tecnológico estratégico de 50 mil milhões de euros.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDlaRWM5UHNjSTRoVUM1bHZPdENxZGxISnBSVjBTSUhhRDVYdEQ1QUhUZGMtdEgxYjhiTFV3dmVUckFVcm9VV0pURzBsOTRRUDUzaWZaVGFDM1RrdlhseTR6Um1IcDVjeDA0d2dmNWJGS1hzdUhIcUxGb052RjdOUGRobkdnRlM2ZWhHdjRDNHA?oc=5",
+   "data": "2026-11-30T08:06:11.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "A UE propõe a Lei Quântica e um fundo tecnológico estratégico de 50 mil milhões de euros. Vietnam.vn",
+   "coletadoEm": "2026-12-01T08:45:01.088Z"
   },
   {
    "id": "f47723b455d2",
@@ -350,7 +480,8 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmdySFFfLWY4UG11MjloRDk3THNINXJCSjFpV29KencydC1zRXJ0UVBPTWpYUmZibmZTbFpfSklsNVpRVW5nWnBJb29tN1ZPZjBBVHM3eEh6ZTJiNW11NGxlaDFtajdtc2pzVTV6aDB2T2lsQ0lkWnppQmhPNklQbnQ4c2RCMFdCY3lqQg?oc=5",
    "data": "2026-11-29T09:40:11.000Z",
    "temas": [
-    "quantica"
+    "quantica",
+    "energia"
    ],
    "orgs": [],
    "edital": false,
@@ -423,7 +554,8 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcUNTMXctaTV5TWFWbGhPQ2VMX3g0U20tN05FMk1lcW9ON1FSMTNZY01HRnJ4eWtSMGlMc3g0TUtiUHlLRUhvbTQ5aEVtZVgzTFMyTmtLZ2ZMNEFER3ZJODRQajZIbnZKSWl5RllZYS1nU2NBX3ZFSmh5cS1RVFNEOTFXRWRsMUdvVnNkOHB1Wkhsa21abzBBZTNyWWJWbEw3NDBjWVhwRTM2Zw?oc=5",
    "data": "2026-11-28T08:51:48.000Z",
    "temas": [
-    "quantica"
+    "quantica",
+    "energia"
    ],
    "orgs": [],
    "edital": false,
@@ -443,6 +575,20 @@
    "edital": false,
    "resumo": "Cloudflare’s CEO Says Its Post-Quantum Encryption May Really Be “Post-AI Cryptography” TIKR.com",
    "coletadoEm": "2026-11-30T22:35:42.073Z"
+  },
+  {
+   "id": "e751de062232",
+   "titulo": "Banco de Inglaterra insta empresas a começar já a preparar a criptografia pós-quântica",
+   "fonte": "WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS3cxSzNBSF8zNUtyRFF5RzVVRTM5cnhuTExSMjRZWUhEQnZUd3lRbFYxdWZRZFBIdkx1YlFMRnM1X1hRblVCVGJPc1U2SDQ5aFJZTWw2RHpnYndDVDhsVllmQXhJcDFTTzFuUTlIUHJvZTBGeVNReVBNZTFTSDVhYUJZcWlPaG5rMW0wQmxrQzVyeGdVcVZ0OENjNnNvSllLY056QlVSdE9jY25JYWlVRUdrdXhCZWs2M01TY2RMNzZ6MFpjVV9GX2l6SnFJM3MwX0Qw?oc=5",
+   "data": "2026-11-27T23:53:25.000Z",
+   "temas": [
+    "financeiro"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Banco de Inglaterra insta empresas a começar já a preparar a criptografia pós-quântica WEEX",
+   "coletadoEm": "2026-12-01T08:45:08.414Z"
   },
   {
    "id": "2bdd662e9059",
@@ -3320,6 +3466,20 @@
    "coletadoEm": "2026-11-17T18:34:47.939Z"
   },
   {
+   "id": "3cfc06874253",
+   "titulo": "Cientistas dos EUA conseguem ler qubit em 780 nanossegundos com 99,2% de fidelidade",
+   "fonte": "CPG Click Petróleo e Gás",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY3B3Sjd1SU85bi1lN2Q0ZkxBMFM5bnRhaHNHd0w0V2dxRnB4eWF4cVQ1a0VnanJnNVp6M2xteGR1NjVOS3kwUUliOG11bUdGT29FRWtlQWRoUk11WFJ1RjF3eU5yYzhqUnN1ZVJ2Wnh1dUtXR2JxbE80eUIwUGZSWjZxbU9oTHl2Unp2eldPRUpwN0lHVUFTUjEwN0Z4WnpyZlNQSW5wR28yOFpkd2d6Sm4xVjhDLXI0dWh4Nnd3?oc=5",
+   "data": "2026-11-16T23:49:00.000Z",
+   "temas": [
+    "energia"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Cientistas dos EUA conseguem ler qubit em 780 nanossegundos com 99,2% de fidelidade CPG Click Petróleo e Gás",
+   "coletadoEm": "2026-12-01T08:45:12.250Z"
+  },
+  {
    "id": "abbe3467baf2",
    "titulo": "Computadores quânticos chegam à Paraíba e hélio raro define testes no Ciquanta",
    "fonte": "Movimento Econômico",
@@ -5163,6 +5323,20 @@
    "edital": false,
    "resumo": "Pesquisa da Sectigo revela que 78% dos líderes de TI preveem mudanças profundas na PKI para a era pós-quântica CryptoID",
    "coletadoEm": "2026-11-16T22:20:09.667Z"
+  },
+  {
+   "id": "09af0d185aee",
+   "titulo": "Computadores quânticos de R$ 80 milhões chegam ao Brasil",
+   "fonte": "O Cafezinho",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYy1KWTBNLUprUzctQVJXZC1MNVIxaS15V25zeHMtWDQ2NWlSVUZnTkNwRmZKclVTRXFmVkxFSnZqUjBZSmtaWWgxR05CdUJnZWc1MndmeExSeDZlNUpZcktJODNqSUgwaUgyVDJQM1IxVDZTMUZxUFBUcURoNjlsQV9qRXZiV2p3aDdJTkJIUloxRmlIbUdLS1ZB0gGfAUFVX3lxTFB6ejdvRVJkZkJCSjk4eUtiN0E2dmU0S0twMS1DQ1FlVHFoTlBhWHVscF91emRUMjJmdFFfbk1Fc1RLdWF5Z08wNkVQWHJHQURFOVZ0cE14VU44V0J3S2tyQXRUVktUczlEWEUwVU4zYnpWUTdLNThKUi1ZS21XYkhmdjg4Z2ZPX0lHMHdjaE1ybnYtUDF1S1pVU0ZJRzdBWQ?oc=5",
+   "data": "2026-11-08T08:00:00.000Z",
+   "temas": [
+    "saude"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Computadores quânticos de R$ 80 milhões chegam ao Brasil O Cafezinho",
+   "coletadoEm": "2026-12-01T08:45:10.353Z"
   },
   {
    "id": "adea8d1cb2cc",

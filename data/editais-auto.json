@@ -1,7 +1,17 @@
 {
- "atualizadoEm": "2026-11-30T22:36:06.793Z",
+ "atualizadoEm": "2026-12-01T08:45:31.275Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
+  {
+   "id": "ed-ecb96e2937be",
+   "titulo": "Instituto Serrapilheira abre chamada para colaborações entre cientistas, jornalistas e estudantes",
+   "orgao": "Agência FAPESP",
+   "link": "https://agencia.fapesp.br/instituto-serrapilheira-abre-chamada-para-colaboracoes-entre-cientistas-jornalistas-e-estudantes/59721",
+   "publicado": "2026-12-01T08:45:31.213Z",
+   "prazo": "",
+   "fonte": "Agência FAPESP",
+   "coletadoEm": "2026-12-01T08:45:31.213Z"
+  },
   {
    "id": "ed-326457d0316f",
    "titulo": "FAPESP e Cern lançam chamada para ampliar participação paulista no laboratório europeu",
