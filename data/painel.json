@@ -1,15 +1,15 @@
 {
- "coletadoEm": "2026-12-02T06:55:44.282Z",
+ "coletadoEm": "2026-12-02T15:19:32.208Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-02T03:55",
-  "total": 97,
-  "pessoas": 88,
+  "atualizado": "2026-12-02T12:19",
+  "total": 98,
+  "pessoas": 89,
   "instituicoes": 9,
   "ufs": 14,
   "cidades": 40,
-  "fora": 0.5567010309278351,
+  "fora": 0.5612244897959183,
   "porUf": [
    {
     "uf": "PB",
@@ -48,6 +48,12 @@
     "total": 3
    },
    {
+    "uf": "MG",
+    "pessoas": 3,
+    "insts": 0,
+    "total": 3
+   },
+   {
     "uf": "PR",
     "pessoas": 3,
     "insts": 0,
@@ -67,12 +73,6 @@
    },
    {
     "uf": "GO",
-    "pessoas": 2,
-    "insts": 0,
-    "total": 2
-   },
-   {
-    "uf": "MG",
     "pessoas": 2,
     "insts": 0,
     "total": 2
@@ -103,7 +103,7 @@
    },
    {
     "r": "Sudeste",
-    "n": 21
+    "n": 22
    },
    {
     "r": "Sul",
@@ -261,11 +261,11 @@
    },
    {
     "dia": "2026-12-02",
-    "n": 0,
-    "acum": 97
+    "n": 1,
+    "acum": 98
    }
   ],
-  "cad7": 13,
+  "cad7": 14,
   "prev": 58,
   "rec": 329,
   "img": 0.8770491803278688,
@@ -352,7 +352,7 @@
   ],
   "exp": [
    20,
-   35,
+   36,
    29
   ],
   "atuantesUf": [
@@ -392,22 +392,22 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 70,
+    "n": 71,
     "b": 8
    },
    {
     "r": "IA e computação quântica",
-    "n": 65,
+    "n": 66,
     "b": 8
    },
    {
     "r": "Algoritmos e software quântico",
-    "n": 62,
+    "n": 63,
     "b": 8
    },
    {
     "r": "Otimização",
-    "n": 47,
+    "n": 48,
     "b": 8
    },
    {
@@ -448,7 +448,7 @@
    },
    {
     "r": "Profissional da indústria",
-    "n": 17
+    "n": 18
    },
    {
     "r": "Empreendedor(a)",
@@ -650,8 +650,8 @@
   },
   {
    "dia": "2026-12-02",
-   "cadastros": 97,
-   "pessoas": 88,
+   "cadastros": 98,
+   "pessoas": 89,
    "instituicoes": 9,
    "ufs": 14,
    "previstos": 58,

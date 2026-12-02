@@ -3146,7 +3146,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/fiepb"
+   "linkedin": "https://www.linkedin.com/company/fiepb",
+   "buscaWebEm": "2026-12-02T15:20:07.152Z"
   },
   "ref-anpei": {
    "verificadoEm": "2026-11-18T18:05:42.553Z",
@@ -3202,7 +3203,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/abinee"
+   "linkedin": "https://www.linkedin.com/company/abinee",
+   "buscaWebEm": "2026-12-02T15:20:07.246Z"
   },
   "ref-anfavea": {
    "verificadoEm": "2026-11-18T18:05:47.673Z",
@@ -3251,7 +3253,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://pt.linkedin.com/company/confapbr"
+   "linkedin": "https://pt.linkedin.com/company/confapbr",
+   "buscaWebEm": "2026-12-02T15:20:07.326Z"
   },
   "ref-pasqal": {
    "verificadoEm": "2026-11-18T18:05:56.972Z",
@@ -3720,7 +3723,52 @@
    "emails": [],
    "status": "ok",
    "buscaWebEm": "2026-12-01T08:45:59.672Z"
+  },
+  "ref-consecti": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-02T15:20:07.401Z"
+  },
+  "ref-fapemig": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-02T15:20:07.476Z"
+  },
+  "ref-faperj": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-02T15:20:07.592Z"
+  },
+  "ref-facepe": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-02T15:20:07.666Z"
+  },
+  "ref-fapesb": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-02T15:20:07.739Z"
+  },
+  "ref-funcap": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-02T15:20:07.816Z"
+  },
+  "ref-fapern": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-02T15:20:07.896Z"
+  },
+  "ref-brazil-quantum": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-02T15:20:07.972Z"
+  },
+  "ref-quanby": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-02T15:20:08.044Z"
   }
  },
- "atualizadoEm": "2026-12-02T06:56:20.103Z"
+ "atualizadoEm": "2026-12-02T15:20:08.122Z"
 }

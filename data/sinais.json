@@ -1,7 +1,122 @@
 {
- "atualizadoEm": "2026-12-02T06:56:17.469Z",
+ "atualizadoEm": "2026-12-02T15:20:05.112Z",
  "aviso": "Títulos e links de notícias públicas; o conteúdo pertence a cada veículo.",
  "itens": [
+  {
+   "id": "9e91a9b4be2b",
+   "titulo": "Começa a construção de um complexo de P&D de quase 3,45 trilhões de VND em Hoa Lac.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOUl5LVQ4YXBMVkpTWWg5ZE9DX3lMNmhXdEt2eDI1ZDJIWURheEZBYUdpTTJNaUhld2FSTmJGMDYwTHdQVjdVcmpPUXZEVXR0SEdCY05uUDc0VC1waThOT2piUFJBVWxtYVE1WUhYVm5EZXo3WEl0LWstSGdoNlVRejU3SFlUd1hVQVE?oc=5",
+   "data": "2026-12-02T13:51:17.000Z",
+   "temas": [
+    "pdi"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Começa a construção de um complexo de P&D de quase 3,45 trilhões de VND em Hoa Lac. Vietnam.vn",
+   "coletadoEm": "2026-12-02T15:19:51.023Z"
+  },
+  {
+   "id": "8f5652967e1e",
+   "titulo": "Embrapii participa de eventos estratégicos de inovação em dezembro",
+   "fonte": "EMBRAPII",
+   "link": "https://embrapii.org.br/embrapii-participa-de-eventos-estrategicos-de-inovacao-em-dezembro/",
+   "data": "2026-12-02T11:42:44.000Z",
+   "temas": [
+    "pdi"
+   ],
+   "orgs": [
+    "ref-embrapii"
+   ],
+   "edital": false,
+   "resumo": "Em dezembro, a Embrapii estará presente em eventos que reúnem empresas, startups, pesquisadores, investidores e representantes do setor público em diferentes regiões do país. A programação contempla temas como desenvolvimento industrial, saúde, pesquisa aplicada, empreendedorismo",
+   "coletadoEm": "2026-12-02T15:20:02.820Z"
+  },
+  {
+   "id": "4628a93d15a0",
+   "titulo": "Ao embarcar para os EUA, Lucas revela interesse de empresas em parcerias para computação quântica na PB",
+   "fonte": "Blog do Ninja",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN0VzSTh6SjBzbGRmbjJiY0JlRHEyaWo5ajVrUE5kMUh4QnYySGpUSmZDOC1nc2tBMzI2cC0tLWxPbG1GcC1fZTE2d0djM1l6UEUyM1o5bVI0SFg0dW9qQnpFVnIwX2ExWFFSYXBvcy1iVGRKR2JTWGV1eGdRaldFQTIwbEd2OVo2d1JDbzFCaURRRjZzTEhEVW95ZTR3UVd3cTQ3cjA4eFk0OEtCNzhkdUJTbkMxaE00ZmdZZkNBQzIyYUJ5UGw3U09ob3RIbHBzNDB2bDlGeUY?oc=5",
+   "data": "2026-12-02T11:14:20.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Ao embarcar para os EUA, Lucas revela interesse de empresas em parcerias para computação quântica na PB Blog do Ninja",
+   "coletadoEm": "2026-12-02T15:19:32.608Z"
+  },
+  {
+   "id": "46fc7f995f7a",
+   "titulo": "Computação quântica em 2026: a corrida pela correção de erros",
+   "fonte": "Engenharia é",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU0hobTc1WjdHQ2FUREp4RWNFR3Jpd1BkTy1SM0p1VF95RkQ5YnFRREV6enhkMXhJcmRnX1JGakVCempaZ3hjakZ1eXhsMk9Ta3RQb0NkZ2JjbHpwWGpMS0NwV0VSQ1ZUaU9KZEJNaEI5RUdGSzdGbUhOSG5qRGUzVXpDeHNxWXNESTJsOTNsRUJ4VlVDNmVQekVB?oc=5",
+   "data": "2026-12-02T11:13:00.000Z",
+   "temas": [
+    "quantica",
+    "energia"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Computação quântica em 2026: a corrida pela correção de erros Engenharia é",
+   "coletadoEm": "2026-12-02T15:19:32.607Z"
+  },
+  {
+   "id": "fd72975a7439",
+   "titulo": "Fireblocks afirma ter reduzido em 95% os custos computacionais do Bitcoin resistente à computação quântica",
+   "fonte": "cointelegraph.com.br",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWU13YUJEZmE3SUpFWGxBMmxMZTBJbmI0Qy05emFxNlFLUlJrNE5LdVZpOXVPRTJSYmJvVmJiQ3Naa0NuV3J0dlZjQ0JTbnFyRldlbW9HVEVGWVVTRUtUZ0tEaEVKZ3hsamRyQTVQdl8wd09VdllwaFdSTmp3VC1wRkMwQ1kxNU9Md1JhejhPMTJyTlJsN2MybEFSbE9WZl9S?oc=5",
+   "data": "2026-12-02T10:03:01.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Fireblocks afirma ter reduzido em 95% os custos computacionais do Bitcoin resistente à computação quântica cointelegraph.com.br",
+   "coletadoEm": "2026-12-02T15:19:32.607Z"
+  },
+  {
+   "id": "71f4977ea88c",
+   "titulo": "Coinbase e Bitget reagem à pesquisa quântica da Anthropic",
+   "fonte": "CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEhROVUwMmF2MklsdU1rZXd4bmhmVy1rdmxET1RPcks2bEU5M1JsaWhJamZVeGRxSTIyOGRBTkxjczZQTG5wWmJyaHdET05HdzJ0ZW9GNjNCcTZtMFFCcTJ3TWNseW1WVHdsaDMxREgyeEVSNjVsUVI2UUZlYkZQZGowTGliTEVhcUhWb3p4dW1tSlhZMkhReg?oc=5",
+   "data": "2026-12-02T08:23:03.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Coinbase e Bitget reagem à pesquisa quântica da Anthropic CoinMarketCap",
+   "coletadoEm": "2026-12-02T15:19:32.608Z"
+  },
+  {
+   "id": "6f306eb75af3",
+   "titulo": "USP inaugura laboratório quântico em São Carlos",
+   "fonte": "Jornal Primeira Página",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbU1xVk0yWlFobzVCZVA3U2xzNHliODZyVnlPQkpJZkE2ZUM0ZnFvc2RrblV1ZF84eldLeEtxdk92d0NJVWFrTktLSmlnOFJxRXlrSExaVkk0cThvSDhIVWxPTmI0NTN1bmk5NWdGa0xZaDM0d3E0blNMVkRIakxvSG9ZS2pvdlpnalVScnN4cDRqR28?oc=5",
+   "data": "2026-12-02T08:17:08.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "USP inaugura laboratório quântico em São Carlos Jornal Primeira Página",
+   "coletadoEm": "2026-12-02T15:19:34.422Z"
+  },
+  {
+   "id": "50c38b9d495c",
+   "titulo": "Hoje em cripto: disputa da Kalshi em Nova York, Bitcoin mais perto de ficar seguro contra a computação quântica",
+   "fonte": "Cointelegraph Brasil",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fSlFTMUNyeWpEdDFEbTFWX0VCZWU4ZTFJWVc1b0Z4X0xUbkljeUE4TTd4ZVE2LU82eHpRYk8tYy1WZ2QtbWJpVU1oRHVLT1hsWXozQnlzM09FZlZHVC1KeVpwcTJaZmt0bVpTSFhIWXU?oc=5",
+   "data": "2026-12-02T06:31:27.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Hoje em cripto: disputa da Kalshi em Nova York, Bitcoin mais perto de ficar seguro contra a computação quântica Cointelegraph Brasil",
+   "coletadoEm": "2026-12-02T15:19:32.608Z"
+  },
   {
    "id": "0217654503aa",
    "titulo": "Anthropic e o ataque à criptografia pós-quântica",
