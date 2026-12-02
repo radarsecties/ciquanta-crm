@@ -2747,7 +2747,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-02T06:56:19.311Z"
   },
   "ref-unicamp": {
    "verificadoEm": "2026-11-18T18:04:57.889Z",
@@ -2817,7 +2818,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-02T06:56:19.385Z"
   },
   "ref-ufba": {
    "verificadoEm": "2026-11-25T19:16:41.511Z",
@@ -2833,7 +2835,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-02T06:56:19.457Z"
   },
   "ref-ufc": {
    "verificadoEm": "2026-11-18T18:05:04.373Z",
@@ -2890,7 +2893,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/abdi"
+   "linkedin": "https://www.linkedin.com/company/abdi",
+   "buscaWebEm": "2026-12-02T06:56:19.721Z"
   },
   "ref-cnpq": {
    "verificadoEm": "2026-11-18T18:05:06.715Z",
@@ -2898,7 +2902,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-02T06:56:19.524Z"
   },
   "ref-finep": {
    "verificadoEm": "2026-11-18T18:05:09.942Z",
@@ -2946,7 +2951,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-02T06:56:19.587Z"
   },
   "ref-ministerio-das-comunicacoes": {
    "verificadoEm": "2026-11-18T18:05:15.226Z",
@@ -2965,7 +2971,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/mincomunicacoes"
+   "linkedin": "https://www.linkedin.com/company/mincomunicacoes",
+   "buscaWebEm": "2026-12-02T06:56:19.846Z"
   },
   "ref-ministerio-da-saude": {
    "verificadoEm": "2026-11-18T18:05:15.433Z",
@@ -2984,7 +2991,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://linkedin.com/company/ministeriodasaude"
+   "linkedin": "https://linkedin.com/company/ministeriodasaude",
+   "buscaWebEm": "2026-12-02T06:56:19.780Z"
   },
   "ref-mdic": {
    "verificadoEm": "2026-11-18T18:05:20.529Z",
@@ -3007,7 +3015,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-02T06:56:19.650Z"
   },
   "ref-aneel": {
    "verificadoEm": "2026-11-18T18:05:22.940Z",
@@ -3040,7 +3049,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-02T06:56:19.981Z"
   },
   "ref-suframa": {
    "verificadoEm": "2026-11-18T18:05:29.234Z",
@@ -3087,7 +3097,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-02T06:56:19.911Z"
   },
   "ref-banco-mundial": {
    "verificadoEm": "2026-11-18T18:05:31.779Z",
@@ -3111,7 +3122,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-02T06:56:20.039Z"
   },
   "ref-anp": {
    "verificadoEm": "2026-11-18T18:05:33.620Z",
@@ -3710,5 +3722,5 @@
    "buscaWebEm": "2026-12-01T08:45:59.672Z"
   }
  },
- "atualizadoEm": "2026-12-01T08:45:59.732Z"
+ "atualizadoEm": "2026-12-02T06:56:20.103Z"
 }
