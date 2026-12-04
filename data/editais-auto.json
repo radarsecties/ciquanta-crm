@@ -1,7 +1,17 @@
 {
- "atualizadoEm": "2026-12-03T19:59:38.978Z",
+ "atualizadoEm": "2026-12-04T17:58:43.608Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
+  {
+   "id": "ed-dcaf7585cc14",
+   "titulo": "Chamada investe R$ 150 milhões em pesquisas sobre vulnerabilidades decorrentes de eventos climáticos extremos; inscrições até 01/02",
+   "orgao": "GOV.BR",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSGJMMmR5bFlQa1N1ZnhFc2loZ205Ty1qM1NUb3c1YlBvU2lRUmx4Q2tIWENpNVdpVjZFblpMcVNmaTM5X3RnNnFzR2xZWkR2el9UN2kzY0hrSGxpLUlTX2I1VG56WGkxMEp0UGpFcWdLcE9qeWY1SHoxeXN3dmYzQUswYlh2VEFIUjNnWXQ3dy1EOXRnZGwtM3JhTGVfSXUxc0xwLWtDYUxjR0NqVUVMbHVnS3lkRHpOLU5OSzI3UGRrdl80ZDRfdXhZZmJGWGZvUGlEdkJDVkdveUlBeUhBcG1aZXBzRHhWZmEwTHpLU0FvZXBtQkZpS2JURVZ3dU1WbmJVOEpuSWUxRFF6QUlWNEZaWE5TOFRRQTNZdzhNVEJPc1EtcGZ1NQ?oc=5",
+   "publicado": "2026-12-04T14:33:56.000Z",
+   "prazo": "2027-02-01",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-04T17:58:33.100Z"
+  },
   {
    "id": "ed-849e0880682a",
    "titulo": "MAI/DAI - CNPq/Embrapii: chamada de mestrado e doutorado acadêmico para inovação tem inscrições abertas até 12/02",
@@ -11,6 +21,26 @@
    "prazo": "2027-02-12",
    "fonte": "Google Notícias",
    "coletadoEm": "2026-12-03T11:37:16.631Z"
+  },
+  {
+   "id": "ed-601c270755e5",
+   "titulo": "Goiás lança edital de R$ 2 milhões para startups de inteligência artificial",
+   "orgao": "Diário da Manhã",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNjFNMk5HbjByMVJNdFkxR0hpOGZ2SThXci1nNzVQa1lUbng2ZjlQdHBjZWkyOXhnczJyNzNvTThVMndRMTFhOFdPQlVybTlQV0xCaU9FZDB4b2VSVHZlaUM5cjNEbExlSFRRSnlJWGZDRnRELVRlWldWZkhqejlZOUpMWFRZdFBEMms2Nm85RkJtQ3NzcTExYkxyNkhuT1dkUVlNdk1BTnhpMl9K?oc=5",
+   "publicado": "2026-12-02T14:07:00.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-04T17:58:33.101Z"
+  },
+  {
+   "id": "ed-639af8104184",
+   "titulo": "Neoenergia aporta R$ 55 milhões em fundo para startups e abre chamada para cleantechs",
+   "orgao": "Startupi",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYzlnM0lra2VON2xFZzZwZEhDaHg2TTFiemFtZDNHMWRzeVNlTkp4enA3M2hHemY1LVBxM3hKTVM2MWFsVjZpeGNKQTl1X2NDblRwbnBWUEhWYndPSFhhc1Zza09LOTdPZkd0S3ZjMEJXOWIzSGlrQms5Nlh2ZnJPTlYzQ3Y5M0F4NlVN?oc=5",
+   "publicado": "2026-12-02T07:30:00.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-04T17:58:33.101Z"
   },
   {
    "id": "ed-6d30ec7ff3d7",
