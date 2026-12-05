@@ -1,15 +1,15 @@
 {
- "coletadoEm": "2026-12-05T01:23:32.409Z",
+ "coletadoEm": "2026-12-05T17:59:14.818Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-04T22:23",
-  "total": 111,
-  "pessoas": 102,
+  "atualizado": "2026-12-05T14:59",
+  "total": 112,
+  "pessoas": 103,
   "instituicoes": 9,
-  "ufs": 15,
-  "cidades": 43,
-  "fora": 0.5585585585585585,
+  "ufs": 16,
+  "cidades": 44,
+  "fora": 0.5625,
   "porUf": [
    {
     "uf": "PB",
@@ -100,6 +100,12 @@
     "pessoas": 1,
     "insts": 0,
     "total": 1
+   },
+   {
+    "uf": "SC",
+    "pessoas": 1,
+    "insts": 0,
+    "total": 1
    }
   ],
   "regioes": [
@@ -113,7 +119,7 @@
    },
    {
     "r": "Sul",
-    "n": 6
+    "n": 7
    },
    {
     "r": "Norte",
@@ -277,28 +283,21 @@
    },
    {
     "dia": "2026-12-04",
-    "n": 6,
-    "acum": 111
+    "n": 7,
+    "acum": 112
+   },
+   {
+    "dia": "2026-12-05",
+    "n": 0,
+    "acum": 112
    }
   ],
   "cad7": 23,
-  "prev": 22,
+  "prev": 18,
   "rec": 329,
   "img": 0.8770491803278688,
   "not": 0.7049180327868853,
   "sessoes": [
-   {
-    "data": "2026-12-04",
-    "hora": "14:00",
-    "conf": 0,
-    "pend": 1
-   },
-   {
-    "data": "2026-12-04",
-    "hora": "15:30",
-    "conf": 0,
-    "pend": 3
-   },
    {
     "data": "2026-12-08",
     "hora": "09:00",
@@ -344,7 +343,7 @@
   ],
   "exp": [
    21,
-   44,
+   45,
    32
   ],
   "atuantesUf": [
@@ -384,17 +383,17 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 82,
+    "n": 83,
     "b": 8
    },
    {
     "r": "IA e computação quântica",
-    "n": 74,
+    "n": 75,
     "b": 8
    },
    {
     "r": "Algoritmos e software quântico",
-    "n": 71,
+    "n": 72,
     "b": 8
    },
    {
@@ -436,7 +435,7 @@
   "categorias": [
    {
     "r": "Estudante de graduação",
-    "n": 23
+    "n": 24
    },
    {
     "r": "Profissional da indústria",
@@ -669,11 +668,11 @@
   },
   {
    "dia": "2026-12-05",
-   "cadastros": 111,
-   "pessoas": 102,
+   "cadastros": 112,
+   "pessoas": 103,
    "instituicoes": 9,
-   "ufs": 15,
-   "previstos": 22,
+   "ufs": 16,
+   "previstos": 18,
    "recebidos": 329
   }
  ]
