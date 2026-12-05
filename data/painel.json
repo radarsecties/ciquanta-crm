@@ -1,21 +1,21 @@
 {
- "coletadoEm": "2026-12-04T17:58:07.139Z",
+ "coletadoEm": "2026-12-05T01:23:32.409Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-04T14:58",
-  "total": 108,
-  "pessoas": 99,
+  "atualizado": "2026-12-04T22:23",
+  "total": 111,
+  "pessoas": 102,
   "instituicoes": 9,
   "ufs": 15,
-  "cidades": 42,
-  "fora": 0.5740740740740741,
+  "cidades": 43,
+  "fora": 0.5585585585585585,
   "porUf": [
    {
     "uf": "PB",
-    "pessoas": 43,
+    "pessoas": 46,
     "insts": 3,
-    "total": 46
+    "total": 49
    },
    {
     "uf": "SP",
@@ -105,7 +105,7 @@
   "regioes": [
    {
     "r": "Nordeste",
-    "n": 68
+    "n": 71
    },
    {
     "r": "Sudeste",
@@ -277,11 +277,11 @@
    },
    {
     "dia": "2026-12-04",
-    "n": 3,
-    "acum": 108
+    "n": 6,
+    "acum": 111
    }
   ],
-  "cad7": 20,
+  "cad7": 23,
   "prev": 22,
   "rec": 329,
   "img": 0.8770491803278688,
@@ -343,8 +343,8 @@
    }
   ],
   "exp": [
-   20,
-   42,
+   21,
+   44,
    32
   ],
   "atuantesUf": [
@@ -357,15 +357,15 @@
     "n": 7
    },
    {
+    "r": "PB",
+    "n": 2
+   },
+   {
     "r": "DF",
     "n": 1
    },
    {
     "r": "MG",
-    "n": 1
-   },
-   {
-    "r": "PB",
     "n": 1
    },
    {
@@ -384,22 +384,22 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 79,
+    "n": 82,
     "b": 8
    },
    {
     "r": "IA e computação quântica",
-    "n": 72,
+    "n": 74,
     "b": 8
    },
    {
     "r": "Algoritmos e software quântico",
-    "n": 69,
+    "n": 71,
     "b": 8
    },
    {
     "r": "Otimização",
-    "n": 52,
+    "n": 53,
     "b": 8
    },
    {
@@ -409,12 +409,12 @@
    },
    {
     "r": "Criptografia pós-quântica",
-    "n": 38,
+    "n": 39,
     "b": 3
    },
    {
     "r": "Hardware e qubits supercondutores",
-    "n": 33,
+    "n": 35,
     "b": 2
    },
    {
@@ -440,7 +440,7 @@
    },
    {
     "r": "Profissional da indústria",
-    "n": 18
+    "n": 19
    },
    {
     "r": "Empreendedor(a)",
@@ -452,7 +452,7 @@
    },
    {
     "r": "Docente",
-    "n": 12
+    "n": 13
    },
    {
     "r": "Mestrando(a) ou doutorando(a)",
@@ -460,7 +460,7 @@
    },
    {
     "r": "Pós-doutorando(a)",
-    "n": 1
+    "n": 2
    }
   ],
   "escolaridade": [
@@ -662,6 +662,15 @@
    "dia": "2026-12-04",
    "cadastros": 108,
    "pessoas": 99,
+   "instituicoes": 9,
+   "ufs": 15,
+   "previstos": 22,
+   "recebidos": 329
+  },
+  {
+   "dia": "2026-12-05",
+   "cadastros": 111,
+   "pessoas": 102,
    "instituicoes": 9,
    "ufs": 15,
    "previstos": 22,

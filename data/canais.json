@@ -1339,7 +1339,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-05T01:24:09.263Z"
   },
   "ref-vibra-energia": {
    "verificadoEm": "2026-11-17T18:36:50.249Z",
@@ -1555,7 +1556,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-05T01:24:09.351Z"
   },
   "ref-alpargatas": {
    "verificadoEm": "2026-12-04T17:58:44.478Z",
@@ -1829,7 +1831,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-05T01:24:09.425Z"
   },
   "ref-latam-brasil": {
    "verificadoEm": "2026-11-18T01:20:08.627Z",
@@ -2019,7 +2022,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-05T01:24:09.509Z"
   },
   "ref-volkswagen-do-brasil": {
    "verificadoEm": "2026-11-18T01:20:24.512Z",
@@ -2037,7 +2041,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-05T01:24:09.595Z"
   },
   "ref-porto-de-suape": {
    "verificadoEm": "2026-11-18T01:20:25.496Z",
@@ -2054,7 +2059,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-05T01:24:09.667Z"
   },
   "ref-embraer": {
    "verificadoEm": "2026-11-18T01:20:29.311Z",
@@ -2147,7 +2153,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-05T01:24:09.742Z"
   },
   "ref-tim-brasil": {
    "verificadoEm": "2026-11-18T01:20:44.570Z",
@@ -2174,7 +2181,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-05T01:24:09.817Z"
   },
   "ref-nokia-brasil": {
    "verificadoEm": "2026-11-18T01:20:51.043Z",
@@ -3835,7 +3843,27 @@
    "emails": [],
    "status": "ok",
    "buscaWebEm": "2026-12-03T19:59:42.101Z"
+  },
+  "ref-inatel": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-05T01:24:09.896Z"
+  },
+  "ref-fundacao-certi": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-05T01:24:09.975Z"
+  },
+  "ref-coppe-ufrj": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-05T01:24:10.052Z"
+  },
+  "ref-ufrgs": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-05T01:24:10.124Z"
   }
  },
- "atualizadoEm": "2026-12-04T17:59:14.183Z"
+ "atualizadoEm": "2026-12-05T01:24:10.224Z"
 }
