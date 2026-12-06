@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-05T17:59:47.586Z",
+ "atualizadoEm": "2026-12-06T17:52:56.849Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
   {
@@ -11,6 +11,16 @@
    "prazo": "2027-02-01",
    "fonte": "Google Notícias",
    "coletadoEm": "2026-12-04T17:58:33.100Z"
+  },
+  {
+   "id": "ed-84b685d3ac8f",
+   "titulo": "Goiás lança edital de R$ 2 milhões para incubação de startups de inteligência artificial",
+   "orgao": "TI INSIDE Online",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ1pBNTFMcm55NnpPbDZoUy11ZFRVVUhacUhCVGVPSTV6Q09iYkNKQ09ma1RZSkVpM1pXZUh2eGNrMmg3ZFFSVlctWjhURVFZT0JrMmY2YUxpQ285YXAtS0JPYVR3V2ltNWpXRVdaQmdJWmJOclFkT0JXa1FKX0plZkdUSnZvLVdDNmZMLUZ6NDNrQlpmMUdVMVhwUVJPOVdkQldqT01KVFlPRlNLRE11a3JnNnZWUkVzeXNfQ1pJVVg?oc=5",
+   "publicado": "2026-12-03T22:11:24.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-06T17:52:46.075Z"
   },
   {
    "id": "ed-849e0880682a",
