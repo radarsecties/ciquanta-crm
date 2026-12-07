@@ -1,7 +1,27 @@
 {
- "atualizadoEm": "2026-12-06T17:52:56.849Z",
+ "atualizadoEm": "2026-12-07T22:52:25.096Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
+  {
+   "id": "ed-51badbe942ed",
+   "titulo": "FAPESP e Instituto Pasteur de Montevidéu lançam chamada para jovens pesquisadores",
+   "orgao": "Agência FAPESP",
+   "link": "https://agencia.fapesp.br/fapesp-e-instituto-pasteur-de-montevideu-lancam-chamada-para-jovens-pesquisadores/59760",
+   "publicado": "2026-12-07T22:52:24.979Z",
+   "prazo": "",
+   "fonte": "Agência FAPESP",
+   "coletadoEm": "2026-12-07T22:52:24.979Z"
+  },
+  {
+   "id": "ed-16411d2888fa",
+   "titulo": "MME e BNDES lançam edital de R$ 100 mi para climatização e eficiência energética de escolas públicas da Bacia do Rio Doce",
+   "orgao": "folha de mato grosso",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNLVhDcjh5QzBaU0VLTnpZOWZwTXNsSmFtLTRqcldxQ2tZUXdTOHpVRm5oWTl1dFVqdUF2cnhUQmRxM1NEYS0xbnRyaktnUXZzanhXZ2d1UTExeFdzVWUwRVhaVmE2TVhNMjg4VG16c3RlLTRJc2hqU2I0VWV3Z1UxS2lnWmJfMUVpQjRVQXpmQlBsX1FuelQ3ZGt2a1RiSmF2NG42X2ZlaXVBZS1IbF9nZDcwVGlzVjZsN3NETXV3M2poRmNYMm1WT2JYdW50cWlvSnp5eEFtQnhSR0dKM25qT1M1VTJMc2xxOElWWkd3SUp5OWhIR3c?oc=5",
+   "publicado": "2026-12-07T15:07:33.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-07T22:52:14.903Z"
+  },
   {
    "id": "ed-dcaf7585cc14",
    "titulo": "Chamada investe R$ 150 milhões em pesquisas sobre vulnerabilidades decorrentes de eventos climáticos extremos; inscrições até 01/02",
@@ -21,6 +41,16 @@
    "prazo": "",
    "fonte": "Google Notícias",
    "coletadoEm": "2026-12-06T17:52:46.075Z"
+  },
+  {
+   "id": "ed-d353a663af51",
+   "titulo": "FAPERJ lança edital de Pós-Doutorado Sênior 2026 com bolsas para pesquisadores experientes",
+   "orgao": "FAPERJ",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9BRGE4N2h1em9tcTI5TzBIdmp0Qm9sVDA1YzFrMUZWQTVCN0FTNUUwbnlKZnB4ekNlYmxXMVJnR2hiY3NIZGJXZ0t3?oc=5",
+   "publicado": "2026-12-03T21:01:11.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-07T22:52:14.903Z"
   },
   {
    "id": "ed-849e0880682a",
