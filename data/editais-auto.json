@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-07T22:52:25.096Z",
+ "atualizadoEm": "2026-12-08T06:16:44.633Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
   {
@@ -11,6 +11,16 @@
    "prazo": "",
    "fonte": "Agência FAPESP",
    "coletadoEm": "2026-12-07T22:52:24.979Z"
+  },
+  {
+   "id": "ed-16a3b145ee03",
+   "titulo": "Governo Federal e BNDES lançam edital de R$ 100 milhões para climatização e eficiência energética de escolas públicas da Bacia do Rio Doce",
+   "orgao": "www.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVm5zU2VIWGdremk2SHhNdzgxZmh5bzhqWFdkMXhUd244R0ZZUGVKek9yWm9WTXYwdEZJcEl5NldabmhwTlF6ckhKdXdGNUZxQUJUeXIzZURyMVRBckIzWFFfdHBaSFNad2FFVkozNWxEVW02TnZYLW9YYnpzMEhfRW1IY2xHbXNZRFVkTVVpNjY4WFZRYlV4YkJGTG9ucVIxTXkxWDdkZ010dGdtV21sVkJCZTdBZHE2Ujd5N0JEM3BIZVBCNE9hTXg2Q1NFY3FLV243Wll4TEFwTVpGNVlISm1oNlM5T0lnbzJIUVpyS2ZPTUVNWWZ2TGU3YTNORzZEOThJaE1RRUtnUUdFSDNoTVNpYjNXazZvdzR4a1NoSTRNVFU1NVg0ak5mSQ?oc=5",
+   "publicado": "2026-12-07T22:31:04.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-08T06:16:34.364Z"
   },
   {
    "id": "ed-16411d2888fa",

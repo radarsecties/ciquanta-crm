@@ -1339,7 +1339,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-08T06:16:46.432Z"
   },
   "ref-vibra-energia": {
    "verificadoEm": "2026-11-17T18:36:50.249Z",
@@ -1555,7 +1556,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-08T06:16:46.497Z"
   },
   "ref-alpargatas": {
    "verificadoEm": "2026-12-07T22:52:25.927Z",
@@ -1829,7 +1831,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-08T06:16:46.555Z"
   },
   "ref-latam-brasil": {
    "verificadoEm": "2026-11-18T01:20:08.627Z",
@@ -2019,7 +2022,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-08T06:16:46.611Z"
   },
   "ref-volkswagen-do-brasil": {
    "verificadoEm": "2026-11-18T01:20:24.512Z",
@@ -2037,7 +2041,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-08T06:16:46.662Z"
   },
   "ref-porto-de-suape": {
    "verificadoEm": "2026-11-18T01:20:25.496Z",
@@ -2054,7 +2059,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-08T06:16:46.715Z"
   },
   "ref-embraer": {
    "verificadoEm": "2026-11-18T01:20:29.311Z",
@@ -2147,7 +2153,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-08T06:16:46.761Z"
   },
   "ref-tim-brasil": {
    "verificadoEm": "2026-11-18T01:20:44.570Z",
@@ -2174,7 +2181,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-08T06:16:46.821Z"
   },
   "ref-nokia-brasil": {
    "verificadoEm": "2026-11-18T01:20:51.043Z",
@@ -3254,7 +3262,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/pasqal"
+   "linkedin": "https://www.linkedin.com/company/pasqal",
+   "buscaWebEm": "2026-12-08T06:16:46.963Z"
   },
   "ref-dinamo-networks": {
    "verificadoEm": "2026-11-18T18:05:57.741Z",
@@ -3330,7 +3339,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/quantinuumqc"
+   "linkedin": "https://www.linkedin.com/company/quantinuumqc",
+   "buscaWebEm": "2026-12-08T06:16:47.016Z"
   },
   "ref-d-wave": {
    "verificadoEm": "2026-11-18T18:06:04.237Z",
@@ -3501,7 +3511,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/iqm-quantum-computers"
+   "linkedin": "https://www.linkedin.com/company/iqm-quantum-computers",
+   "buscaWebEm": "2026-12-08T06:16:46.914Z"
   },
   "ref-bluefors": {
    "verificadoEm": "2026-11-18T18:06:26.369Z",
@@ -3930,7 +3941,12 @@
    "emails": [],
    "status": "ok",
    "buscaWebEm": "2026-12-06T17:53:14.089Z"
+  },
+  "ref-kpmg-brasil": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-08T06:16:46.866Z"
   }
  },
- "atualizadoEm": "2026-12-07T22:52:54.392Z"
+ "atualizadoEm": "2026-12-08T06:16:47.066Z"
 }
