@@ -3320,7 +3320,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/ionq-co"
+   "linkedin": "https://www.linkedin.com/company/ionq-co",
+   "buscaWebEm": "2026-12-08T21:23:11.998Z"
   },
   "ref-quantinuum": {
    "verificadoEm": "2026-11-18T18:06:03.394Z",
@@ -3348,7 +3349,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/d-wave-quantum"
+   "linkedin": "https://www.linkedin.com/company/d-wave-quantum",
+   "buscaWebEm": "2026-12-08T21:23:12.080Z"
   },
   "ref-xanadu": {
    "verificadoEm": "2026-11-18T18:06:05.248Z",
@@ -3372,7 +3374,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/xanaduai"
+   "linkedin": "https://www.linkedin.com/company/xanaduai",
+   "buscaWebEm": "2026-12-08T21:23:12.212Z"
   },
   "ref-q-ctrl": {
    "verificadoEm": "2026-11-18T18:06:07.753Z",
@@ -3380,7 +3383,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/q-ctrl"
+   "linkedin": "https://www.linkedin.com/company/q-ctrl",
+   "buscaWebEm": "2026-12-08T21:23:12.295Z"
   },
   "ref-rigetti-computing": {
    "verificadoEm": "2026-11-18T18:06:08.220Z",
@@ -3388,7 +3392,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/rigetti-computing"
+   "linkedin": "https://www.linkedin.com/company/rigetti-computing",
+   "buscaWebEm": "2026-12-08T21:23:12.142Z"
   },
   "ref-classiq": {
    "verificadoEm": "2026-11-18T18:06:09.259Z",
@@ -3396,7 +3401,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/classiq-technologies"
+   "linkedin": "https://www.linkedin.com/company/classiq-technologies",
+   "buscaWebEm": "2026-12-08T21:23:12.377Z"
   },
   "ref-multiverse-computing": {
    "verificadoEm": "2026-11-18T18:06:09.948Z",
@@ -3425,7 +3431,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/multiversecomputing"
+   "linkedin": "https://www.linkedin.com/company/multiversecomputing",
+   "buscaWebEm": "2026-12-08T21:23:12.442Z"
   },
   "ref-qc-ware": {
    "verificadoEm": "2026-11-18T18:06:14.521Z",
@@ -3439,7 +3446,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/qcware"
+   "linkedin": "https://www.linkedin.com/company/qcware",
+   "buscaWebEm": "2026-12-08T21:23:12.646Z"
   },
   "ref-terra-quantum": {
    "verificadoEm": "2026-11-18T18:06:14.562Z",
@@ -3453,7 +3461,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/terra-quantum-ag"
+   "linkedin": "https://www.linkedin.com/company/terra-quantum-ag",
+   "buscaWebEm": "2026-12-08T21:23:12.511Z"
   },
   "ref-sandboxaq": {
    "verificadoEm": "2026-11-18T18:06:16.525Z",
@@ -3461,7 +3470,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/sandboxaq"
+   "linkedin": "https://www.linkedin.com/company/sandboxaq",
+   "buscaWebEm": "2026-12-08T21:23:12.580Z"
   },
   "ref-origin-quantum": {
    "verificadoEm": "2026-11-18T18:06:18.872Z",
@@ -3469,7 +3479,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-08T21:23:12.713Z"
   },
   "ref-quantum-machines": {
    "verificadoEm": "2026-12-06T17:52:57.079Z",
@@ -3556,7 +3567,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-08T21:23:12.795Z"
   },
   "ref-cni-confederacao-nacional-da-industria": {
    "verificadoEm": "2026-11-18T18:07:33.646Z",
@@ -3948,5 +3960,5 @@
    "buscaWebEm": "2026-12-08T06:16:46.866Z"
   }
  },
- "atualizadoEm": "2026-12-08T06:16:47.066Z"
+ "atualizadoEm": "2026-12-08T21:23:12.867Z"
 }

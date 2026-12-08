@@ -1,7 +1,17 @@
 {
- "atualizadoEm": "2026-12-08T06:16:44.633Z",
+ "atualizadoEm": "2026-12-08T21:23:09.830Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
+  {
+   "id": "ed-5299d3076c77",
+   "titulo": "BNDES lança edital de R$ 100 milhões para climatizar escolas",
+   "orgao": "Revista do Frio",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVlFGenVjRXFVemd5b2xGUmJXSXROVUJrY3ZrTkNsY3E5amVKa2ZrSFpyLWZnc3dPV2pHZE9LV09GR1liMklqNjMzR2pyOEhKdWVMdGdySUlybExLX2MxcGcwaFB5ZXRiSUFQTURwMkc4THQ1aUJfZG9fOGZGdWhxRWs2MmNnaGFyV2xwSg?oc=5",
+   "publicado": "2026-12-08T18:07:14.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-08T21:23:00.563Z"
+  },
   {
    "id": "ed-51badbe942ed",
    "titulo": "FAPESP e Instituto Pasteur de Montevidéu lançam chamada para jovens pesquisadores",
@@ -518,16 +528,6 @@
    "orgao": "EMBRAPII",
    "link": "https://embrapii.org.br/fapesq-lanca-chamada-para-propostas-de-inovacao-para-unidades-embrapii-na-paraiba/",
    "publicado": "2026-06-12T19:51:01.000Z",
-   "prazo": "",
-   "fonte": "EMBRAPII",
-   "coletadoEm": "2026-11-16T22:20:26.322Z"
-  },
-  {
-   "id": "ed-96d84fce62de",
-   "titulo": "Fapemig lança chamada para inovação em Minas Gerais, com o apoio da Embrapii",
-   "orgao": "EMBRAPII",
-   "link": "https://embrapii.org.br/fapemig-lanca-chamada-com-r-50-milhoes-para-inovacao-em-minas-gerais-com-o-apoio-da-embrapii/",
-   "publicado": "2026-06-11T20:08:00.000Z",
    "prazo": "",
    "fonte": "EMBRAPII",
    "coletadoEm": "2026-11-16T22:20:26.322Z"

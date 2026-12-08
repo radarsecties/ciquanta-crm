@@ -1,45 +1,51 @@
 {
- "coletadoEm": "2026-12-08T06:16:11.157Z",
+ "coletadoEm": "2026-12-08T21:22:36.405Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-08T03:16",
-  "total": 127,
-  "pessoas": 117,
+  "atualizado": "2026-12-08T18:22",
+  "total": 141,
+  "pessoas": 131,
   "instituicoes": 10,
-  "ufs": 16,
-  "cidades": 47,
-  "fora": 0.5669291338582677,
+  "ufs": 17,
+  "cidades": 52,
+  "fora": 0.5886524822695035,
   "porUf": [
    {
     "uf": "PB",
-    "pessoas": 52,
+    "pessoas": 55,
     "insts": 3,
-    "total": 55
+    "total": 58
    },
    {
     "uf": "SP",
-    "pessoas": 16,
+    "pessoas": 18,
     "insts": 2,
-    "total": 18
+    "total": 20
    },
    {
     "uf": "PE",
-    "pessoas": 13,
+    "pessoas": 15,
     "insts": 1,
-    "total": 14
+    "total": 16
    },
    {
     "uf": "AM",
-    "pessoas": 5,
+    "pessoas": 6,
     "insts": 0,
-    "total": 5
+    "total": 6
    },
    {
     "uf": "GO",
-    "pessoas": 5,
+    "pessoas": 6,
     "insts": 0,
-    "total": 5
+    "total": 6
+   },
+   {
+    "uf": "PR",
+    "pessoas": 6,
+    "insts": 0,
+    "total": 6
    },
    {
     "uf": "RJ",
@@ -54,7 +60,7 @@
     "total": 4
    },
    {
-    "uf": "PR",
+    "uf": "MG",
     "pessoas": 4,
     "insts": 0,
     "total": 4
@@ -63,12 +69,6 @@
     "uf": "DF",
     "pessoas": 2,
     "insts": 1,
-    "total": 3
-   },
-   {
-    "uf": "MG",
-    "pessoas": 3,
-    "insts": 0,
     "total": 3
    },
    {
@@ -90,7 +90,19 @@
     "total": 2
    },
    {
+    "uf": "SC",
+    "pessoas": 2,
+    "insts": 0,
+    "total": 2
+   },
+   {
     "uf": "CE",
+    "pessoas": 1,
+    "insts": 0,
+    "total": 1
+   },
+   {
+    "uf": "PA",
     "pessoas": 1,
     "insts": 0,
     "total": 1
@@ -100,34 +112,28 @@
     "pessoas": 1,
     "insts": 0,
     "total": 1
-   },
-   {
-    "uf": "SC",
-    "pessoas": 1,
-    "insts": 0,
-    "total": 1
    }
   ],
   "regioes": [
    {
     "r": "Nordeste",
-    "n": 79
+    "n": 84
    },
    {
     "r": "Sudeste",
-    "n": 26
-   },
-   {
-    "r": "Centro-Oeste",
-    "n": 8
+    "n": 29
    },
    {
     "r": "Sul",
-    "n": 8
+    "n": 11
+   },
+   {
+    "r": "Centro-Oeste",
+    "n": 9
    },
    {
     "r": "Norte",
-    "n": 5
+    "n": 7
    }
   ],
   "cadRitmo": [
@@ -303,11 +309,11 @@
    },
    {
     "dia": "2026-12-08",
-    "n": 0,
-    "acum": 127
+    "n": 14,
+    "acum": 141
    }
   ],
-  "cad7": 30,
+  "cad7": 44,
   "prev": 18,
   "rec": 329,
   "img": 0.8770491803278688,
@@ -358,8 +364,8 @@
   ],
   "exp": [
    22,
-   51,
-   39
+   59,
+   45
   ],
   "atuantesUf": [
    {
@@ -398,79 +404,79 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 92,
+    "n": 104,
     "b": 9
    },
    {
     "r": "IA e computação quântica",
-    "n": 87,
+    "n": 99,
     "b": 9
    },
    {
     "r": "Algoritmos e software quântico",
-    "n": 76,
+    "n": 84,
     "b": 9
    },
    {
     "r": "Otimização",
-    "n": 57,
+    "n": 64,
     "b": 9
    },
    {
     "r": "Comunicação quântica",
-    "n": 45,
+    "n": 51,
     "b": 5
    },
    {
     "r": "Criptografia pós-quântica",
-    "n": 44,
+    "n": 49,
     "b": 4
    },
    {
     "r": "Hardware e qubits supercondutores",
-    "n": 42,
+    "n": 48,
     "b": 3
    },
    {
     "r": "Simulação de moléculas e materiais",
-    "n": 30,
+    "n": 33,
     "b": 7
    },
    {
     "r": "Materiais quânticos",
-    "n": 29,
+    "n": 33,
     "b": 3
    },
    {
     "r": "Sensores e metrologia quântica",
-    "n": 19,
+    "n": 25,
     "b": 5
    }
   ],
   "categorias": [
    {
     "r": "Estudante de graduação",
-    "n": 28
+    "n": 36
    },
    {
     "r": "Profissional da indústria",
-    "n": 24
+    "n": 25
    },
    {
     "r": "Empreendedor(a)",
-    "n": 19
+    "n": 21
+   },
+   {
+    "r": "Mestrando(a) ou doutorando(a)",
+    "n": 17
    },
    {
     "r": "Pesquisador(a)",
     "n": 16
    },
    {
-    "r": "Mestrando(a) ou doutorando(a)",
-    "n": 15
-   },
-   {
     "r": "Docente",
-    "n": 13
+    "n": 14
    },
    {
     "r": "Pós-doutorando(a)",
@@ -710,10 +716,10 @@
   },
   {
    "dia": "2026-12-08",
-   "cadastros": 127,
-   "pessoas": 117,
+   "cadastros": 141,
+   "pessoas": 131,
    "instituicoes": 10,
-   "ufs": 16,
+   "ufs": 17,
    "previstos": 18,
    "recebidos": 329
   }
