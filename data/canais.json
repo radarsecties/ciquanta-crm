@@ -219,7 +219,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-09T03:56:20.837Z"
   },
   "ref-banco-central-do-brasil": {
    "verificadoEm": "2026-11-19T00:46:02.583Z",
@@ -341,7 +342,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "22543331000100",
-   "linkedin": "https://br.linkedin.com/company/caixa-seguridade"
+   "linkedin": "https://br.linkedin.com/company/caixa-seguridade",
+   "buscaWebEm": "2026-12-09T03:56:21.004Z"
   },
   "ref-tokio-marine-brasil": {
    "verificadoEm": "2026-11-19T00:46:15.133Z",
@@ -369,7 +371,8 @@
     }
    ],
    "cnpj": "33055146000193",
-   "linkedin": "https://pt.linkedin.com/company/bradesco-seguros"
+   "linkedin": "https://pt.linkedin.com/company/bradesco-seguros",
+   "buscaWebEm": "2026-12-09T03:56:20.924Z"
   },
   "ref-irb-re": {
    "verificadoEm": "2026-11-19T00:46:30.344Z",
@@ -377,7 +380,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/irb-re"
+   "linkedin": "https://www.linkedin.com/company/irb-re",
+   "buscaWebEm": "2026-12-09T03:56:21.085Z"
   },
   "ref-porto": {
    "verificadoEm": "2026-11-19T00:46:21.588Z",
@@ -385,7 +389,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "46350164000140",
-   "linkedin": "https://www.linkedin.com/company/porto"
+   "linkedin": "https://www.linkedin.com/company/porto",
+   "buscaWebEm": "2026-12-09T03:56:20.754Z"
   },
   "ref-instituto-butantan": {
    "verificadoEm": "2026-11-19T00:46:28.710Z",
@@ -3489,7 +3494,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-09T03:56:20.329Z"
   },
   "ref-alice-bob": {
    "verificadoEm": "2026-11-18T18:06:21.425Z",
@@ -3497,7 +3503,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-09T03:56:20.251Z"
   },
   "ref-oxford-quantum-circuits": {
    "verificadoEm": "2026-11-18T18:06:21.887Z",
@@ -3505,7 +3512,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/oqc"
+   "linkedin": "https://www.linkedin.com/company/oqc",
+   "buscaWebEm": "2026-12-09T03:56:20.146Z"
   },
   "ref-keysight-technologies": {
    "verificadoEm": "2026-12-06T17:52:57.763Z",
@@ -3514,7 +3522,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-09T03:56:20.570Z"
   },
   "ref-iqm-quantum-computers": {
    "verificadoEm": "2026-11-18T18:06:24.341Z",
@@ -3531,7 +3540,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/bluefors"
+   "linkedin": "https://www.linkedin.com/company/bluefors",
+   "buscaWebEm": "2026-12-09T03:56:20.412Z"
   },
   "ref-zurich-instruments": {
    "verificadoEm": "2026-11-18T18:06:27.166Z",
@@ -3545,7 +3555,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/zurich-instruments-ag"
+   "linkedin": "https://www.linkedin.com/company/zurich-instruments-ag",
+   "buscaWebEm": "2026-12-09T03:56:20.492Z"
   },
   "ref-id-quantique": {
    "verificadoEm": "2026-11-18T18:06:30.536Z",
@@ -3559,7 +3570,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/id-quantique-sa"
+   "linkedin": "https://www.linkedin.com/company/id-quantique-sa",
+   "buscaWebEm": "2026-12-09T03:56:20.672Z"
   },
   "ref-quantumctek": {
    "verificadoEm": "2026-11-18T18:06:31.047Z",
@@ -3960,5 +3972,5 @@
    "buscaWebEm": "2026-12-08T06:16:46.866Z"
   }
  },
- "atualizadoEm": "2026-12-08T21:23:12.867Z"
+ "atualizadoEm": "2026-12-09T03:56:21.163Z"
 }
