@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-09T03:56:18.069Z",
+ "atualizadoEm": "2026-12-10T00:05:50.299Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
   {
@@ -81,6 +81,16 @@
    "prazo": "",
    "fonte": "Google Notícias",
    "coletadoEm": "2026-12-07T22:52:14.903Z"
+  },
+  {
+   "id": "ed-8f23f0791bd1",
+   "titulo": "Governo de Goiás lança edital de R$ 2 milhões para incubação de startups de inteligência artificial",
+   "orgao": "Goias.GOV",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ1Y0SS0yOVFqRmlqRWZYdUVPNlhXUmZiRGM5c1FkLWZ6MUpIMmZvbEpKTG1zWTlDMkVYSi0wMjZzdVY3OVlVYWEyRWpQQUxud09NbDVMLVJwRzBkSTdvYWtxay1yMlhIS252TWlodWR2bW4zNDhmY1dHNjVpNVdEUkgybldHbWRQZWNBZEV2YlhtWlRDaExTU2dZY3RYcDdIQUpyRUNWN2VoMEZsazZsd0NnNlJYa0ZXcEpjaEJYY29QeE9XSXdTVw?oc=5",
+   "publicado": "2026-12-03T08:00:00.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-10T00:05:40.161Z"
   },
   {
    "id": "ed-849e0880682a",
@@ -531,16 +541,6 @@
    "prazo": "",
    "fonte": "EMBRAPII",
    "coletadoEm": "2026-11-16T22:20:26.319Z"
-  },
-  {
-   "id": "ed-b64d0c00caa2",
-   "titulo": "Fapesq lança chamada para propostas de inovação para Unidades Embrapii na Paraíba",
-   "orgao": "EMBRAPII",
-   "link": "https://embrapii.org.br/fapesq-lanca-chamada-para-propostas-de-inovacao-para-unidades-embrapii-na-paraiba/",
-   "publicado": "2026-06-12T19:51:01.000Z",
-   "prazo": "",
-   "fonte": "EMBRAPII",
-   "coletadoEm": "2026-11-16T22:20:26.322Z"
   }
  ]
 }
