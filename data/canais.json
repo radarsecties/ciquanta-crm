@@ -316,7 +316,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/mapfre"
+   "linkedin": "https://www.linkedin.com/company/mapfre",
+   "buscaWebEm": "2026-12-10T07:55:47.476Z"
   },
   "ref-brasilprev": {
    "verificadoEm": "2026-11-19T00:46:07.702Z",
@@ -358,7 +359,8 @@
     }
    ],
    "cnpj": "33164021000100",
-   "linkedin": "https://br.linkedin.com/company/tokio-marine-seguradora-s-a"
+   "linkedin": "https://br.linkedin.com/company/tokio-marine-seguradora-s-a",
+   "buscaWebEm": "2026-12-10T07:55:47.605Z"
   },
   "ref-bradesco-seguros": {
    "verificadoEm": "2026-11-19T00:46:26.498Z",
@@ -663,7 +665,8 @@
    "erro": "HTTP 504",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-10T07:55:47.707Z"
   },
   "ref-syngenta-brasil": {
    "verificadoEm": "2026-12-10T00:05:50.984Z",
@@ -687,7 +690,8 @@
     }
    ],
    "cnpj": "67620377000114",
-   "linkedin": "https://linkedin.com/company/minerva-sa"
+   "linkedin": "https://linkedin.com/company/minerva-sa",
+   "buscaWebEm": "2026-12-10T07:55:47.801Z"
   },
   "ref-slc-agricola": {
    "verificadoEm": "2026-11-19T00:47:09.209Z",
@@ -766,7 +770,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-10T07:55:47.889Z"
   },
   "ref-solinftec": {
    "verificadoEm": "2026-12-10T00:05:50.587Z",
@@ -808,7 +813,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-10T07:55:47.997Z"
   },
   "ref-mosaic-fertilizantes": {
    "verificadoEm": "2026-11-19T00:47:38.347Z",
@@ -853,7 +859,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/climatempo"
+   "linkedin": "https://www.linkedin.com/company/climatempo",
+   "buscaWebEm": "2026-12-10T07:55:48.393Z"
   },
   "ref-sao-martinho": {
    "verificadoEm": "2026-11-17T18:35:26.304Z",
@@ -861,7 +868,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/saomartinho"
+   "linkedin": "https://www.linkedin.com/company/saomartinho",
+   "buscaWebEm": "2026-12-10T07:55:48.093Z"
   },
   "ref-re-green": {
    "verificadoEm": "2026-12-07T22:52:31.727Z",
@@ -870,7 +878,8 @@
    "erro": "fetch failed",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-10T07:55:48.585Z"
   },
   "ref-inpe": {
    "verificadoEm": "2026-11-17T18:35:27.356Z",
@@ -925,7 +934,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://linkedin.com/company/mapa-brasil"
+   "linkedin": "https://linkedin.com/company/mapa-brasil",
+   "buscaWebEm": "2026-12-10T07:55:48.307Z"
   },
   "ref-chesf": {
    "verificadoEm": "2026-11-17T18:35:35.748Z",
@@ -957,7 +967,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/mombak1"
+   "linkedin": "https://www.linkedin.com/company/mombak1",
+   "buscaWebEm": "2026-12-10T07:55:48.668Z"
   },
   "ref-neoenergia": {
    "verificadoEm": "2026-11-17T18:35:43.529Z",
@@ -974,7 +985,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/grupoambipar"
+   "linkedin": "https://www.linkedin.com/company/grupoambipar",
+   "buscaWebEm": "2026-12-10T07:55:48.486Z"
   },
   "ref-itaipu-binacional": {
    "verificadoEm": "2026-11-17T18:35:48.161Z",
@@ -3973,5 +3985,5 @@
    "buscaWebEm": "2026-12-08T06:16:46.866Z"
   }
  },
- "atualizadoEm": "2026-12-10T00:06:08.282Z"
+ "atualizadoEm": "2026-12-10T07:55:48.763Z"
 }

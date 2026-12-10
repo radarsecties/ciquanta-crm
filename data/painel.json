@@ -1,21 +1,21 @@
 {
- "coletadoEm": "2026-12-10T00:05:16.403Z",
+ "coletadoEm": "2026-12-10T07:55:12.349Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-09T21:05",
-  "total": 161,
-  "pessoas": 151,
+  "atualizado": "2026-12-10T04:55",
+  "total": 163,
+  "pessoas": 153,
   "instituicoes": 10,
   "ufs": 19,
-  "cidades": 63,
-  "fora": 0.6024844720496895,
+  "cidades": 64,
+  "fora": 0.6012269938650306,
   "porUf": [
    {
     "uf": "PB",
-    "pessoas": 61,
+    "pessoas": 62,
     "insts": 3,
-    "total": 64
+    "total": 65
    },
    {
     "uf": "SP",
@@ -84,6 +84,12 @@
     "total": 3
    },
    {
+    "uf": "SC",
+    "pessoas": 3,
+    "insts": 0,
+    "total": 3
+   },
+   {
     "uf": "BA",
     "pessoas": 2,
     "insts": 0,
@@ -97,12 +103,6 @@
    },
    {
     "uf": "PI",
-    "pessoas": 2,
-    "insts": 0,
-    "total": 2
-   },
-   {
-    "uf": "SC",
     "pessoas": 2,
     "insts": 0,
     "total": 2
@@ -129,7 +129,7 @@
   "regioes": [
    {
     "r": "Nordeste",
-    "n": 97
+    "n": 98
    },
    {
     "r": "Sudeste",
@@ -137,7 +137,7 @@
    },
    {
     "r": "Sul",
-    "n": 12
+    "n": 13
    },
    {
     "r": "Centro-Oeste",
@@ -326,11 +326,16 @@
    },
    {
     "dia": "2026-12-09",
-    "n": 16,
-    "acum": 161
+    "n": 17,
+    "acum": 162
+   },
+   {
+    "dia": "2026-12-10",
+    "n": 1,
+    "acum": 163
    }
   ],
-  "cad7": 60,
+  "cad7": 58,
   "prev": 16,
   "rec": 329,
   "img": 0.8770491803278688,
@@ -376,7 +381,7 @@
   "exp": [
    23,
    66,
-   56
+   58
   ],
   "atuantesUf": [
    {
@@ -419,17 +424,17 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 117,
+    "n": 119,
     "b": 9
    },
    {
     "r": "IA e computação quântica",
-    "n": 117,
+    "n": 119,
     "b": 9
    },
    {
     "r": "Algoritmos e software quântico",
-    "n": 99,
+    "n": 100,
     "b": 9
    },
    {
@@ -449,7 +454,7 @@
    },
    {
     "r": "Hardware e qubits supercondutores",
-    "n": 56,
+    "n": 57,
     "b": 3
    },
    {
@@ -464,14 +469,14 @@
    },
    {
     "r": "Sensores e metrologia quântica",
-    "n": 29,
+    "n": 30,
     "b": 5
    }
   ],
   "categorias": [
    {
     "r": "Estudante de graduação",
-    "n": 45
+    "n": 46
    },
    {
     "r": "Profissional da indústria",
@@ -483,7 +488,7 @@
    },
    {
     "r": "Pesquisador(a)",
-    "n": 19
+    "n": 20
    },
    {
     "r": "Mestrando(a) ou doutorando(a)",
@@ -749,8 +754,8 @@
   },
   {
    "dia": "2026-12-10",
-   "cadastros": 161,
-   "pessoas": 151,
+   "cadastros": 163,
+   "pessoas": 153,
    "instituicoes": 10,
    "ufs": 19,
    "previstos": 16,

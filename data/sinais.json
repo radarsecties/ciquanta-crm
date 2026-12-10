@@ -1,7 +1,49 @@
 {
- "atualizadoEm": "2026-12-10T00:05:50.296Z",
+ "atualizadoEm": "2026-12-10T07:55:45.372Z",
  "aviso": "Títulos e links de notícias públicas; o conteúdo pertence a cada veículo.",
  "itens": [
+  {
+   "id": "a615bd8678bb",
+   "titulo": "Hanói precisa transformar sua vantagem em conhecimento em uma força motriz para a inovação.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDRtRGREY2xUNXpKN2Y3SjEtOHpQTGFrMGN2cUd2eDVDZkZLQUZvaDNKVzNIaU9oN1hiT1QzbWphUHdjTC1zcW1ETUVfYlN5M1V2eHB5VmRKdmhKbUM3Y0llUmdLdWNtTDBUSldCS1dvWWd0UlpOTmNiVG8ya1dtOEtGV2JMOXJzdnRBN2Q3U0hlaUE0ei1z?oc=5",
+   "data": "2026-12-10T05:54:45.000Z",
+   "temas": [
+    "pdi"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Hanói precisa transformar sua vantagem em conhecimento em uma força motriz para a inovação. Vietnam.vn",
+   "coletadoEm": "2026-12-10T07:55:31.787Z"
+  },
+  {
+   "id": "e0ad4c1c38be",
+   "titulo": "Gracy Chen: pesquisa sobre computação quântica é positiva, não representa uma ameaça iminente",
+   "fonte": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbU5jZWR1eWd3TGJjQlJEMXFNbjZ1ODFDU1hteXpJS3FUd0sxZy1INExYN2xlSFNWMzBKNlpRcUJxWmZVQlRwVjRqYVRBd0NNbU1NOXU3Q0t1SHk4U3BTMUpMTFg3dllIV1BrMkg3YzNiVG1aNTJKcGN0ME5oNTFwR1hMQUZxcnNzaS1QeWtR?oc=5",
+   "data": "2026-12-10T04:20:41.000Z",
+   "temas": [
+    "energia"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Gracy Chen: pesquisa sobre computação quântica é positiva, não representa uma ameaça iminente Traders Union",
+   "coletadoEm": "2026-12-10T07:55:26.171Z"
+  },
+  {
+   "id": "a0488e725dd7",
+   "titulo": "Bitcoin volta a superar US$ 50.000 com alívio dos temores do mercado após pesquisa do Google sobre computação quântica",
+   "fonte": "www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV0tXUHhmMkdZOVRWQV84bmVJUmNSZjBiN2d3aWlhVjdvMjladXd6cFZiWUpMVlhSVFZmbDMxWGVTa05ES1V4MGNzb056X0d6dWFtV18yV1E1TXNBSmU2eDljd2xCazFRTG5hZUx4UWxFR2NXMUxDaGNxNjBVTkJOWnRKa3dEaWhHS1FKWGt1RXZ0MnpoN3BnN0FFRlFCM0NEdFI0eFBaWGxqdEIzWG5Sdy02NHNOV1A5d016eUE4NTJuV0NiVGtUbGFKMVRfeTZIajBUcmdCbUo?oc=5",
+   "data": "2026-12-09T23:51:44.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Bitcoin volta a superar US$ 50.000 com alívio dos temores do mercado após pesquisa do Google sobre computação quântica www.tmgm.com",
+   "coletadoEm": "2026-12-10T07:55:12.811Z"
+  },
   {
    "id": "87db3f42c3e6",
    "titulo": "Google instala computador quântico no MIT e Brasil cria hub Inter Science",
@@ -23,7 +65,8 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd1c0WDBFbE85ZHVYcFlHSy1iaUZDaDlHSE1xOEZRdkJiV1F3dDVPODdqUEFtcWMzam0tVDJrNlB5LUl1Y3J6eEF0LUo0Um0yUzhOS0ZCck5XanRNZjZfSGJTOFVsTEdIdk4tWWtpeERDREM1NlVSMjktSHJjSkVVNWpHcUVhQ2JZOEp2QVNKb1NPczhrb2Zualo2X2Npazk1SUlOUUhyM095b3Q1SHpGd1JlSnR0VnRDSXc?oc=5",
    "data": "2026-12-09T22:00:27.000Z",
    "temas": [
-    "financeiro"
+    "financeiro",
+    "quantica"
    ],
    "orgs": [],
    "edital": false,
@@ -247,6 +290,20 @@
    "coletadoEm": "2026-12-10T00:05:16.891Z"
   },
   {
+   "id": "f452b3859c67",
+   "titulo": "BCE alerta que riscos de IA e computação quântica podem remodelar bancos europeus - Notícias e Estatísticas",
+   "fonte": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObHNpM0FQWlRsSjQtQWd6MHVXSWFIam1IbFpKcU40MFZQT2pRRjJIcHpBYjYwRzN4U20zUjZyemk3Uy0zalFNcGFmczNHRkEtYWVlVEdCYjg3ZG4zSjQtU29qd3ZYU2R0V29sTGNJcml3QUxDX1BJcGFWdHJBcDZ4QkdCQzluTmlBLVV4QnhKaEdEa1dX?oc=5",
+   "data": "2026-12-09T18:33:39.000Z",
+   "temas": [
+    "financeiro"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "BCE alerta que riscos de IA e computação quântica podem remodelar bancos europeus - Notícias e Estatísticas IndexBox",
+   "coletadoEm": "2026-12-10T07:55:22.191Z"
+  },
+  {
    "id": "585bbfafb0f0",
    "titulo": "O setor cripto enfrenta simultaneamente um prazo ligado à computação quântica e aperto de liquidez",
    "fonte": "BeInCrypto",
@@ -437,6 +494,20 @@
    "coletadoEm": "2026-12-10T00:05:31.937Z"
   },
   {
+   "id": "5309e60e0d9d",
+   "titulo": "PsiQuantum e GlobalFoundries ampliam parceria em computação quântica",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ18tVVhoWm4zTHIwSjZZTFgwNkl2WHhNNlNfMzFGM1FnNF91RC1HRDZPNlZNb0VHY3QyVGNzWHNzcy0zbGowMmMyZUZaNkU3Um1nQVVvMDF3anRsRkdiQXM0Qk5OQ21YOERUbEthYzduNG5ZQV92VE1HREdWQzUtcWNrOGg4c0NDYm1TbmJrNWQtMEtvWnZ2VmNrNm53bHM4V0hXNTFlNlA4azRRNllDY2FXcm5jTzN4elZNaXNONUJTdw?oc=5",
+   "data": "2026-12-09T13:37:00.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "PsiQuantum e GlobalFoundries ampliam parceria em computação quântica Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "coletadoEm": "2026-12-10T07:55:12.811Z"
+  },
+  {
    "id": "2d1e0b9f8ffd",
    "titulo": "Mystique: Tecnologia Quântica reforça radares e navegação sem sinal externo",
    "fonte": "Defesa Aérea & Naval",
@@ -463,6 +534,20 @@
    "edital": false,
    "resumo": "Bitcoin sobe quase 5% após relatório do Google sobre computação quântica Exame",
    "coletadoEm": "2026-12-10T00:05:16.888Z"
+  },
+  {
+   "id": "2e9009fe1a1d",
+   "titulo": "MIT adquire acesso ao primeiro computador quântico comercial instalado nas dependências de um cliente do Google",
+   "fonte": "Securities.io",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS2xkVjJaWXFNa1h6aVVHMTE3WXlXZWZkTUUtc1dGaERFTWNVXzNvQ2RheEp3NENqM3djRXF1eFgyLTRvdmhNYmp6elQ1SWgzZlU5ZUhFYXp6YWI4VUI4dzNfSjVXSGJEV3ljN09pWTVsdmRILXhBWUlZU0lqSHRJSEZMN0pQTi1TMWZyanFmTTh4OVVRSkdIRlQ5aGJueDA?oc=5",
+   "data": "2026-12-09T12:21:27.000Z",
+   "temas": [
+    "energia"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "MIT adquire acesso ao primeiro computador quântico comercial instalado nas dependências de um cliente do Google Securities.io",
+   "coletadoEm": "2026-12-10T07:55:26.170Z"
   },
   {
    "id": "eb04b313c565",
@@ -811,6 +896,20 @@
    "coletadoEm": "2026-12-08T21:22:36.888Z"
   },
   {
+   "id": "69fadfb64034",
+   "titulo": "O Ethereum será resistente à computação quântica após Hegotá? Segurança da execução vs. consenso",
+   "fonte": "Phemex",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GZWFBX3d2ZFVzM0NaTnJBc2xlR3ZsVjhCdEZ3VGsxczM5TTgyTTFJcHpxeXIwUUtQa2lnZFhEbHA2OTFBekZjTVJXemhEQmgyeVFMSTh6MzJ2b1ZqM0dsaVFmblFNSmowVTYzZ3hWZ3l1Z2pSLUE?oc=5",
+   "data": "2026-12-08T19:08:16.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "O Ethereum será resistente à computação quântica após Hegotá? Segurança da execução vs. consenso Phemex",
+   "coletadoEm": "2026-12-10T07:55:12.811Z"
+  },
+  {
    "id": "5513b66aab7e",
    "titulo": "Fred Krueger: upgrade do Bitcoin para resistir à computação quântica envolve RP e criptografia",
    "fonte": "Traders Union",
@@ -962,7 +1061,8 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb0xZel9uOHpRMWNDbE1xbjJkZGRfdDVXVTdlQ0h1WEkwMXVMNDdZUVRUWlhyNzlaR3pwdDNON01jTElOaVk0N1dSNjJwQ0NMUGcwNnNxUUNHNjBYcmNkWktDYW05WEVzeUNBbFJOUW9kSENLZktnRnpuY1RURWxmZm51U3ZCSE9pMmwtX3l0WEdBMW4tSGxtZnl4Qy1lMjBXZFFXZlRPMDBDaGRwdm9UblhTd0NVT0NZ?oc=5",
    "data": "2026-12-08T15:29:19.000Z",
    "temas": [
-    "quantica"
+    "quantica",
+    "energia"
    ],
    "orgs": [],
    "edital": false,
@@ -1039,6 +1139,20 @@
    "edital": false,
    "resumo": "Pesquisa da Zcash revela apoio quase unânime a medidas de segurança quântica TradingView",
    "coletadoEm": "2026-12-08T21:22:36.887Z"
+  },
+  {
+   "id": "67ab6a93a6be",
+   "titulo": "A ameaça quântica começa nas chaves que sua empresa desconhece",
+   "fonte": "TI INSIDE Online",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb3FfdDhMRGZNUTJUZVVxN1pKeTNFN0Z5d2htQzRPOEplSDdlUklWTUFMVzlBWGZPVE9SNVVNcTQ1eFNJb05KbkhNYWZvbldKcmVURTZzYl9sTlRKWGc2YmpVQ1NoYkYtOVVIZ2l5NmpHVWZqemo0MUtDWFNvM09iRUp3bU11TXhNTVVOS1R4dFI4eFFSU3FQUjIwcU5QV3M?oc=5",
+   "data": "2026-12-08T12:50:02.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "A ameaça quântica começa nas chaves que sua empresa desconhece TI INSIDE Online",
+   "coletadoEm": "2026-12-10T07:55:12.811Z"
   },
   {
    "id": "1ca11f57893b",
@@ -1377,7 +1491,8 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQTVVMEJJczNXcVpCUmZzaHdZWkYwMFhfcFZFcWNSWlJlbWFjUXVyZkdZTVZOY29aX1VDYUVPelZ5bUtWWGFSSUU3UXB2VzJhNGNmQml2dk1EQ1liNEFEUDZRcE4wVlNxdXpacXdwZ1NJZjdiOVRPZ0YyXzVnY3dUMGRSenQtY1BhZzR4NUpSVFkzYzc0RUZQNGlDVXp2VUN6UGJKTGV4b1VLRjZC?oc=5",
    "data": "2026-12-07T23:55:06.000Z",
    "temas": [
-    "seguranca"
+    "seguranca",
+    "energia"
    ],
    "orgs": [],
    "edital": false,
@@ -2637,6 +2752,20 @@
    "coletadoEm": "2026-12-06T17:52:24.899Z"
   },
   {
+   "id": "0af8765e4356",
+   "titulo": "Cientistas alertam para novos riscos ao crescimento econômico.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTVlXOUhCdGlmSmtDejJYYzBJUC1JQ3ZwOFBKWDQ5MkxzWEhMUTAyRW9MQjJoMXZtWlhYQjlpVGlBQXFTQ1BFdUdMcGthcVZLSDd0X2dnQ3k4b0FzT0ViZTc1OGVhSllFLWowN3VXYW9DcE1ON2N1X3JnU2Y1cHdaelFUbmp6YlR4ZnhLdVYzWVRYOFM1UGNPek5IZVA?oc=5",
+   "data": "2026-12-06T09:27:35.000Z",
+   "temas": [
+    "pdi"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Cientistas alertam para novos riscos ao crescimento econômico. Vietnam.vn",
+   "coletadoEm": "2026-12-10T07:55:31.787Z"
+  },
+  {
    "id": "94a016cf7ea5",
    "titulo": "Governo do Reino Unido seleciona a Quantinuum para avançar no desenvolvimento da computação quântica tolerante a falhas",
    "fonte": "TradingView",
@@ -3273,6 +3402,20 @@
    "edital": false,
    "resumo": "Bitcoin apressa defesa quântica e antecipa 2027 ativovirtual.com.br",
    "coletadoEm": "2026-12-07T22:52:01.277Z"
+  },
+  {
+   "id": "e825104c578d",
+   "titulo": "Anthropic e OpenAI antecipam a migração pós-quântica para 2027",
+   "fonte": "CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd01NUlY4VVVfMm5Kc1c0M0U4OEcybmdJcWthSDJaOXdtYVhCNFE1S2p0N2hfbzVHNnZTZS1VRFJReXVpQTlfSTBKRzVBRTduU2RXVXlsclhfRXo5U3pkUW1pU1JuZTEyYU9JcUU2c2pSWk1qd0RmY0RERHdpanowaFI1bEtSSmxma1MyVjlISUJ5WXM?oc=5",
+   "data": "2026-12-05T08:00:00.000Z",
+   "temas": [
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Anthropic e OpenAI antecipam a migração pós-quântica para 2027 CoinMarketCap",
+   "coletadoEm": "2026-12-10T07:55:20.247Z"
   },
   {
    "id": "f8b23ae14246",
@@ -8541,149 +8684,6 @@
    "edital": false,
    "resumo": "Lei de TICs alcança R$ 37 bilhões em P&D e reforça debate sobre soberania tecnológica e semicondutores SET",
    "coletadoEm": "2026-11-26T01:57:21.724Z"
-  },
-  {
-   "id": "6428b03807d9",
-   "titulo": "Bruxelas planeia fundo de 50 mil milhões para impulsionar tecnologias quânticas | União Europeia",
-   "fonte": "Público",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd1JPOTBPNXFSVXFPWmtJYXkwQVZ5NWdNYm5Ta1o2ZS1TZFc4azBKbW55anFXWUJPU283RFd3TTF6MGlsSldncXk2OGJBRnZHRUJWWmFYRmVERHRlTDlfSVVYc2p5MWlqTllTTjVlRUdqQnZtSzAza3FZTEpQbndTODNxa2REZWVEcG1MZEpicUdIVGU5OEZGODBVM0hlMWQyN0F2d3loNGpDYkZqc3FpSXR5RDl2OWRkb2xHNkxTVnNiZUhPa0stdTZiMHZrZw?oc=5",
-   "data": "2026-11-25T18:09:21.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Bruxelas planeia fundo de 50 mil milhões para impulsionar tecnologias quânticas | União Europeia Público",
-   "coletadoEm": "2026-11-25T19:15:48.487Z"
-  },
-  {
-   "id": "1a504afe30b7",
-   "titulo": "Bruxelas planeia fundo de 50 mil milhões de euros para impulsionar tecnologias quânticas",
-   "fonte": "Público",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd1JPOTBPNXFSVXFPWmtJYXkwQVZ5NWdNYm5Ta1o2ZS1TZFc4azBKbW55anFXWUJPU283RFd3TTF6MGlsSldncXk2OGJBRnZHRUJWWmFYRmVERHRlTDlfSVVYc2p5MWlqTllTTjVlRUdqQnZtSzAza3FZTEpQbndTODNxa2REZWVEcG1MZEpicUdIVGU5OEZGODBVM0hlMWQyN0F2d3loNGpDYkZqc3FpSXR5RDl2OWRkb2xHNkxTVnNiZUhPa0stdTZiMHZrZw?oc=5",
-   "data": "2026-11-25T18:09:21.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Bruxelas planeia fundo de 50 mil milhões de euros para impulsionar tecnologias quânticas Público",
-   "coletadoEm": "2026-11-26T01:57:04.982Z"
-  },
-  {
-   "id": "cd81b29c41f8",
-   "titulo": "Mais de 7 milhões de Bitcoins estão expostos a possíveis ataques quânticos e desenvolvedores divergem sobre solução",
-   "fonte": "BitNotícias",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTTF1YWNoSmRtUE0tbXhpX1Rqb3hqRFJKbTVBcEw0Y2ItZmFkZ2dFZmtkLUFpMHR6eWNrZDA0YzdZT0NCcUdsdjhXcGhsNE9QWUtGN2h0WFBKZF9wS3VkUDFUdzluTmdiVTJtZHE1YmFqcHNxNll0OUptSENfUXpRaTJ4QV9XSklQWDJoWmlBdmZ4WFhB?oc=5",
-   "data": "2026-11-25T18:00:20.000Z",
-   "temas": [
-    "financeiro"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Mais de 7 milhões de Bitcoins estão expostos a possíveis ataques quânticos e desenvolvedores divergem sobre solução BitNotícias",
-   "coletadoEm": "2026-11-25T19:15:55.928Z"
-  },
-  {
-   "id": "f426470dc15b",
-   "titulo": "União Europeia anuncia fundo de € 50 bilhões para disputar corrida mundial da computação quântica",
-   "fonte": "Terra",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZlZxQkFVcHlOY0NERVB3Rzd5V2FOVmxuZmRkZ1NzbWlmWWJHMlVpSktIdjBFOXBCN3ltdnBhMnY5a2Frdm0xSkxvYlc2VzY1RlV6d0h3Qzk3X1Y1SmJELWlRVFZDVzcwLWpJcTFJVGx5X1ZMMXo3X05sYmhRTmN3THRGQVU5U1B2T1JzbDQwdmZ5ZFVwbndWS19YZVRsQUxiUVpNcUtLTlgxT1BDMU9MVWMxRERvNWFrbEV4UndYTWZJMjRCYVduOEdrV2RnVmNNVms0YjQ4a3EwQmFYT0tkZ2dELWZpcE14U29mVV9kZE43WG9DSmliOEgwWDlaZExO?oc=5",
-   "data": "2026-11-25T16:31:00.000Z",
-   "temas": [
-    "quantica",
-    "saude",
-    "energia"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "União Europeia anuncia fundo de € 50 bilhões para disputar corrida mundial da computação quântica Terra",
-   "coletadoEm": "2026-11-25T19:15:46.602Z"
-  },
-  {
-   "id": "46c69b2285e2",
-   "titulo": "UE anuncia plano de fundo de €50 bilhões para IA e computação quântica",
-   "fonte": "O Cafezinho",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1ViS1lwVlJUTURNVVBXTmRVTkg4cS1rXzNzZ3J5S3dtcWpvRXBTZWRrVDlXVlR3eXcyTmg1ZU9kRUxaeWdlemUyX3BFWmlaYWF2RzhOUkJmSHFKU1ZjSWhWeUFkN2ZrTDQ1ZjVwOTdnSV9QbjdfQl9adjFqVGF4LUNQMFdVcG1pNWppeUVPTVA0VVJtWm5IMXBvbkhCeHpvUWZXMGI0V0lCRVRfYmfSAbMBQVVfeXFMUFFkcXFmSUlmc21TM1Y3QlBjMXdPR3NEdGZya09MTk1JVnBidWljeldQMkV2REVIaW5vUlU0Q2MyV0FNRmZ3RGoxUDVFN1d0dUxkU3lhM3ZtdnBZM3BuWldSYXBzMVhfZnZfLVpRRFE1NVdPNWZRcVBXby0wYWtYTVBmRUNLcDllUDFyLUlNTGJoQi05aG5VYzdQZUVIWHVyNFloU3k4YVVpZUVZLWRIcEcyOEU?oc=5",
-   "data": "2026-11-25T16:30:00.000Z",
-   "temas": [
-    "quantica",
-    "saude"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "UE anuncia plano de fundo de €50 bilhões para IA e computação quântica O Cafezinho",
-   "coletadoEm": "2026-11-25T19:15:46.604Z"
-  },
-  {
-   "id": "ff019668e130",
-   "titulo": "UE propõe fundo de tecnologia de €50 bilhões e Lei Quântica em meio a riscos para as criptomoedas",
-   "fonte": "CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV0lJRUp2MW45QmhiYkUyNVQ0anZzYlhKYmpjYmZ2cDItXy1YcnpIc015T1Y2SVVsSHVoSTRNOGFpOTN6VFNVRmkxaE1aTUZvUDRsR25TcElkZG1CeXUtdGMwVlZHeUtTMk9MQlA4RkdYTnNYd2pINUYzUjR4NmR2LXhEVG4xN1lWN0RSUWpJZWpQTkk?oc=5",
-   "data": "2026-11-25T16:27:21.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "UE propõe fundo de tecnologia de €50 bilhões e Lei Quântica em meio a riscos para as criptomoedas CoinMarketCap",
-   "coletadoEm": "2026-11-29T17:51:15.383Z"
-  },
-  {
-   "id": "b238d76bbb77",
-   "titulo": "A União Europeia planeja investir 50 bilhões de euros para promover a inteligência artificial e a computação quântica.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObHNPRXJZZ1VST3BhaEpqdzFYeE1TSnV0NHJRTlpRRDREWVBUZDktSFpmVGFmazYzamdKd1ljejFfejU3LXM0LUNqVDVjdUFkczh6ZVJacVNlLWRwLTRoUzlzYUJQWjEyQkNmUkJmLVBpRHhna3lhdFQ0UFhISmVZaTREUFNTRl9vaGJtdnZ1QndzaDh2WHZyN043dEJMaVhoSmdLSzdn?oc=5",
-   "data": "2026-11-25T16:00:14.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "A União Europeia planeja investir 50 bilhões de euros para promover a inteligência artificial e a computação quântica. Vietnam.vn",
-   "coletadoEm": "2026-11-25T19:15:46.606Z"
-  },
-  {
-   "id": "e9f648073ef9",
-   "titulo": "Amazon investe em P&D quase o dobro de toda a América Latina e Caribe",
-   "fonte": "TeleSíntese",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV3dEcjBQMl91WXBiYTJsdXpQZEZxS1ZoWDJTQmJydGNRdzJBZ01QY1Bib3pLa1VUQ3NKaFBfQ0RnMTR5UFlub0xIVDR5a2haSVdNaV9yZ1ZZSC0yNWxTWWFDV2FvZGY4MEMyV010ckVLMy1QSG1DYjdXakZSN3RRZ0FIR1lSTm9EaUNBdkI5VWNRSmI2LTNRa3ZfYmg?oc=5",
-   "data": "2026-11-25T14:58:48.000Z",
-   "temas": [
-    "pdi"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Amazon investe em P&D quase o dobro de toda a América Latina e Caribe TeleSíntese",
-   "coletadoEm": "2026-11-25T19:16:05.388Z"
-  },
-  {
-   "id": "190b307778ea",
-   "titulo": "Fundação Ethereum sugere a adoção do Keccak-256 como esquema de hash pós-quântico",
-   "fonte": "WEEX",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR0xmRzAwMHdqQTFKVk16OFZIWG50YU53T0VkcUtsQmZaQXpBQ2JkVkhEMG9RbktEaTZZRVVVcXc4TUlvcXB1dktmRm5sc3VIeGdqWUNrNGcta0ZGaVlFY0RmV0RhdHlnd0g2b0M4cGd0TUtzODFhb2FlVW9MVTZyM0xZMFhieUNhTDN0dXp1dlZDQ0VULXpXY1hXWmluTnhJdjhqcHlaMVJRTGQ1MEcwSWFyMmdvOEQxZDlxSnhTV0YtcFh3U29RX3hMQkg3WFdzSEE?oc=5",
-   "data": "2026-11-25T14:57:24.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Fundação Ethereum sugere a adoção do Keccak-256 como esquema de hash pós-quântico WEEX",
-   "coletadoEm": "2026-11-30T22:35:42.073Z"
-  },
-  {
-   "id": "7b169895ff75",
-   "titulo": "Lei do Bem abre oportunidades para empresas investirem em inovação e desenvolvimento no Pará",
-   "fonte": "RedePará",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNY3gwcU9tSkZzOFI0SE5lRlZiQl9zcTFTZHdpVHcybHR0dTN6Q1QxTVF6MmhHUjYtbzZTVHktOXRPMS01VHFkQ0NZMTZSdXlQeGFnM3E0WEM4SzVETWcxcVU0VHFvcU54WldjUW5BaE1DTmdlaE05MXpLTnJVN1c1ckhxbmR6UTFvMm12eGFqMHRSQW1SUUFXRmpacHNoN2E5TTRFYWxKYU54VGRUcDRIek00RVlCSGhEMzhYSlVUbE9sd210dXJjX2tFMA?oc=5",
-   "data": "2026-11-25T14:56:54.000Z",
-   "temas": [
-    "pdi"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Lei do Bem abre oportunidades para empresas investirem em inovação e desenvolvimento no Pará RedePará",
-   "coletadoEm": "2026-11-25T19:16:05.388Z"
   }
  ]
 }
