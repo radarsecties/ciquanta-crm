@@ -878,7 +878,8 @@
    "erro": "fetch failed",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-11T09:27:30.729Z"
   },
   "ref-inpe": {
    "verificadoEm": "2026-11-17T18:35:27.356Z",
@@ -896,7 +897,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-11T09:27:30.797Z"
   },
   "ref-cemaden": {
    "verificadoEm": "2026-11-17T18:35:29.870Z",
@@ -1204,7 +1206,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "http://linkedin.com/company/casa-dos-ventos-energias-renov-veis"
+   "linkedin": "http://linkedin.com/company/casa-dos-ventos-energias-renov-veis",
+   "buscaWebEm": "2026-12-11T09:27:30.878Z"
   },
   "ref-petrobras": {
    "verificadoEm": "2026-12-11T02:38:54.323Z",
@@ -1356,7 +1359,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-11T09:27:30.073Z"
   },
   "ref-vibra-energia": {
    "verificadoEm": "2026-11-17T18:36:50.249Z",
@@ -1364,7 +1368,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/vibra-energia"
+   "linkedin": "https://www.linkedin.com/company/vibra-energia",
+   "buscaWebEm": "2026-12-11T09:27:30.959Z"
   },
   "ref-transpetro": {
    "verificadoEm": "2026-11-17T18:36:50.646Z",
@@ -1572,7 +1577,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-11T09:27:30.190Z"
   },
   "ref-alpargatas": {
    "verificadoEm": "2026-12-11T02:38:53.965Z",
@@ -1846,7 +1852,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-11T09:27:30.262Z"
   },
   "ref-latam-brasil": {
    "verificadoEm": "2026-11-18T01:20:08.627Z",
@@ -2036,7 +2043,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-11T09:27:30.331Z"
   },
   "ref-volkswagen-do-brasil": {
    "verificadoEm": "2026-11-18T01:20:24.512Z",
@@ -2054,7 +2062,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-11T09:27:30.406Z"
   },
   "ref-porto-de-suape": {
    "verificadoEm": "2026-11-18T01:20:25.496Z",
@@ -2071,7 +2080,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-11T09:27:30.487Z"
   },
   "ref-embraer": {
    "verificadoEm": "2026-11-18T01:20:29.311Z",
@@ -2164,7 +2174,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-11T09:27:30.570Z"
   },
   "ref-tim-brasil": {
    "verificadoEm": "2026-11-18T01:20:44.570Z",
@@ -2191,7 +2202,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-11T09:27:30.652Z"
   },
   "ref-nokia-brasil": {
    "verificadoEm": "2026-11-18T01:20:51.043Z",
@@ -3976,5 +3988,5 @@
    "buscaWebEm": "2026-12-08T06:16:46.866Z"
   }
  },
- "atualizadoEm": "2026-12-11T02:39:23.080Z"
+ "atualizadoEm": "2026-12-11T09:27:31.046Z"
 }

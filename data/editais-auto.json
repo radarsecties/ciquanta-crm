@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-11T02:38:53.399Z",
+ "atualizadoEm": "2026-12-11T09:27:27.782Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
   {
@@ -131,6 +131,16 @@
    "prazo": "",
    "fonte": "Google Notícias",
    "coletadoEm": "2026-12-04T17:58:33.101Z"
+  },
+  {
+   "id": "ed-d7132eb9b4aa",
+   "titulo": "MAI/DAI - CNPq/Embrapii: chamada de mestrado e doutorado acadêmico para inovação tem inscrições abertas até 12/02 — Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+   "orgao": "Governo Federal",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNRklaNnFULU1QVE5aQjRiU1lGYzFFYmc2QWFWZTZOQTRXU1hRVEUwYkRqWXdYM2dsQ21oYlRuRy1UeXFtNmVTbnEyTnp3ZkJqaDBlTjUxald5UWZ2TG5UaDRVbHFWLXRKUzdPMnV6MjU2ZnpuRi1JbUVsQTBCZjBNaGtacTJOQ0t3cjEyZW5oSjBOMi1LLUw1bkhGMTEyczJ4Nnp1TzBlaHlDU284aFhUenhkeDNmOXp1dVV6emQ4T3N0M1lPTV9LRC1DcHVHNk1nemE5ZTdTZ0QtUklsRFVHNmZlbkVGdkpmT3pQaEExdHR4dldTTHVaYlY4cDhmRlN2LTIzREZHdGF2WFcxb21sTU9PSEhZSms3eDBWTUxxS2RxNlU2MW04QzRLNk0?oc=5",
+   "publicado": "2026-12-02T08:00:00.000Z",
+   "prazo": "2027-02-12",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-11T09:27:16.479Z"
   },
   {
    "id": "ed-639af8104184",

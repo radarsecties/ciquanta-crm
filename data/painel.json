@@ -1,15 +1,15 @@
 {
- "coletadoEm": "2026-12-11T02:38:19.595Z",
+ "coletadoEm": "2026-12-11T09:26:51.320Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-10T23:38",
-  "total": 169,
-  "pessoas": 159,
+  "atualizado": "2026-12-11T06:26",
+  "total": 170,
+  "pessoas": 160,
   "instituicoes": 10,
   "ufs": 19,
-  "cidades": 64,
-  "fora": 0.6094674556213018,
+  "cidades": 65,
+  "fora": 0.611764705882353,
   "porUf": [
    {
     "uf": "PB",
@@ -36,6 +36,12 @@
     "total": 7
    },
    {
+    "uf": "RJ",
+    "pessoas": 7,
+    "insts": 0,
+    "total": 7
+   },
+   {
     "uf": "AM",
     "pessoas": 6,
     "insts": 0,
@@ -43,12 +49,6 @@
    },
    {
     "uf": "PR",
-    "pessoas": 6,
-    "insts": 0,
-    "total": 6
-   },
-   {
-    "uf": "RJ",
     "pessoas": 6,
     "insts": 0,
     "total": 6
@@ -133,7 +133,7 @@
    },
    {
     "r": "Sudeste",
-    "n": 37
+    "n": 38
    },
    {
     "r": "Sul",
@@ -333,9 +333,14 @@
     "dia": "2026-12-10",
     "n": 7,
     "acum": 169
+   },
+   {
+    "dia": "2026-12-11",
+    "n": 1,
+    "acum": 170
    }
   ],
-  "cad7": 64,
+  "cad7": 58,
   "prev": 16,
   "rec": 329,
   "img": 0.8770491803278688,
@@ -379,7 +384,7 @@
    }
   ],
   "exp": [
-   23,
+   24,
    71,
    59
   ],
@@ -394,6 +399,10 @@
    },
    {
     "r": "PB",
+    "n": 2
+   },
+   {
+    "r": "RJ",
     "n": 2
    },
    {
@@ -413,10 +422,6 @@
     "n": 1
    },
    {
-    "r": "RJ",
-    "n": 1
-   },
-   {
     "r": "RN",
     "n": 1
    }
@@ -424,22 +429,22 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 124,
+    "n": 125,
     "b": 9
    },
    {
     "r": "IA e computação quântica",
-    "n": 124,
+    "n": 125,
     "b": 9
    },
    {
     "r": "Algoritmos e software quântico",
-    "n": 105,
+    "n": 106,
     "b": 9
    },
    {
     "r": "Otimização",
-    "n": 75,
+    "n": 76,
     "b": 9
    },
    {
@@ -449,7 +454,7 @@
    },
    {
     "r": "Criptografia pós-quântica",
-    "n": 61,
+    "n": 62,
     "b": 4
    },
    {
@@ -480,7 +485,7 @@
    },
    {
     "r": "Empreendedor(a)",
-    "n": 28
+    "n": 29
    },
    {
     "r": "Profissional da indústria",
@@ -763,8 +768,8 @@
   },
   {
    "dia": "2026-12-11",
-   "cadastros": 169,
-   "pessoas": 159,
+   "cadastros": 170,
+   "pessoas": 160,
    "instituicoes": 10,
    "ufs": 19,
    "previstos": 16,
