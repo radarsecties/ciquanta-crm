@@ -1,7 +1,17 @@
 {
- "atualizadoEm": "2026-12-10T07:55:45.374Z",
+ "atualizadoEm": "2026-12-11T02:38:53.399Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
+  {
+   "id": "ed-cfe0a03cd4fd",
+   "titulo": "Paraná abre chamada de R$ 20 milhões para pesquisa genética no agro",
+   "orgao": "O Presente Rural",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYjluR2ZEZ2VCS25RQl82SGJrQlpmMGhySlVjWjcxQ2V6T050dXA4bmE1U3hvRk51bG9CUHc0MFhZWkdPM2tyNXlWZTN5dFlPcGVrekNDNHp0dFBUZ1BpaWo4UXV0QW1WWXNVb0ktaDRLWjhMRGh2OWctOVVBM2phNkRFS3VLV3pFbXpCN2xzbGlsemFMaXVhSWtBZmszUQ?oc=5",
+   "publicado": "2026-12-10T00:49:36.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-11T02:38:43.525Z"
+  },
   {
    "id": "ed-ff28a4ea5de4",
    "titulo": "Programa \"Antes que Aconteça\" faz aporte de R$ 1 milhão a chamada do CNPq para pesquisas sobre violência de gênero; inscrições até 02/03",
@@ -81,6 +91,16 @@
    "prazo": "",
    "fonte": "Google Notícias",
    "coletadoEm": "2026-12-07T22:52:14.903Z"
+  },
+  {
+   "id": "ed-08228228748d",
+   "titulo": "CNPq lança chamada para pesquisas sobre violência de gênero com participação da UEPB na articulação da proposta",
+   "orgao": "UEPB",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdzVtNUZZd2VQREd0b1VjLTZJQlNaQzBhbGI4OGZuS2pIWUo5dW84czRSWlhUZ0RJTE5EYnFCemhHUWNETXIxX1FoT2NDWEJ4NFA1NllhQXlteHhHcnBIbGhZRVZCQ0YzWFRybFRSYlJHN2dkeW50V0pVeDk1OHY0dFJzOUd2bW5RNWVpZUl1dUlMaTdnWVF4QnpoZEF6ZEN5cEduY1JnWjQ2YktvblNPMG9fNWd0VmgxODNwdE9FQ3YxZXlnNHBJU0xsT0k?oc=5",
+   "publicado": "2026-12-03T14:32:20.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-11T02:38:43.525Z"
   },
   {
    "id": "ed-8f23f0791bd1",

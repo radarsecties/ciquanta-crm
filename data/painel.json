@@ -1,27 +1,27 @@
 {
- "coletadoEm": "2026-12-10T07:55:12.349Z",
+ "coletadoEm": "2026-12-11T02:38:19.595Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-10T04:55",
-  "total": 163,
-  "pessoas": 153,
+  "atualizado": "2026-12-10T23:38",
+  "total": 169,
+  "pessoas": 159,
   "instituicoes": 10,
   "ufs": 19,
   "cidades": 64,
-  "fora": 0.6012269938650306,
+  "fora": 0.6094674556213018,
   "porUf": [
    {
     "uf": "PB",
-    "pessoas": 62,
+    "pessoas": 63,
     "insts": 3,
-    "total": 65
+    "total": 66
    },
    {
     "uf": "SP",
-    "pessoas": 22,
+    "pessoas": 25,
     "insts": 2,
-    "total": 24
+    "total": 27
    },
    {
     "uf": "PE",
@@ -30,13 +30,13 @@
     "total": 18
    },
    {
-    "uf": "AM",
-    "pessoas": 6,
+    "uf": "GO",
+    "pessoas": 7,
     "insts": 0,
-    "total": 6
+    "total": 7
    },
    {
-    "uf": "GO",
+    "uf": "AM",
     "pessoas": 6,
     "insts": 0,
     "total": 6
@@ -49,9 +49,9 @@
    },
    {
     "uf": "RJ",
-    "pessoas": 5,
+    "pessoas": 6,
     "insts": 0,
-    "total": 5
+    "total": 6
    },
    {
     "uf": "AL",
@@ -129,11 +129,11 @@
   "regioes": [
    {
     "r": "Nordeste",
-    "n": 98
+    "n": 99
    },
    {
     "r": "Sudeste",
-    "n": 33
+    "n": 37
    },
    {
     "r": "Sul",
@@ -141,7 +141,7 @@
    },
    {
     "r": "Centro-Oeste",
-    "n": 10
+    "n": 11
    },
    {
     "r": "Norte",
@@ -331,11 +331,11 @@
    },
    {
     "dia": "2026-12-10",
-    "n": 1,
-    "acum": 163
+    "n": 7,
+    "acum": 169
    }
   ],
-  "cad7": 58,
+  "cad7": 64,
   "prev": 16,
   "rec": 329,
   "img": 0.8770491803278688,
@@ -380,8 +380,8 @@
   ],
   "exp": [
    23,
-   66,
-   58
+   71,
+   59
   ],
   "atuantesUf": [
    {
@@ -424,71 +424,71 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 119,
+    "n": 124,
     "b": 9
    },
    {
     "r": "IA e computação quântica",
-    "n": 119,
+    "n": 124,
     "b": 9
    },
    {
     "r": "Algoritmos e software quântico",
-    "n": 100,
+    "n": 105,
     "b": 9
    },
    {
     "r": "Otimização",
-    "n": 73,
+    "n": 75,
     "b": 9
    },
    {
     "r": "Comunicação quântica",
-    "n": 59,
+    "n": 64,
     "b": 5
    },
    {
     "r": "Criptografia pós-quântica",
-    "n": 59,
+    "n": 61,
     "b": 4
    },
    {
     "r": "Hardware e qubits supercondutores",
-    "n": 57,
+    "n": 60,
     "b": 3
    },
    {
     "r": "Simulação de moléculas e materiais",
-    "n": 38,
+    "n": 39,
     "b": 7
    },
    {
     "r": "Materiais quânticos",
-    "n": 39,
+    "n": 40,
     "b": 3
    },
    {
     "r": "Sensores e metrologia quântica",
-    "n": 30,
+    "n": 32,
     "b": 5
    }
   ],
   "categorias": [
    {
     "r": "Estudante de graduação",
-    "n": 46
-   },
-   {
-    "r": "Profissional da indústria",
-    "n": 27
+    "n": 48
    },
    {
     "r": "Empreendedor(a)",
-    "n": 26
+    "n": 28
+   },
+   {
+    "r": "Profissional da indústria",
+    "n": 28
    },
    {
     "r": "Pesquisador(a)",
-    "n": 20
+    "n": 21
    },
    {
     "r": "Mestrando(a) ou doutorando(a)",
@@ -756,6 +756,15 @@
    "dia": "2026-12-10",
    "cadastros": 163,
    "pessoas": 153,
+   "instituicoes": 10,
+   "ufs": 19,
+   "previstos": 16,
+   "recebidos": 329
+  },
+  {
+   "dia": "2026-12-11",
+   "cadastros": 169,
+   "pessoas": 159,
    "instituicoes": 10,
    "ufs": 19,
    "previstos": 16,
