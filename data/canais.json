@@ -1402,7 +1402,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-12T02:29:36.607Z"
   },
   "ref-vale": {
    "verificadoEm": "2026-11-17T18:36:54.167Z",
@@ -1493,7 +1494,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "http://www.linkedin.com/company/alcoa"
+   "linkedin": "http://www.linkedin.com/company/alcoa",
+   "buscaWebEm": "2026-12-12T02:29:36.666Z"
   },
   "ref-dow-brasil": {
    "verificadoEm": "2026-11-17T18:37:04.727Z",
@@ -1587,7 +1589,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-12T02:29:37.054Z"
   },
   "ref-siemens-brasil": {
    "verificadoEm": "2026-11-17T18:37:18.186Z",
@@ -1647,7 +1650,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/romi-sa"
+   "linkedin": "https://www.linkedin.com/company/romi-sa",
+   "buscaWebEm": "2026-12-12T02:29:36.928Z"
   },
   "ref-positivo-tecnologia": {
    "verificadoEm": "2026-11-17T18:37:28.031Z",
@@ -3986,7 +3990,47 @@
    "emails": [],
    "status": "ok",
    "buscaWebEm": "2026-12-08T06:16:46.866Z"
+  },
+  "ref-anglo-american-brasil": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-12T02:29:36.534Z"
+  },
+  "ref-oxiteno-indorama": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-12T02:29:36.728Z"
+  },
+  "ref-abb-brasil": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-12T02:29:36.801Z"
+  },
+  "ref-schneider-electric-brasil": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-12T02:29:36.863Z"
+  },
+  "ref-whirlpool-brasil": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-12T02:29:36.991Z"
+  },
+  "ref-chipus-microelectronics": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-12T02:29:37.118Z"
+  },
+  "ref-multi": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-12T02:29:37.178Z"
+  },
+  "ref-flex-brasil": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-12T02:29:37.245Z"
   }
  },
- "atualizadoEm": "2026-12-11T09:27:31.046Z"
+ "atualizadoEm": "2026-12-12T02:29:37.305Z"
 }

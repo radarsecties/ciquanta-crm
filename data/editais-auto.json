@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-11T09:27:27.782Z",
+ "atualizadoEm": "2026-12-12T02:29:34.891Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
   {
@@ -171,6 +171,16 @@
    "prazo": "",
    "fonte": "Agência FAPESP",
    "coletadoEm": "2026-12-01T08:45:31.213Z"
+  },
+  {
+   "id": "ed-a2ef1d0ae104",
+   "titulo": "Finep lança edital de R$ 120 milhões para pesquisa em saúde",
+   "orgao": "Jornal de Brasília",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR0F0eFN2a25fdlBOcjJNYklpRXRQWE1id29EdzF3S3ZQMU5RdnpObXRsOW9lZFAwWWNvQldnMkVBZFVaZVU3TFJBUHRhN0NFa0JIN1NZYm5LRVJhQy1LNmxtajBIZklfTk1tbERDUldlN18xZG1jMmRmb0hHcDA1RTl1Q0dhTnFlSDlzVENaTGNLZHJVelgtTHNOUWprYTIwaEk4c3hCRG1kVTlmU0l4QUxlUm5XTE1PWEVmdTExRQ?oc=5",
+   "publicado": "2026-12-01T08:00:00.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-12T02:29:21.033Z"
   },
   {
    "id": "ed-326457d0316f",
