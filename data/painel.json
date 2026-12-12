@@ -1,9 +1,9 @@
 {
- "coletadoEm": "2026-12-12T02:28:59.635Z",
+ "coletadoEm": "2026-12-12T09:56:35.120Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-11T23:28",
+  "atualizado": "2026-12-12T06:56",
   "total": 175,
   "pessoas": 165,
   "instituicoes": 10,
@@ -338,26 +338,19 @@
     "dia": "2026-12-11",
     "n": 6,
     "acum": 175
+   },
+   {
+    "dia": "2026-12-12",
+    "n": 0,
+    "acum": 175
    }
   ],
-  "cad7": 63,
-  "prev": 16,
+  "cad7": 62,
+  "prev": 12,
   "rec": 329,
   "img": 0.8770491803278688,
   "not": 0.7049180327868853,
   "sessoes": [
-   {
-    "data": "2026-12-11",
-    "hora": "09:00",
-    "conf": 0,
-    "pend": 3
-   },
-   {
-    "data": "2026-12-11",
-    "hora": "10:30",
-    "conf": 0,
-    "pend": 1
-   },
    {
     "data": "2026-12-18",
     "hora": "15:30",
@@ -781,7 +774,7 @@
    "pessoas": 165,
    "instituicoes": 10,
    "ufs": 19,
-   "previstos": 16,
+   "previstos": 12,
    "recebidos": 329
   }
  ]

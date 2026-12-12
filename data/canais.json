@@ -1810,7 +1810,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-12T09:57:09.568Z"
   },
   "ref-motorola-mobility": {
    "verificadoEm": "2026-11-18T01:20:02.900Z",
@@ -1960,7 +1961,8 @@
     }
    ],
    "cnpj": "07575651000159",
-   "linkedin": "https://www.linkedin.com/company/gol"
+   "linkedin": "https://www.linkedin.com/company/gol",
+   "buscaWebEm": "2026-12-12T09:57:09.716Z"
   },
   "ref-jsl": {
    "verificadoEm": "2026-11-18T01:20:11.883Z",
@@ -1968,7 +1970,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/jsl-s"
+   "linkedin": "https://www.linkedin.com/company/jsl-s",
+   "buscaWebEm": "2026-12-12T09:57:09.651Z"
   },
   "ref-santos-brasil": {
    "verificadoEm": "2026-11-18T01:20:14.390Z",
@@ -1976,7 +1979,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "02762121000953",
-   "linkedin": "https://www.linkedin.com/company/santos-brasil"
+   "linkedin": "https://www.linkedin.com/company/santos-brasil",
+   "buscaWebEm": "2026-12-12T09:57:09.850Z"
   },
   "ref-stellantis": {
    "verificadoEm": "2026-11-18T01:20:16.697Z",
@@ -2075,7 +2079,8 @@
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://pt.linkedin.com/company/complexo-industrial-portu"
+   "linkedin": "https://pt.linkedin.com/company/complexo-industrial-portu",
+   "buscaWebEm": "2026-12-12T09:57:10.047Z"
   },
   "ref-ita-instituto-tecnologico-de-aeronautica": {
    "verificadoEm": "2026-12-11T02:38:54.759Z",
@@ -2136,7 +2141,8 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/loggi"
+   "linkedin": "https://www.linkedin.com/company/loggi",
+   "buscaWebEm": "2026-12-12T09:57:09.982Z"
   },
   "ref-ministerio-da-defesa": {
    "verificadoEm": "2026-11-18T01:20:38.129Z",
@@ -4030,7 +4036,37 @@
    "emails": [],
    "status": "ok",
    "buscaWebEm": "2026-12-12T02:29:37.245Z"
+  },
+  "ref-motiva-ccr": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-12T09:57:09.784Z"
+  },
+  "ref-hidrovias-do-brasil": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-12T09:57:09.915Z"
+  },
+  "ref-renault-do-brasil": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-12T09:57:10.108Z"
+  },
+  "ref-hyundai-motor-brasil": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-12T09:57:10.174Z"
+  },
+  "ref-mercedes-benz-do-brasil": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-12T09:57:10.240Z"
+  },
+  "ref-scania-brasil": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-12T09:57:10.306Z"
   }
  },
- "atualizadoEm": "2026-12-12T02:29:37.305Z"
+ "atualizadoEm": "2026-12-12T09:57:10.379Z"
 }

@@ -1,7 +1,49 @@
 {
- "atualizadoEm": "2026-12-12T02:29:34.888Z",
+ "atualizadoEm": "2026-12-12T09:57:07.501Z",
  "aviso": "Títulos e links de notícias públicas; o conteúdo pertence a cada veículo.",
  "itens": [
+  {
+   "id": "56ba783617f2",
+   "titulo": "Os EUA propõem o endurecimento dos controles de exportação da tecnologia de computação quântica.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNV9rdkdzWnFmSFZiV1l0RXQtUmV6QXRWVmRQaGxRQ0lnME9RaUNfQnQ4bU5fTTdJSVotUWQ5TGh1U2Zqd3lxSGU1TVkyQzRNaDExOC1PdEEyUE13SnJsREdUY0JWNUNQZkJMckgyMkVmejZuamVla0NXZG80RENxbUdrSlZOR2J3Wlc4eFB0ZnAxYU0?oc=5",
+   "data": "2026-12-12T06:43:58.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Os EUA propõem o endurecimento dos controles de exportação da tecnologia de computação quântica. Vietnam.vn",
+   "coletadoEm": "2026-12-12T09:56:37.422Z"
+  },
+  {
+   "id": "5380b3bb6da9",
+   "titulo": "Mercado de emulsificadores de laboratório até 2035: P&D em biológicos e nanomateriais impulsiona o crescimento - Notícias e Estatísticas",
+   "fonte": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTFZ1bjFtelRFMm9Rb0prUGtUakJFcE0wbjVXRGRNTlZmTjg3MWNNcTZ1cGptb0p1Q05Uc094anRvSzhTVS1iS1Rqei1KTW52TXhHUkF5UUpPSi1BSVhVWHhfZzBFUk1xNlYxUThvRzNiRDh2TFRhcXVjb1lHWjN2R3B2QVFFQi1HMjVEZk5vdWptMmNPMnl0X1NkbGoyZ084VlNFY3cySTlKdTR3MGhoOVJCaG41cWpPWU0zc0NzSWdzdTJLd1FxQ01n?oc=5",
+   "data": "2026-12-12T05:01:31.000Z",
+   "temas": [
+    "pdi"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Mercado de emulsificadores de laboratório até 2035: P&D em biológicos e nanomateriais impulsiona o crescimento - Notícias e Estatísticas IndexBox",
+   "coletadoEm": "2026-12-12T09:56:54.570Z"
+  },
+  {
+   "id": "7c4872c59f1d",
+   "titulo": "Google vai instalar seu primeiro supercomputador quântico no MIT",
+   "fonte": "Google Discovery",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLVFaelZndldXMlVzdmVJWG1Zb1FmOUMtbFc0RmdZNnRGeTZwaUxsalZuQkZMSG9vakFoUER4TjdjSUZSVlFwZHRSU3JRbi1uTnBEUW5WZFY0SzNxTlhZMFJMUnZLR0tiWGlkWHBWQWJPZzZ4UTZyWGt0aXlKaDNKME1peWZUc0ZLenRSelBUZ2dBS01FMF9YaDJyQWhGUk53anQ5MQ?oc=5",
+   "data": "2026-12-12T02:33:51.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Google vai instalar seu primeiro supercomputador quântico no MIT Google Discovery",
+   "coletadoEm": "2026-12-12T09:56:35.541Z"
+  },
   {
    "id": "0c60823713bb",
    "titulo": "EUA vão controlar exportação de tecnologia quântica",
@@ -145,6 +187,20 @@
    "coletadoEm": "2026-12-12T02:29:00.049Z"
   },
   {
+   "id": "a37a7c4ec5b0",
+   "titulo": "Emulzint amplia atuação em P&D para indústrias de panificação e confeitaria",
+   "fonte": "Giro News",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMzBUQ0Z2Z1JDWnAxeExNZEh1QWUzRWc2d2JTWWtMbE52eEtST2FZLTc3NGF5S2pBaUtKRl84OXZnR2habjZrWHJxUjZpLUMxdWhlUWRTLUJ0RTFWM2lhUE5mS0tZX1Z1ZUhmLUhGUVd5SmlYTWk5T1VmSmY1a1hVMjVCX0pUd3NkTFVLMmVob3lSQnduWnpZWGtWOFJFb2FBejdTblFNSjdoQldnM3c?oc=5",
+   "data": "2026-12-11T19:17:51.000Z",
+   "temas": [
+    "pdi"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Emulzint amplia atuação em P&D para indústrias de panificação e confeitaria Giro News",
+   "coletadoEm": "2026-12-12T09:56:54.570Z"
+  },
+  {
    "id": "10486d4ad505",
    "titulo": "US$ 30 bilhões em Bitcoin vulnerável à computação quântica foram transferidos para endereços mais seguros em uma semana",
    "fonte": "CoinMarketCap",
@@ -171,6 +227,20 @@
    "edital": false,
    "resumo": "Vietnã e Rússia promovem cooperação em pesquisa e desenvolvimento de tecnologia quântica. Vietnam.vn",
    "coletadoEm": "2026-12-12T02:29:01.917Z"
+  },
+  {
+   "id": "cbb8ac0c151e",
+   "titulo": "Google estima que 13 computadores quânticos poderiam quebrar bitcoin em 21 segundos",
+   "fonte": "BitNotícias",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOHEzOC1iSFNmWkl2RDJKT0w0bEJJRENXVFgtczZkU25uN2p3UktDVDZVLTN6bnU0V3dRdEJNVjlZZTdOVUozMWxhRTFXRDdrRFk3bUhMeWVKbVpXN1BOWjBIRnZZd2RIZm40T0JDZXJ2cThFRnpEX2JpSWZCNkkwQklHWDkxa1F2S3lJR2wySEdfWWZhbS1CVGMzaTVkU3Np?oc=5",
+   "data": "2026-12-11T18:30:00.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Google estima que 13 computadores quânticos poderiam quebrar bitcoin em 21 segundos BitNotícias",
+   "coletadoEm": "2026-12-12T09:56:35.541Z"
   },
   {
    "id": "d3a9be101ea3",
@@ -281,13 +351,42 @@
    "coletadoEm": "2026-12-12T02:29:30.712Z"
   },
   {
+   "id": "2165cb4b776f",
+   "titulo": "Zcash ativa assinaturas pós-quânticas em testnet",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3VIbW9wSlBVVGJveWVXUTRaa29wQU1SYmlBRWlVSjBnZnYwRFZnSjJWaElrLXV3aC1BSzNQQUQ1Rl9lSUhlMFBwb2tqNGVfM0ViRW5OTzBjLURoSjZGd3dVOWIweFZoYkpKVzFta2RvakZYZGNnblpNcjcxbmNRbnhVTi1uUndRS3ZhcWthbFNyR3hneGlXYmt4b0ZKMmI2clVCOXBn?oc=5",
+   "data": "2026-12-11T13:17:00.000Z",
+   "temas": [
+    "energia"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Zcash ativa assinaturas pós-quânticas em testnet SpaceMoney",
+   "coletadoEm": "2026-12-12T09:56:48.921Z"
+  },
+  {
+   "id": "1cd346d5ad8d",
+   "titulo": "Co-fundador da Tezos propõe “chaves de resgate” de emergência em atualização pós-quântica",
+   "fonte": "Cointelegraph Brasil",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY2lpRG9JVDN0MUczOWNfTDJtaDN0ZmREUFI1Q1VnWmM4ZThHczY1Q1Q1NzhRRU5JT3VrdjBwWkQxcEZNU3pkaURRSTlON0t2aDcxcTBaTTVIamtUbkp1Y0JkdFEyekkxVnNhZWdRWlh0TnVycjhqYTZDZUVvN3VvX2xnb1AtUGdyQTFtak9tNDZybmZhVDJYa0R4amhvaDI3S3FUU2VJcw?oc=5",
+   "data": "2026-12-11T13:01:26.000Z",
+   "temas": [
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Co-fundador da Tezos propõe “chaves de resgate” de emergência em atualização pós-quântica Cointelegraph Brasil",
+   "coletadoEm": "2026-12-12T09:56:43.064Z"
+  },
+  {
    "id": "b0ae1d42fe30",
    "titulo": "Criptografia pós-quântica: por que bancos aceleram a migração",
    "fonte": "iMasters",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlxS3J5RXBmNzBkYWdPZmpiWno0SHlUREZxb09rZ0NoMXZqVDlYQ29sWnF2MjVtMTBMSkJUYU9tZGdZZ1FDcW5QRFc3QlgyWG1ia1pOMTRVeURRaU91b1RlYjNrNG5MWkdybWhsamNRTWoxR2ZweEJEWC1zZGdfNlZfTHhhbFJUZWRkTktONElJQVc1NGRxTEhwNW5wZzAtTGEyTHV6dU4zckk?oc=5",
    "data": "2026-12-11T12:03:04.000Z",
    "temas": [
-    "seguranca"
+    "seguranca",
+    "financeiro"
    ],
    "orgs": [],
    "edital": false,
@@ -1007,6 +1106,20 @@
    "edital": false,
    "resumo": "Zcash: avanço em assinaturas resistentes à computação quântica pode melhorar o sentimento do mercado? Traders Union",
    "coletadoEm": "2026-12-11T02:38:33.831Z"
+  },
+  {
+   "id": "cf4341818d95",
+   "titulo": "IBM projeta potencial de receita anual de US$ 30 bilhões com computação quântica",
+   "fonte": "remio",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FRzhCclV5ZnVQX0Q0M0V1OHBFa0k5d3BfSmphaVA2R3lLRGY2cGx1ZExXNlh0NGV4T0lJWlYwRDNMMTV2bnFpR1QxVDgzZXk1T2RTRWp1Vkh2cEhIUmVsMFB1ZU9ua0tGbmd1R3dUeDhvNzc0aFB2ejBLbFk?oc=5",
+   "data": "2026-12-10T08:00:00.000Z",
+   "temas": [
+    "financeiro"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "IBM projeta potencial de receita anual de US$ 30 bilhões com computação quântica remio",
+   "coletadoEm": "2026-12-12T09:56:45.015Z"
   },
   {
    "id": "7b4f098052f0",
@@ -8567,120 +8680,6 @@
    "orgs": [],
    "edital": false,
    "resumo": "Fireblocks reduz o custo dos gastos de Bitcoin resistentes à computação quântica para cerca de US$ 3 CoinMarketCap",
-   "coletadoEm": "2026-12-02T06:55:44.682Z"
-  },
-  {
-   "id": "c3a0ca3e65bb",
-   "titulo": "Anthropic utiliza IA para investigar possíveis fragilidades na criptografia pós-quântica",
-   "fonte": "Cyber Security Brazil",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWXJwMnIxcnlsbWxVZEpOZGUtRU5ISzNwcnNKazJPWFJoenZtRkZvM29yaUY4Wmt0aTBwekNYM3F3SjB0ZmJaM1IzQlZDVWg4c2Q5X1JjYXF1ZnBYWExyVXNPQkU0MTZpaTJtdmlBaTlUaFBoOEo0S1FpU2RVWkdOblh6NDY0WUtfd2R6TUp2bVZURHp5Zy1wOThNYTM0R1NqdVozWGZ3RndVVk1vcWRUeml2ek9zQXdtNXNWUTVvUUZFY2hzTVdvMWlmZlRybUtmUWZ1c0FtNTNhdw?oc=5",
-   "data": "2026-12-01T19:03:15.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Anthropic utiliza IA para investigar possíveis fragilidades na criptografia pós-quântica Cyber Security Brazil",
-   "coletadoEm": "2026-12-02T06:55:52.007Z"
-  },
-  {
-   "id": "1b3530965bc4",
-   "titulo": "Desenvolvimento da tecnologia quântica: o Vietnã precisa escolher o foco certo e criar capacidades reais.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPblplLU0tQnRSa0dILWF2a3pFN2tMclpsWGdQMnpLaExxWUJKTDJZenUwNWpMdzlPb1pXSnF3VjZPRldOcTJoaEoxWVp3VzVpU3F2R00zVEhTaEsyVlFtMlIxWWNiNWp3SmpfYmQzYUU3MjJrX1daUU03bVBLU0FocmFISlpVNW02V1Q0ekJSMUs4bUtVU2xFNWd3WlgweEtTaWFFSE91dTBOcDhYcTFibw?oc=5",
-   "data": "2026-12-01T19:01:31.000Z",
-   "temas": [
-    "quantica",
-    "energia"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Desenvolvimento da tecnologia quântica: o Vietnã precisa escolher o foco certo e criar capacidades reais. Vietnam.vn",
-   "coletadoEm": "2026-12-02T06:55:46.510Z"
-  },
-  {
-   "id": "144b6ae0eb3e",
-   "titulo": "Anthropic identifica possíveis fragilidades em criptografia pós-quântica",
-   "fonte": "Jornal Diário do Povo",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbS0wUzkxM3RSS1BLcnNObXJsZ1BzYVFPZXBpQkZlc3lHZnB6S25ERE1QelpndHcxMFVPNHlhNGtleVhRQ21HOVBVZV9raXpJdzdoRy1PdzF4M255OU56NHlzcFN3alRNUXBkcmF0U25WdThBRm9KSzJLWnlUaERQOUVuZnMzV0ktNDUxc1NVbFYwdmtxdFRaalNMQTNCS3hyTlJuNDZGWFVvTm1UbEN5RXVHVQ?oc=5",
-   "data": "2026-12-01T19:01:00.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Anthropic identifica possíveis fragilidades em criptografia pós-quântica Jornal Diário do Povo",
-   "coletadoEm": "2026-12-02T06:55:52.008Z"
-  },
-  {
-   "id": "798fb74bf7e6",
-   "titulo": "Anthropic encontra possível fraqueza em criptografia pós-quântica",
-   "fonte": "Tecnoblog",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV29jNFg0Mml4RlhXQzYxZUlHSXRZaFR1OWpxM252YTQ0TmItc09fdkg0bGVKeUkxRGhydU1xclFNN1lhOU5lZWZGTjNVSndlOGhrb1NSSmc2RlRzTHJZQ0t6RHRTcmxRRi10OGppMVVfeXROWHRUc3YybVFBSXREb2l4eHR6ekpDcm85eXRzc0VKVEdGOFZ1RTVFM21TUQ?oc=5",
-   "data": "2026-12-01T18:49:50.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Anthropic encontra possível fraqueza em criptografia pós-quântica Tecnoblog",
-   "coletadoEm": "2026-12-02T06:55:52.006Z"
-  },
-  {
-   "id": "7f4f17792814",
-   "titulo": "O Vietnã e o Japão promovem a cooperação em pesquisa e desenvolvimento de tecnologia.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZk9QQVoxR2ZIbUI4WGF1ZUhHczRLb1IxRmFOdy1WZFNlQzRJa2xGMVVKSWtMQS1MWElBUmtWOGNsVkxhSzhBWHF2MEhVSU9GbGM0WkhoaEYzcTQtcXRMUUUtT1NaMHN0S19PeHdyTnhvalhOb253VGU4Um1ZM3pJTHo4YnFQQWZTbXViZzVqNHl5RGZCS080?oc=5",
-   "data": "2026-12-01T18:18:18.000Z",
-   "temas": [
-    "pdi"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "O Vietnã e o Japão promovem a cooperação em pesquisa e desenvolvimento de tecnologia. Vietnam.vn",
-   "coletadoEm": "2026-12-02T06:56:03.161Z"
-  },
-  {
-   "id": "0643aa839e6a",
-   "titulo": "Anthropic revela ataque teórico à criptografia pós-quântica",
-   "fonte": "MaisTecnologia",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQTBnRmhmTTc1am1HVzRnTjhhOUx0SV9leGota1hHUVRrVHQ2S0YtTFZvcHpNVEpjQmRHUGtXUUh3UXA1OFpoSnRYVzJVSnNtaEJodHA4bEktOVB1UWhWVldBdU5SeklJVEdueG93N2VSenQwQVNzWF8yRGJnQmViNTgxVnhPVkJfc09XY0xicl9wY2JrMVE?oc=5",
-   "data": "2026-12-01T18:00:44.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Anthropic revela ataque teórico à criptografia pós-quântica MaisTecnologia",
-   "coletadoEm": "2026-12-03T11:37:01.692Z"
-  },
-  {
-   "id": "3bd7a98029b2",
-   "titulo": "Investigação da Anthropic identifica possível fragilidade na criptografia pós-quântica",
-   "fonte": "Pplware",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPODNqd3k5WExSYXI2cnBCdm12d3JMSXRJN24zZzltd2lfTng5TlViZE5JZ2gtSVlsOTFuc24tRllGdDRkS0o4NnJWeEljQlZWTEV6X3hTSndBaVNHRDB6RFVNbXQ0Z053Qnp5SkV6VFlNWnVWekFCMTJuOHUwa0RmRmhPM3RXOUFnSWlFX1RFX1FIY2lxMFpkVURHMDRib1c3aTBXQ1J2Y1NYSkhybzliOWtSbmFsYU1mUGRmbThOVdIBxAFBVV95cUxNR2F5UVFpSUVkUDJ3UlpVVzdPak40Um5qVXg1c3V5a2Q1RFhsXzVNNEY4N0l0VnFsLUtBQ0pNcU5UWXNzOUdQbm85ZEhmQXJYZXZtbE52dXFwcDFUNXBkd0hmVXBoai1vdXh0X0VZbVVWWjR1MTMzOFlySjVPTzFOMnRYNWlRQ2d5NDE1SHdha0d3b2RUVl9udU5oRzBZQUdPS1hKbkFCS19XaGI4cGo4SnpBak56dmxrSXRNSDZsODFGWU9W?oc=5",
-   "data": "2026-12-01T18:00:00.000Z",
-   "temas": [
-    "energia",
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Investigação da Anthropic identifica possível fragilidade na criptografia pós-quântica Pplware",
-   "coletadoEm": "2026-12-02T06:55:57.606Z"
-  },
-  {
-   "id": "673dd2bc9087",
-   "titulo": "Especialistas dizem que criptografia pós-quântica segue segura",
-   "fonte": "CISO Advisor",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mMlpyMVJGem1WMWpqVVFJbUtvbGp6RWVhNGliQm5tTlgwZTNoUHdDb0lMQ0ZRM2RmZGdtMF91V3B2RThHNTF3LVV6V05Gd0dBeXZkdkpTQVl5SXhUNEdfdTVoWGluRFNjS0NlVkF1cDRQUQ?oc=5",
-   "data": "2026-12-01T17:57:00.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Especialistas dizem que criptografia pós-quântica segue segura CISO Advisor",
    "coletadoEm": "2026-12-02T06:55:44.682Z"
   }
  ]
