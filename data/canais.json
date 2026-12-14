@@ -2033,7 +2033,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-14T00:55:25.103Z"
   },
   "ref-bosch-brasil": {
    "verificadoEm": "2026-11-18T01:20:24.014Z",
@@ -4066,7 +4067,62 @@
    "emails": [],
    "status": "ok",
    "buscaWebEm": "2026-12-12T09:57:10.306Z"
+  },
+  "ref-volvo-do-brasil": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-14T00:55:25.014Z"
+  },
+  "ref-randoncorp": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-14T00:55:25.194Z"
+  },
+  "ref-grupo-casas-bahia": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-14T00:55:25.276Z"
+  },
+  "ref-gpa": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-14T00:55:25.372Z"
+  },
+  "ref-assai-atacadista": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-14T00:55:25.453Z"
+  },
+  "ref-carrefour-brasil": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-14T00:55:25.545Z"
+  },
+  "ref-rd-saude": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-14T00:55:25.632Z"
+  },
+  "ref-eve-air-mobility": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-14T00:55:25.722Z"
+  },
+  "ref-avibras": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-14T00:55:25.814Z"
+  },
+  "ref-akaer": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-14T00:55:25.899Z"
+  },
+  "ref-helibras": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-14T00:55:25.983Z"
   }
  },
- "atualizadoEm": "2026-12-13T01:11:59.158Z"
+ "atualizadoEm": "2026-12-14T00:55:26.084Z"
 }
