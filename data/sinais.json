@@ -1,7 +1,397 @@
 {
- "atualizadoEm": "2026-12-14T00:55:22.935Z",
+ "atualizadoEm": "2026-12-15T06:39:32.511Z",
  "aviso": "Títulos e links de notícias públicas; o conteúdo pertence a cada veículo.",
  "itens": [
+  {
+   "id": "1e91a43d89f8",
+   "titulo": "FAPESP credencia 23 incubadoras para impulsionar a geração de startups de base científica e tecnológica",
+   "fonte": "Agência FAPESP",
+   "link": "https://pesquisaparainovacao.fapesp.br/fapesp_credencia_23_incubadoras_para_impulsionar_a_geracao_de_startups_de_base_cientifica_e_tecnologica/4214",
+   "data": "2026-12-15T06:39:32.394Z",
+   "temas": [
+    "pdi"
+   ],
+   "orgs": [
+    "ref-fapesp"
+   ],
+   "edital": false,
+   "resumo": "Hub de inovação Nexus, do Parque de Inovação Tecnológica de São José dos Campos, é uma das entidades credenciadas pela Fundação para apoiar o desenvolvimento de startups de base tecnológica.",
+   "coletadoEm": "2026-12-15T06:39:32.394Z"
+  },
+  {
+   "id": "1cc38deddde5",
+   "titulo": "Guitarra quântica transforma as leis da física em heavy metal",
+   "fonte": "Notebookcheck.info",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXYwN19admZGdXNCUmI1d3I4QTYza1pqS1JleGc5YkxBQWREZTNmUklyZlM1X29XYTZuYlBuSnZuME5QckdsWmVrUF9fbi16N0pFVUcwMWs0Y29fdnNrYS1oSTVQZ0pUaVBvUEJfdnBFWHlDVlQwMzdlTkp5SnEybFdSNjdiX3BMbm5iaV9qOXh1NzNieS01T0ZLN2swcHI4dE1ncDJZNjhaR00?oc=5",
+   "data": "2026-12-15T03:05:43.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Guitarra quântica transforma as leis da física em heavy metal Notebookcheck.info",
+   "coletadoEm": "2026-12-15T06:38:59.882Z"
+  },
+  {
+   "id": "502297990367",
+   "titulo": "OKX prevê aporte de US$ 10 mi e adapta custódia para era pós-quântica",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaE5KdkJWWDZKQ2FvQmpma0NUODlkd1hRMk9HYTgxQi1iUWgyNk5ReUJQWlRKaWc2N3ZsMzIzb1ctNTJFMjZsck5kNGNFTV9hQUFLUGhycG01WFFJVTZyd2NPZVBFSkxOWFZ1MWRoZF9NUlRoV19hMkpLZjRIX0EzN2VGQUVBbldjSENjVmwxZFBkLVNoQkVhd1oxZ1h6RFFp?oc=5",
+   "data": "2026-12-15T02:30:07.000Z",
+   "temas": [
+    "energia"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "OKX prevê aporte de US$ 10 mi e adapta custódia para era pós-quântica Brasil Inovador",
+   "coletadoEm": "2026-12-15T06:39:13.387Z"
+  },
+  {
+   "id": "c4c138811258",
+   "titulo": "Criptografia pós-quântica: ICP-Brasil mira 2028",
+   "fonte": "www.guairanews.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRHVqbTE4a1NBUi1GcFdYNUlvbmZrVTBjbFZJb3lUQXE2c1ItMnRsN0prdFdhTFBaZUgtOTdjbXdnRmo2ZTBEdHpmbzJTS2N4WUdnYVZ4X1NydTVPQ2FIaVFSN3ZzaWUyX3ZGUkQ1YzdWNUZiVDR4SGpndjZtcHRycXp3a3RCRDh1OEJoakxCbjBjT0M5?oc=5",
+   "data": "2026-12-15T01:46:03.000Z",
+   "temas": [
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Criptografia pós-quântica: ICP-Brasil mira 2028 www.guairanews.com",
+   "coletadoEm": "2026-12-15T06:39:07.562Z"
+  },
+  {
+   "id": "d73d22529529",
+   "titulo": "APEC 2027: Políticas de incentivo para atrair centros de P&D para o Vietnã.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMkFKaVlySERMNjZrMWlzUE41QmpnQ1Zrd1JfREpzUE5rendJY09JZ0JNbWhKUDhObDg5MEJDUldBczcxcXFFNFE3TnJzazk2Nm14UGx3eGxRa281SHloX3RyNmFrY0h6b2ZaTlpBUWNEM2llMVlVSTdyYjRycXhVczBRLXVEOWtVaVBxSU9RTXgxNlItMkp3?oc=5",
+   "data": "2026-12-15T01:21:03.000Z",
+   "temas": [
+    "pdi"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "APEC 2027: Políticas de incentivo para atrair centros de P&D para o Vietnã. Vietnam.vn",
+   "coletadoEm": "2026-12-15T06:39:19.023Z"
+  },
+  {
+   "id": "45c06506a7ef",
+   "titulo": "MDIC regulamenta pré-habilitação, créditos e exigências de pesquisa do programa da indústria química (PRESIQ)",
+   "fonte": "atlaspublico.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVUVlZEdkczhNZkg0UjZqdHJLSU5fWDF1OV81Z3lhUGprSXVRZU1zVHJnTnpOVXdEUi1Hd3llaDVXb1BqNnhuLVM4akt0OWJ3RGd0aWQxY1lMTjBsajJBQUdabk9nbDZ1VnF6ODVQTEhLUHh4LWFvRDlvSzRiT3F4NnlfQ3ptcVV4Y2FPVm13RG90TC1mR01xLWtRYWhNY2t5TzJz?oc=5",
+   "data": "2026-12-15T01:05:00.000Z",
+   "temas": [
+    "pdi"
+   ],
+   "orgs": [
+    "ref-mdic"
+   ],
+   "edital": false,
+   "resumo": "MDIC regulamenta pré-habilitação, créditos e exigências de pesquisa do programa da indústria química (PRESIQ) atlaspublico.com.br",
+   "coletadoEm": "2026-12-15T06:39:19.024Z"
+  },
+  {
+   "id": "7187498f642b",
+   "titulo": "Bitget migrará reservas de Bitcoin em plano pós-quântico",
+   "fonte": "Webitcoin",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbDRNUTJoS3hPeXJwdVFkSU5rTHNTYjlhdkRVd2hpY3FJOVRWS3JQeUpjaGVsUXNzSFEyTzRQRU1Qc05KTVhmN3JycmxxRjlVRmFSWU9TUDJmb1pPZDR5WWpWeWt5MUFRSExfajFLdmlDLUhvMUdHSElwMnJ1eHR5U1Z4d25GZE83UWc?oc=5",
+   "data": "2026-12-14T21:28:42.000Z",
+   "temas": [
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Bitget migrará reservas de Bitcoin em plano pós-quântico Webitcoin",
+   "coletadoEm": "2026-12-15T06:39:07.563Z"
+  },
+  {
+   "id": "b8ff7ad0830b",
+   "titulo": "IBM prevê receitas de 30 mil milhões com computação quântica",
+   "fonte": "PCGuia",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdUlwTkVDajBIWDFWUWNxd0tVR1ZmOEsteENBaUZDd3dsNTJ2R0QtUmFBYTdQTzNhSUNjMFozd2szU1BfdHZ6VzJabWlOeVRjNm1RZkw5V0xmNUduXzBJN2pUSTloaHhsUGhEZWRIU2hmeXdURy1obnJSbUNrTm9LbXNsUko4UGpKNFBGNk51b0x4Mjd3dDdsbGhhN1d4dDhCQ1dCbWRTRWlaV0tUYVQ0Tg?oc=5",
+   "data": "2026-12-14T19:30:23.000Z",
+   "temas": [
+    "quantica",
+    "energia"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "IBM prevê receitas de 30 mil milhões com computação quântica PCGuia",
+   "coletadoEm": "2026-12-15T06:38:59.887Z"
+  },
+  {
+   "id": "233755aa459d",
+   "titulo": "Bitget apresenta roteiro de preparação para a era pós-quântica",
+   "fonte": "BitNotícias",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMVRzTkJXYng5N09GQ3YtQk1oT0RqcWhJMFRHZU94cFM3UWJVSzlkYmRCLVduRlpzYS1lYkc3Rkp4cE1zdTBjOVU0TmV3RUZQeGlDbDdDTEtjMm9MRV8yNzEtSW9VMWYzSkN2TF82WVFON21BOHZYSkFBS1hGandzNzhqUzZDZl94dnFtVDFn?oc=5",
+   "data": "2026-12-14T18:42:56.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Bitget apresenta roteiro de preparação para a era pós-quântica BitNotícias",
+   "coletadoEm": "2026-12-15T06:38:59.881Z"
+  },
+  {
+   "id": "5ddfbdfd7073",
+   "titulo": "ZCash recua com foco na atualização resistente à computação quântica em meio à persistente aversão ao risco",
+   "fonte": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWHc5bkNkNHVadDhtd1h6Q3FYdkRaUE52RXV1ajdIMlpBZWFOQ3RYZldZcWl3LVpjbXJGeE5xN3hta0FVd0lyTU9VdWNBV2RpcWRacV9od1htUHpTcmZJdkgwRVZKR0dsN2JmSml5ajZUN2kzbGhueWVyUnhJeXJBcmFRU2JrVndGQ2pxTGxqNUpOOXFfRnhDT3M0alNxX3N0ckJFZTFR?oc=5",
+   "data": "2026-12-14T18:18:53.000Z",
+   "temas": [
+    "quantica",
+    "energia"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "ZCash recua com foco na atualização resistente à computação quântica em meio à persistente aversão ao risco Traders Union",
+   "coletadoEm": "2026-12-15T06:38:59.886Z"
+  },
+  {
+   "id": "c029662414e4",
+   "titulo": "500 maiores empresas da China investem 1,95 trilhão de yuans em pesquisa",
+   "fonte": "Agência Brasil China",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVFg0bDdUcUh4TmpUams5WWNDU2tNRXpSczFXYllOMFpkN3BpWEVDeFc4VFEwSlRKX1V3dXlsWXhiazFaVjhVMXBfQ1Q0MnVTcmg5WUlTZDNJX2xybHNZV0p1RmxoX09Pd3pyZ3RQaHdXXzhZdFpmbVVSYmdNOV91dXZkdG9vZ0FUbGNYZUlQMGVWck81cDM5bQ?oc=5",
+   "data": "2026-12-14T18:15:50.000Z",
+   "temas": [
+    "pdi"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "500 maiores empresas da China investem 1,95 trilhão de yuans em pesquisa Agência Brasil China",
+   "coletadoEm": "2026-12-15T06:39:19.022Z"
+  },
+  {
+   "id": "a39f090e99d2",
+   "titulo": "Sampi Campinas: Tecnologia quântica: Campinas negocia criação de centro nacional",
+   "fonte": "sampi.net.br",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN0VOaHNrcWhpdmktUldheVhuTllXVnpwQW5iT1Y0S3FfMlRzRUFqWDJUU3hQd1BLR3VtWFNzRDl4R3c1bERXSWZ6T0lybzBScXplSHc1NWFDTThLM2tkTHdsVkRmU1JyWDZLMldKNzg5M056dENPRS05aHVoWUt1OTMyVnhkVEtHR09aMUR1N3hnYTBkc3NvdVNCOHREaE5pcUk5MHI5U1NLeU9aN1d0cEJuX2hUUi1WcE95YUQ0RUJ4SXh3WUE?oc=5",
+   "data": "2026-12-14T18:03:34.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Sampi Campinas: Tecnologia quântica: Campinas negocia criação de centro nacional sampi.net.br",
+   "coletadoEm": "2026-12-15T06:39:01.763Z"
+  },
+  {
+   "id": "19a683229fb7",
+   "titulo": "Keyfactor adiciona painel de prontidão para a era pós-quântica ao AgileSec",
+   "fonte": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNWJ0bGt2SnRDSl9KbWZIZlJWM3Nac2RoYzVDQjBPUkNQMUpJZV85WDVoTTc3dkltZ212U3dyUVBnb18zVUFldWRuVklCU0pQMDZwWGdyejNZa2Rmb2tIYW9SY2xCSzh3QVR2WnRHS2diMjVubFdOU3NlZnVpRkxTRjJpRXN1MFcxZm9JXw?oc=5",
+   "data": "2026-12-14T16:03:04.000Z",
+   "temas": [
+    "saude"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Keyfactor adiciona painel de prontidão para a era pós-quântica ao AgileSec Unite.AI",
+   "coletadoEm": "2026-12-15T06:39:11.464Z"
+  },
+  {
+   "id": "d8b1ad0eab51",
+   "titulo": "Post-Quantum Security Hub (PQS HUB) - R$ 0,00001091",
+   "fonte": "Bleap",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVdEalpMcW5PbDhFU0ZhczNIZ0l0aG93Nk9yUFduVzI0dEJYSTFqcUlGaFBoWEpCbDdmZEgySDNuUTVRYUpBZ2NWT0N6bFRuT2hHaktJcldlT2lEYUg5THh1ODMxdkYwTThHZUtBTWVKb2VSX0ZrWGxPTEg3UDJndld2Umt5ZV9ZYXFFOQ?oc=5",
+   "data": "2026-12-14T15:57:34.000Z",
+   "temas": [
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Post-Quantum Security Hub (PQS HUB) - R$ 0,00001091 Bleap",
+   "coletadoEm": "2026-12-15T06:39:07.563Z"
+  },
+  {
+   "id": "576e22f233b3",
+   "titulo": "Chamada apoia pesquisas voltadas ao fortalecimento do Sistema Nacional de Promoção da Igualdade Racial: inscrições até 15/02",
+   "fonte": "Governo Federal",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPejRCSzhrSk4wMG5Mb1J3a0NkVlFDRW9RZklxak1HWV9qWHA2Q0dRX2p2dWl4X3liVUlqU0YwanBxQ0phX1ZHY1dqNXBYY2w1ejhqOXd1aTY1blNzY1pIcldNZWw4bjlvbE44XzdLQzBsNkgxdU11eG45aVdGMjRCQ2ZPYy1xNlNmUlFrS3lSbzJnTGVVaHktS1d3dEphX1hiTWhHbVhNUUJtc1JiU3FaRW51dU8ySm5nWUoxeGNoWFozWHViVmxrYkk1SWJGU3lVR0ljMmQ0U2VXeFBHQjl4cjNxYUNXOEVLUUREM2Q2c3ZBX2hIUmxfY2E5WE5wVzNOZnBscjNPWkVSanJwQnBjX05FVkdsWlVhRjZFRC1rRWtfUQ?oc=5",
+   "data": "2026-12-14T15:03:00.000Z",
+   "temas": [
+    "edital"
+   ],
+   "orgs": [],
+   "edital": true,
+   "resumo": "Chamada apoia pesquisas voltadas ao fortalecimento do Sistema Nacional de Promoção da Igualdade Racial: inscrições até 15/02 Governo Federal",
+   "coletadoEm": "2026-12-15T06:39:20.963Z"
+  },
+  {
+   "id": "78b9c936fcba",
+   "titulo": "Embrapii E MCTI Lançam Edital De R$ 60 Milhões Para Minerais Críticos E Terras Raras",
+   "fonte": "Cenário Energia",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSnc2MHFnTzBweUYwZWs1QVc4anRVVVpUYjBnUHFhY0hDejZobHN0dHdDTUNTWkhVUExvRGxUbjJkTjNFcHFBaHBrZVRSdmt0a2ZNWDRPWXRhZ2JPTHd5NHVuelhTT1RxTFRvRTR4WGhQN1ZwZjdCbnpLdXoxWHNPUGthSEE2SU8xUVpGQUNmRW5VQVBpTld1ejk2ZjQ1ZjNvaXJ1Wkl2QmxnMmVGelh6LWx1cEZoMGVxY2VxT1dzdDFTSGc?oc=5",
+   "data": "2026-12-14T14:35:46.000Z",
+   "temas": [
+    "edital"
+   ],
+   "orgs": [
+    "ref-embrapii",
+    "ref-mcti"
+   ],
+   "edital": true,
+   "resumo": "Embrapii E MCTI Lançam Edital De R$ 60 Milhões Para Minerais Críticos E Terras Raras Cenário Energia",
+   "coletadoEm": "2026-12-15T06:39:20.965Z"
+  },
+  {
+   "id": "5d6087d9b59c",
+   "titulo": "Como a tecnologia quântica ajuda a proteger as eleições brasileiras?",
+   "fonte": "Isso É Notícia",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWWsyNU5yQjVpeUE4bXM2QmstcWhWbmt0Rkk5T09wUW1UY3hHRGZzQXhELXZGZnZ4WHlFcTVWVTdyMmNnMGJMM3k3dWpkOHhWSTIybnNHc0Q1Mk85cjZJemd5eEpjMTd4azEyV18tUzFvWHp1OWRZUFZBc0U0Y3hFMDdHSm1SSWJncnJpRXZQQ2NIOFFRQVNuc0lTRDlTRjJ0Qk0wMVNBaG02Wk1tRl9hSHZKazR4UXFBQ2RrZTlTaUM?oc=5",
+   "data": "2026-12-14T14:08:00.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Como a tecnologia quântica ajuda a proteger as eleições brasileiras? Isso É Notícia",
+   "coletadoEm": "2026-12-15T06:39:01.763Z"
+  },
+  {
+   "id": "ce108b3864b6",
+   "titulo": "Zcash testa assinatura pós-quântica em endereço transparente",
+   "fonte": "Let's Money",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObG02TW9RVDE5T1FXNDZ3QWVDZ1VPalFEN2NST3hyNHVPTmlHQlNMOEVaWHdmdEdsc3lLNHVya1YtcUVQbDVXRFh5bnptOWdYMXpRTFh0T0NpMk9NLUxQSUdHc25COURzYUNzay1BNjM1U1BROXpjeU5yT2pPM2JaZTZWNUE?oc=5",
+   "data": "2026-12-14T12:44:52.000Z",
+   "temas": [
+    "quantica",
+    "financeiro"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Zcash testa assinatura pós-quântica em endereço transparente Let's Money",
+   "coletadoEm": "2026-12-15T06:38:59.881Z"
+  },
+  {
+   "id": "797d7941ddb7",
+   "titulo": "Minerador rouba 23 Bitcoins de investidor sem usar IA, sem acessar a chave privada e sem computação quântica",
+   "fonte": "BitNotícias",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYlNtWEVlOEZRdVQwZjJlV3FaeDN0eVRFeExENF96NWdiRmppbHFKR0ZlWU5UTDc5d285ZmZFZndpb2gzVC0xVWRHcXdxbXE4MzBpWGNqUjRyeDk0Q2ZzbWlmbHNLaTNsdVotRF85cUs5NG9QLVFTU3Jzb09BazFOZUJvZFFuQQ?oc=5",
+   "data": "2026-12-14T12:30:45.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Minerador rouba 23 Bitcoins de investidor sem usar IA, sem acessar a chave privada e sem computação quântica BitNotícias",
+   "coletadoEm": "2026-12-15T06:38:59.881Z"
+  },
+  {
+   "id": "1a117e9bbf5a",
+   "titulo": "IBM: ações podem sustentar US$ 275 após bancos elevarem projeções na era quântica?",
+   "fonte": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWThWZ2xiU0w1VDNoMVAzenpJTFNRTXFZQlgwWjJidzFMZ0d1bWM3dDJKdzludWpxVHZTclBqeng1ZUNOdWNhcTFxQThCekxTUEdzWmJTZ3h2ZndjRUZRbDJuZHJMaEZ4WHFOaDVCMHhZR01OeWgxb0Z4ZVd2bFdYNHQ3M3p4VFJyOXc?oc=5",
+   "data": "2026-12-14T12:23:00.000Z",
+   "temas": [
+    "financeiro"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "IBM: ações podem sustentar US$ 275 após bancos elevarem projeções na era quântica? Traders Union",
+   "coletadoEm": "2026-12-15T06:39:09.551Z"
+  },
+  {
+   "id": "0bd10d5c48b4",
+   "titulo": "IA acelera a corrida à criptografia pós-quântica",
+   "fonte": "TecheNet",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15ekh2cU90Q0p3anJGZ2x6RVJsVW5oelE3eUJyQ3BmZGp1Z3pyTnRLa205V0pKNndXYktVRUg3V2U2a0FxT0U1c01QNjM2Y1ZONFZyUl9XZzlHOVRPY2hWZDlKbDM0Z2lwVXBjNXVNanlRVG5idHhCYlVn?oc=5",
+   "data": "2026-12-14T10:05:27.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "IA acelera a corrida à criptografia pós-quântica TecheNet",
+   "coletadoEm": "2026-12-15T06:38:59.889Z"
+  },
+  {
+   "id": "2acb87f54040",
+   "titulo": "Detentores de Bitcoin movimentam US$ 30 bilhões de endereços vulneráveis a ataques quânticos",
+   "fonte": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTi0yZkNPR0RNeDk5YUpGNm1iTDJjOVRIRFVlNFc5R1lwN2dtWVEwalVZemhMY2FqRUZCdVd1V0o0UC01SmJobGtLdmxaTHFiQzZvMVUtemM4S29FQ1VaWXZydnR4Z0hUT2VUNndFNW1oRTRsQjEwaEdFQmRubV9ZQUhGSjdrTzdpNG1ua3dBSVZQelJUcXVKc2F3WEc1NUk?oc=5",
+   "data": "2026-12-14T07:02:41.000Z",
+   "temas": [
+    "energia"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Detentores de Bitcoin movimentam US$ 30 bilhões de endereços vulneráveis a ataques quânticos Traders Union",
+   "coletadoEm": "2026-12-15T06:39:13.388Z"
+  },
+  {
+   "id": "ac56f4052661",
+   "titulo": "Bitcoin cai 26% amid rumores de computação quântica em dezembro",
+   "fonte": "KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0p0RFRwZmhudWZtWGFKOVRId3pIdjNtcXZ0Z29GMGlJeG9KRzZPM2ItVVdTQjZ2T25keFdURjhsMUsyM0hrcUcySDFEdDVSNVpKM21TOWtoODIyR1pVZmVJM0E5ODBoVWd2Zm16OENZaXdUZDU5b00yRjA3VTE5SmJEelQ4dGVxYW51amp1RzdsVUs2THN0VzdUOA?oc=5",
+   "data": "2026-12-14T06:51:02.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Bitcoin cai 26% amid rumores de computação quântica em dezembro KuCoin",
+   "coletadoEm": "2026-12-15T06:38:59.885Z"
+  },
+  {
+   "id": "7fd28a4f4b7d",
+   "titulo": "Detentores de Bitcoin movimentam US$ 30 bilhões para fora de endereços vulneráveis à computação quântica",
+   "fonte": "Cointelegraph Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVTZnS3ZUWkN3cW1VNUdTaF9lSkEtNllpNkxtZ2x6a3B2VlJCM3JyeHlNZGpQbG9zVHA4UkRJcTN3Qng0cGgwYWJseU9lT25vbjJlNzNTbi1zX2JXRkluQU5tOHNnRTJpRjNFZjgwdUdKdl83Y2RtbEFZSnlnR1FZQVNCRURtVGlyc01EbVZqTGM5TGpueWY5cVJOUFNYX2pWbnhSYVljYi0?oc=5",
+   "data": "2026-12-14T04:10:49.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Detentores de Bitcoin movimentam US$ 30 bilhões para fora de endereços vulneráveis à computação quântica Cointelegraph Brasil",
+   "coletadoEm": "2026-12-15T06:38:59.881Z"
+  },
+  {
+   "id": "71382a4e99f4",
+   "titulo": "Bitcoin: US$ 30 bi saem de carteiras em risco quântico",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNU5uenAyUDFQZ3RJc0tNdWVwY3BtYk5hU25JblAtdl9hNnBFMnVWc0t4YU04MGNuTlQ0cDlaVEMtek1rakk4Ni1DSU55X1haOGRENFp5Ty0wMTJmUW0tQVdYTEd6X1gzY21zV3VOQ05EbmdHR2p4b3NiUGM2ZGttRg?oc=5",
+   "data": "2026-12-14T03:56:00.000Z",
+   "temas": [
+    "quantica",
+    "energia",
+    "agro"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Bitcoin: US$ 30 bi saem de carteiras em risco quântico SpaceMoney",
+   "coletadoEm": "2026-12-15T06:38:59.889Z"
+  },
+  {
+   "id": "aac589835c72",
+   "titulo": "OKX propõe investir US$ 10 milhões em segurança pós-quântica para ativos digitais",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUk5vSEpQT1N0ZEFGS3BjNGVUcFh1MzBLZVNOek1mbTNPUWR4RUpJU0ZqdkNfTFJYTWFxLUhrdTFQTENKNlg3UkM0N3lBVWpUZHBnVVlkRlBWWUljLXVCRlNnbVE3bEQ3QmlMcVNTRldrYW5JV0ItUlpveW9CUEkxSW5wSml0MFNYTHZVZmRZWG1STG1kWnpFLUo1dENxXy1DR1dodm9CckszbVpKSmVYUg?oc=5",
+   "data": "2026-12-14T03:30:09.000Z",
+   "temas": [
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "OKX propõe investir US$ 10 milhões em segurança pós-quântica para ativos digitais Brasil Inovador",
+   "coletadoEm": "2026-12-15T06:39:07.562Z"
+  },
+  {
+   "id": "a4c811fb4715",
+   "titulo": "Detentores de Bitcoin movimentaram US$ 30 bilhões para fora de endereços vulneráveis à computação quântica em uma semana",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14ZFZZTWZGTXBfVVdVTjFsclVBWTZ4aEhWbnhhWktJTFpwUVFKUGZxZFplMXFrVWo0WW00bVU4czVua19raW5wVTJVcFozWUxsel96eWJ4d1VfUVh3RGxfOEx0TWtKQkNGdERTVVU4UXI?oc=5",
+   "data": "2026-12-14T02:25:00.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Detentores de Bitcoin movimentaram US$ 30 bilhões para fora de endereços vulneráveis à computação quântica em uma semana TradingView",
+   "coletadoEm": "2026-12-15T06:38:59.882Z"
+  },
   {
    "id": "00908e2d89fc",
    "titulo": "Bitcoin sobe 2,6% em semana turbulenta, enquanto o Zcash reverte a alta provocada pelo susto com a tecnologia quântica",
@@ -65,7 +455,8 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYWo4bHhJdk1QLWtVYmJCbkJJaTFwdEd0MDctZXg1ZV85NG95eUhZODExeVFkdWpvRmNfVThxbVIxNDVpSTMxU09xeWVVSGVjbmR4cjV4OHFxSlZTcGswRWR1YUwyRTVDb1N4Ri1samVpSEFQMTJOZW9INWVhQVNZVmFFSWNfeVRnRlpCNFBiYzl4MHFJOUNhZ3hNSUlHdHZv?oc=5",
    "data": "2026-12-13T20:42:36.000Z",
    "temas": [
-    "energia"
+    "energia",
+    "quantica"
    ],
    "orgs": [],
    "edital": false,
@@ -117,6 +508,20 @@
    "coletadoEm": "2026-12-14T00:55:09.100Z"
   },
   {
+   "id": "5ca26b42f9fe",
+   "titulo": "O Bitcoin recua para uma mínima de US$ 40.876, com investidores de longo prazo vendendo suas posições em meio a preocupações com inteligência artificial e computação quântica.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMEpROUs5TjIwSGJiSkx6OWFwdkxPcmxVUEI4MzV1SUZ0WmwxakJ1Sm9wVjdmcXNBZGpWVlVfWjIycmN1MXR4dDVnNl9xbFlWM3pUNlVnWnpsVkNwVnlKT3oybGR0bkVDWTZIR3VqbGIwcnJsOUZKNGlFeEIwX3dra0FHQl9QRDJJSXBPNEpOeGVfSF9xRm1FYnN5LXV3eko0aWxIVGFudk1lWnd1cnJ5VHBDeXI4OXNJeXpCNnRrMA?oc=5",
+   "data": "2026-12-13T17:02:28.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "O Bitcoin recua para uma mínima de US$ 40.876, com investidores de longo prazo vendendo suas posições em meio a preocupações com inteligência artificial e computação quântica. Vietnam.vn",
+   "coletadoEm": "2026-12-15T06:38:59.889Z"
+  },
+  {
    "id": "e7686db1032e",
    "titulo": "De olho na China, EUA vão exigir licenças de exportação para computação quântica",
    "fonte": "Olhar Digital",
@@ -138,7 +543,8 @@
    "data": "2026-12-13T16:17:00.000Z",
    "temas": [
     "energia",
-    "agro"
+    "agro",
+    "quantica"
    ],
    "orgs": [],
    "edital": false,
@@ -160,6 +566,20 @@
    "coletadoEm": "2026-12-14T00:54:49.150Z"
   },
   {
+   "id": "ae8adb00bf32",
+   "titulo": "Bitcoin opera em US$ 47.670 com temor sobre IA e computação quântica",
+   "fonte": "BitNotícias",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxON0g5anlhMlg0R2VIZ2NvSFFZaGFiM3BlU1pCZElaeEdQQkZzZFRoRFpjZGlZTnp5NXZTVzZUTE54VDFyOFY2OFVjSFlteDY1bWpMalFrLTJjWDVPcDFOcG5LRHdKc1lvcmhtOF9UN1pCMV9nWVZkQjJFbWtaZjYxMm5UY2ZxQnd4dy1ickVrb2J3Wk9tUWtibFVEUVFrQQ?oc=5",
+   "data": "2026-12-13T11:30:00.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Bitcoin opera em US$ 47.670 com temor sobre IA e computação quântica BitNotícias",
+   "coletadoEm": "2026-12-15T06:38:59.880Z"
+  },
+  {
    "id": "598614c2ab1f",
    "titulo": "EUA ampliam controle sobre tecnologia quântica e chips",
    "fonte": "Correio do Povo Penedo",
@@ -172,6 +592,20 @@
    "edital": false,
    "resumo": "EUA ampliam controle sobre tecnologia quântica e chips Correio do Povo Penedo",
    "coletadoEm": "2026-12-14T00:54:49.149Z"
+  },
+  {
+   "id": "a52455ad1d15",
+   "titulo": "Kaspa mira bifurcação pós-quântica em janeiro de 2027",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMjdUQUF2N2NEN3hybkx4blRDQkNSa3MtcWozaGhVZHJXc1FfdjdfS3RDWnRPYmRWNlMxcnBlSWVQcUxDb2tILXY1VlNUNkRybk9kaGFHSFlIMWl3MVBISHlCbW82Z3dPclFtRnRZOWJ3bzd0c2tzRXVHVU9DblZvVlN3STZpbHBoWmZWb0syMmt0eThaSzZkdi1Zc24?oc=5",
+   "data": "2026-12-13T08:00:00.000Z",
+   "temas": [
+    "agro"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Kaspa mira bifurcação pós-quântica em janeiro de 2027 SpaceMoney",
+   "coletadoEm": "2026-12-15T06:39:15.290Z"
   },
   {
    "id": "589e6555f5a9",
@@ -215,6 +649,34 @@
    "edital": false,
    "resumo": "OKX inicia preparação de sua infraestrutura para a era pós-quântica do Bitcoin Let's Money",
    "coletadoEm": "2026-12-13T01:11:08.446Z"
+  },
+  {
+   "id": "42bdb6192832",
+   "titulo": "Euro digital nasce resistente a computador quântico, diz BCE",
+   "fonte": "Let's Money",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOGZjZWJYel8wWmFTejhhRnlURTFOS0o1SEdoTHItNnI5ZzVDWW9aeG5NS0VoeUlKTk16Sjc4di05NXExR0lBSlNFeVh4YU81NnUxeXNkQm1ZY245amxDT2FpSE1sMTF6YWxZQWNFMWxhRU1FZUpLSGV5d3pYQU1DOERES2ZlU0RrVThYdg?oc=5",
+   "data": "2026-12-12T17:45:50.000Z",
+   "temas": [
+    "financeiro"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Euro digital nasce resistente a computador quântico, diz BCE Let's Money",
+   "coletadoEm": "2026-12-15T06:39:09.551Z"
+  },
+  {
+   "id": "27804060bf0b",
+   "titulo": "EUA exigirão licença global para exportar computação quântica",
+   "fonte": "O Cafezinho",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcUdJN1VjQVJGOWdGVWR3cTJIVlNLSHJFUUtxdlNHZV9XX3dkZ0ltOUYwNjl1d3JpUno4ZVpwNVJBQWl3aC1MclI0Wmp2RWt1T3dGT2VfM2p4b1NjQWNvd2Uwc3pCcC1CTFpXSDFob1diM0NDQlJvc2JVemFDVFJSQ1JwZTBZcEhZQUR4UE16ZnJBOWhfbzBzZEV5V0FUTDlhc2fSAacBQVVfeXFMTWF6MHZycUQ0YVkwSXJoTEVVU2FROV85ci1WTTMxZVdRQnNMbXJCQUdKU3haU1BQaHVvXzNhNkVUZWpQNUN1dlpvQXFnT3JmMjBGd1BEVkw4OTRRM2dYSWE0c1YwSzVZT2l0UE9OMEN6NmNFMHNHVW1QYkxJelplQmVQR3NreDFsWV9obXdZazlONmQ0bkhYNjh6THpqM2JJYjNWaU1zaVk?oc=5",
+   "data": "2026-12-12T16:15:00.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "EUA exigirão licença global para exportar computação quântica O Cafezinho",
+   "coletadoEm": "2026-12-15T06:38:59.880Z"
   },
   {
    "id": "dcb32f54c059",
@@ -303,6 +765,34 @@
    "coletadoEm": "2026-12-14T00:54:49.151Z"
   },
   {
+   "id": "537ade58451e",
+   "titulo": "EUA endurecem regras de exportação de tecnologias de computação quântica",
+   "fonte": "pressnet.pt",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOHVQckJiQ2tTdG5sNEo0NFpaZ1FaYmhUZXNaY2lsempBZmJzYjlvTWFDUllLVDlRQUQtS25WNHIzM0JDRmJ2QTNkbW9PT0hjNjBBdy0waGJ1cWdZTzRSRk1QZjJqOWtRZFpBMlkzWFRNWUN5cUlyN1RZWVRlWnZaVDBNTDI3eWV6ZnJPdjl0M1VpaGhOZjh6U1o3aDFXN1pVemZ2Z01hMA?oc=5",
+   "data": "2026-12-12T10:27:15.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "EUA endurecem regras de exportação de tecnologias de computação quântica pressnet.pt",
+   "coletadoEm": "2026-12-15T06:38:59.889Z"
+  },
+  {
+   "id": "b684ed960d2f",
+   "titulo": "Zcash diante da ameaça quântica: NU8 revela suas novas defesas criptográficas",
+   "fonte": "Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSzk1aDhTWU1DNlpiazc2N0tJcWJ6SEhmNG5fQV9sc1dDZFp4bWRQcUtDZldnZzJZWXFhdW1KS3QwSUFheWZEaE0zck1lNVF4azNtQ3FtMkhaVjFTY3hCN3FJazhCa2NISDZDSWdXc09rdHVaZFhXdWVpWkg1U0drUnpIejhfdzZqUlJ3TGJxbFlEWlFoMXdQS21DVXRHMks1c1E0M3ZVdw?oc=5",
+   "data": "2026-12-12T09:45:00.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Zcash diante da ameaça quântica: NU8 revela suas novas defesas criptográficas Cointribune",
+   "coletadoEm": "2026-12-15T06:38:59.885Z"
+  },
+  {
    "id": "56ba783617f2",
    "titulo": "Os EUA propõem o endurecimento dos controles de exportação da tecnologia de computação quântica.",
    "fonte": "Vietnam.vn",
@@ -372,6 +862,20 @@
    "edital": false,
    "resumo": "EUA vão controlar exportação de tecnologia quântica noticiasdoplanalto.com.br",
    "coletadoEm": "2026-12-12T02:29:01.917Z"
+  },
+  {
+   "id": "edbcd7637b90",
+   "titulo": "Trezor: O Bitcoin finalmente tem propostas quânticas, mas a verdadeira disputa é pelas moedas de Satoshi",
+   "fonte": "Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWVN5MXlLMGx2T0x4WllwaGxJdkcwSzFXb2pyLWlmdlUzN3J3UXQxZVJJUnNsck5KTWJvR0ZJeHZCVEx3NWRrelZscER3ekhiazNESVpJUmR0dTFlX0E4NFFjVHNZdE9mbWlyV09ad2JjZ0pRaU5nZEx0dW13eko0RGl4NFpGOHp6U2N4UmdMRWRkNXBhalFJRTJ0cWptVmxpN0tsWDhwZnhjNTFLZm4wNS1JZ3hZNW9vN1o0MGJtbW1HUnVvLUlOTHlUY2R2aV9SZVZfazN6RzBVeXdKUUdIQjRaSnUtZVE?oc=5",
+   "data": "2026-12-12T00:12:04.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Trezor: O Bitcoin finalmente tem propostas quânticas, mas a verdadeira disputa é pelas moedas de Satoshi Bitcoin News",
+   "coletadoEm": "2026-12-15T06:38:59.883Z"
   },
   {
    "id": "8e2dee3bc6ce",
@@ -739,6 +1243,20 @@
    "coletadoEm": "2026-12-12T09:56:43.064Z"
   },
   {
+   "id": "e7a25a92359d",
+   "titulo": "Plano de endereços do Bitcoin resistentes à computação quântica: SHRINCS e P-521 explicados",
+   "fonte": "WEEX",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTE1xWllSc0JUeHAxT1c4dllNMEg1dG1FbmlheExpMmlQTnlKNGQ1N1Naclg5VTkybkt5YjhVTEZ3R2hLSU94TkY3cTNDZlY5Sy0tUlpZaExYajJ4SXNXOFVoVHBHOGI3U3RMUnJhdDVMemNpUXd0UWNyU3pjSmFuU1F6eFpzN21sVGRsMUxjQmJRQ2JuY0F2WWxYWEhLYzM2LTVZQThMV2FaZkFfVkI4S0xTaW9lS3IzUlY5SktYNHBOTVBjckE?oc=5",
+   "data": "2026-12-11T12:06:49.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Plano de endereços do Bitcoin resistentes à computação quântica: SHRINCS e P-521 explicados WEEX",
+   "coletadoEm": "2026-12-15T06:38:59.888Z"
+  },
+  {
    "id": "b0ae1d42fe30",
    "titulo": "Criptografia pós-quântica: por que bancos aceleram a migração",
    "fonte": "iMasters",
@@ -882,6 +1400,20 @@
    "coletadoEm": "2026-12-12T02:29:07.499Z"
   },
   {
+   "id": "d434a7dc4355",
+   "titulo": "Instituições vendem Bitcoin e Ethereum em meio à queda do mercado e a temores sobre a computação quântica",
+   "fonte": "www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQakhPbWg4U01XYnotNnQ1djJxOVBGLXN1Sk9fV0hXSzdrOTBqX005Y1pWLWNYakRqeE1DbHdzcllRZlo3SGl4MXY1Y2xYclZ3X3Voc3E1eVVFM05Xay13Yi1jd2xKYjVDWE5HekFQRkZlMUtqTk44ZmhCWHJLUm9QRi1meU9Xbl9PVERQU191ZHRRWGhzanJHRUFOYUJyempXd1JXYjlNcURyNC1NMzhDWktraU1MNkFfRG15TVpSekdpajRIaTZaNEhOOHlOZ0VhRlJPMDhWSQ?oc=5",
+   "data": "2026-12-11T02:33:49.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Instituições vendem Bitcoin e Ethereum em meio à queda do mercado e a temores sobre a computação quântica www.tmgm.com",
+   "coletadoEm": "2026-12-15T06:38:59.888Z"
+  },
+  {
    "id": "a54cef0d1226",
    "titulo": "Computação quântica ameaça Bitcoin e impulsiona tokens",
    "fonte": "Seu Crédito Digital",
@@ -932,12 +1464,27 @@
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVUtRVzJPV1NlcGZNNjctR2pORm1CX2V0S3Y4U3J1ZzNjSklKUmxPZ012dEhaaUd1Q3R2NEd5V2VUSzVYZHVpeGlNU2RSSENxVUtzX0p1WnB6V1FfeHNNdlJCYlJBMFFWMEZlRFRKVjFXVUdVaU9mcnROVGdQZHNKc3FYdEQ0LXUtUjBzS0ZzYS1MVlpwQUZPTjc4UG9pSHZFQVdmQnNHQ2xTVkVyVTRCcUc1UjdwRkdKdU1IaGl6eS1zM0EwQV93ZQ?oc=5",
    "data": "2026-12-10T22:44:53.000Z",
    "temas": [
-    "energia"
+    "energia",
+    "quantica"
    ],
    "orgs": [],
    "edital": false,
    "resumo": "Desenvolvedores do Ethereum delineiam proposta de consenso pós-quântico www.tmgm.com",
    "coletadoEm": "2026-12-11T02:38:33.830Z"
+  },
+  {
+   "id": "260d4b53ec56",
+   "titulo": "383.000 BTC saem de endereços expostos à computação quântica",
+   "fonte": "99Bitcoins",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMWxQenVFajB3ZzJFbk5jTzJ4R0ZoNW01TklPTGo4ZXJVZUREU0ptQTFrREE3aXFTVUJLTnlmZFBUUExtSEdKZTNhTnllYjc5THhxVEZCMG9rWU9hNEk2aFl1R1dmazhMMDVCV0VzSU1RVHpOWVNsdUxaSk9tVzZuZmZuYjFobUxzdnZ4NUEtNFgyc3FPWGs3cEhyWThPWWVDRzN5OTV6YTBza0RkU3VTalc5ZXAyZw?oc=5",
+   "data": "2026-12-10T22:11:59.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "383.000 BTC saem de endereços expostos à computação quântica 99Bitcoins",
+   "coletadoEm": "2026-12-15T06:38:59.889Z"
   },
   {
    "id": "ebf290cc288f",
@@ -1008,6 +1555,20 @@
    "edital": false,
    "resumo": "Coinbase, PayPal e Ripple entre 83 empresas que se comprometem com planos para a era pós-quântica CoinMarketCap",
    "coletadoEm": "2026-12-11T02:38:27.768Z"
+  },
+  {
+   "id": "d65e860f6986",
+   "titulo": "Ethereum avalia dar mais poder a grandes validadores para enfrentar ameaças quânticas",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWS1Lc2V1UTJTdjN6UW1JYjNNT0FrU0JnQmphRFJ0cERvWGUxWDFsekdleDhmR1dYbkpidUhLOW1reHVNTWJDUDcxcDRGNktsT3Z0ZHViQm9tRWtZQk01N2cydWxka3VWVlQycDJ1TkNUUTRyYVBsN0VaQmVBbkRVVG9teXdFRFBOUXc?oc=5",
+   "data": "2026-12-10T20:52:35.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Ethereum avalia dar mais poder a grandes validadores para enfrentar ameaças quânticas TradingView",
+   "coletadoEm": "2026-12-15T06:38:59.884Z"
   },
   {
    "id": "bd62e3033adf",
@@ -1352,6 +1913,20 @@
    "coletadoEm": "2026-12-11T02:38:27.767Z"
   },
   {
+   "id": "5d1f1f507fde",
+   "titulo": "Plano de endereços do Bitcoin resistente à computação quântica: SHRINCS e P-521 explicados",
+   "fonte": "WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMlFsYUNSYmtpbHdYOHlCU0prYnZ5WDE3MGtSZWo5dDVhaHdKWUVRaHFzZVE0RlBubWU5NlZzUFBQQmtUV2Q4SU8tN3J1bHdSZGMtNlI4U01jQ1hrX1VsNE5GTUFJajgwSTNsYVlCUjVTdnROejl4R3dqdmdJM3FOVURHQjQwNUE3cmxRYjJfS1UzWVZLZHZsZ25JUGZYaFlmQmNMVkJCTGNOYTVJTlF1WTBBOHd5YWxyS1hIOWNHX1lPaTBMM0pGazRB?oc=5",
+   "data": "2026-12-10T15:00:00.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Plano de endereços do Bitcoin resistente à computação quântica: SHRINCS e P-521 explicados WEEX",
+   "coletadoEm": "2026-12-15T06:38:59.886Z"
+  },
+  {
    "id": "d3e11634fd02",
    "titulo": "O Vietnã e a Rússia aceleram projetos estratégicos de energia, expandindo a cooperação para inteligência artificial e computação quântica.",
    "fonte": "Vietnam.vn",
@@ -1392,6 +1967,20 @@
    "edital": false,
    "resumo": "Google vai instalar computador quântico no MIT EpicGeek",
    "coletadoEm": "2026-12-11T02:38:33.833Z"
+  },
+  {
+   "id": "98b92ba1bdce",
+   "titulo": "Iniciativa quântica reúne 83 signatários, mas detalhes seguem vagos",
+   "fonte": "OneBullEx",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcl9vb1FLeUc3Y0F2TllLZndGY0g2UW9JUkE3ZzZZd0cwVkNDMXBzNFZ0MWY3ZW40OUZueVRjY00yZUlnMWtRU1JIODJFWnNwaHMteTNxVmtZdWxPNnZKVUYwdmNONFhJb1Z5eWhjczNkTFQtd0FRUndlemdzUkxweHdvR25hQzFSQUFLQWQ5Ums4MjJwbzEtbzA1OXNfTGlKZmxNaExxYlZRcWYtR3ZkWVk4QjJlTkRTcUx3WQ?oc=5",
+   "data": "2026-12-10T14:25:35.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Iniciativa quântica reúne 83 signatários, mas detalhes seguem vagos OneBullEx",
+   "coletadoEm": "2026-12-15T06:38:59.889Z"
   },
   {
    "id": "6c1c7bd821fb",
@@ -2036,7 +2625,8 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUTRJdjAzYU9tMXBHSFhPUnNFbGJ3ajZoRmhoMU1CQXZFaXc0dzNVM01sem9KOWhtRzA5NjRrcFo5UUJmd0Q5bDc3U1BtcWZkTkVoSTVMMGdmS3NXcXdDd2hUY0NlNzFmM1ZiYm5aVFVkZEZ0Nlh1eno4eTNsZkMwS3F1NmJNb2VydVl6R2VRc3dtRFk?oc=5",
    "data": "2026-12-09T17:49:01.000Z",
    "temas": [
-    "seguranca"
+    "seguranca",
+    "quantica"
    ],
    "orgs": [],
    "edital": false,
@@ -2409,6 +2999,20 @@
    "coletadoEm": "2026-12-10T00:05:24.224Z"
   },
   {
+   "id": "3f9d79d362b1",
+   "titulo": "Risco quântico ameaça assinaturas de documentos comerciais",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUVRfWEluenlYMDFnampiSUkzSlNHTjFGOVhlaWE4RkdPSlFPSGhXWFhSb29YRGdYU09jREdzNHRUZ3oxWU5NbjhnTktDeE1NVkhad1U0MzBhWDdhcXBROTJhQm81VWd3Y0hiN0s5SHVSTTV1U2k0S1NFQVpMZEpxXy1UV2ZMSHBsckpQMlVZMzNpRUo5a2xFVXBEWk53bWxVNERWcHpVRFNkZw?oc=5",
+   "data": "2026-12-09T09:39:23.000Z",
+   "temas": [
+    "agro"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Risco quântico ameaça assinaturas de documentos comerciais SpaceMoney",
+   "coletadoEm": "2026-12-15T06:39:15.291Z"
+  },
+  {
    "id": "197f00073ebd",
    "titulo": "Fundação Ethereum declara “modo de guerra” para acelerar a segurança quântica",
    "fonte": "TradingView",
@@ -2421,6 +3025,20 @@
    "edital": false,
    "resumo": "Fundação Ethereum declara “modo de guerra” para acelerar a segurança quântica TradingView",
    "coletadoEm": "2026-12-10T00:05:16.886Z"
+  },
+  {
+   "id": "2436fc3b8c43",
+   "titulo": "A realme está intensificando os investimentos em tecnologia para jogos mobile.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPXzJScjZMOENrdWcyNmZnZkpZZlEzN3I3UDNjeFlHSUJ6N3RRbFFZNVZlQVl0aUYxbWNENHhqWVRKYlJvRnNmWjhqWWxiRlN1ZkxNODdwOS1jb0otSWJ2Mi1SdHczRzNXNURoR2J2b0l2X0JPNTBPeGJiUEJkR1V4QXBlYW9CcUVDNU5nbWZB?oc=5",
+   "data": "2026-12-09T08:00:00.000Z",
+   "temas": [
+    "pdi"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "A realme está intensificando os investimentos em tecnologia para jogos mobile. Vietnam.vn",
+   "coletadoEm": "2026-12-15T06:39:19.023Z"
   },
   {
    "id": "bf2899e63952",
@@ -2493,6 +3111,20 @@
    "edital": false,
    "resumo": "Assinaturas da Zcash resistentes à computação quântica entram em operação na rede de testes após aprovação com 99,95% dos votos CoinDesk",
    "coletadoEm": "2026-12-10T00:05:16.890Z"
+  },
+  {
+   "id": "b26e488b5500",
+   "titulo": "A rede de teste pós-quântica da Ethereum segue avançando 18 horas após o lançamento",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84WFFLUFBBeGlCamU5akV0dDBQa2xpYkN2bmlKV0NGOEtQcUJiUGk4MGRoVXlUNnhqY3dlcThmcWdCWTNCSndoanZhaXV1NEE0a0ZkWHFQY1Nnci1zbHZiV29sVHN4UkNJMWc5WDlabw?oc=5",
+   "data": "2026-12-09T05:44:07.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "A rede de teste pós-quântica da Ethereum segue avançando 18 horas após o lançamento TradingView",
+   "coletadoEm": "2026-12-15T06:38:59.884Z"
   },
   {
    "id": "a5bc580604b7",
@@ -2722,7 +3354,8 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGxSRl9oNnBLYkF6Ql8zY0U3dlFBcmQ3RzZwYXYwRVlkNk5hZ0U5LUh0bWN2VmRxQlM3VUpFc3NYT2tTU1psNXVLTG9IVmNjcnZNWXkxd1VzY1p5OGhEMVU3TUZ0Q0h2QnNOZEQ3S1laOFNJTDJDdHJkTUItSko4VEhsRERTRk1GdURETTVaa1RHaTRvRFJpcjRn?oc=5",
    "data": "2026-12-08T19:01:20.000Z",
    "temas": [
-    "energia"
+    "energia",
+    "quantica"
    ],
    "orgs": [],
    "edital": false,
@@ -2744,6 +3377,22 @@
    "edital": true,
    "resumo": "Programa \"Antes que Aconteça\" faz aporte de R$ 1 milhão a chamada do CNPq para pesquisas sobre violência de gênero; inscrições até 02/03 Governo Federal",
    "coletadoEm": "2026-12-09T03:56:04.521Z"
+  },
+  {
+   "id": "fc378e9d2596",
+   "titulo": "Programa \"Antes que Aconteça\" faz aporte de R$ 1 milhão a chamada do CNPq para pesquisas sobre violência de gênero; inscrições até 02/03 — Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+   "fonte": "Governo Federal",
+   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOcGxjVmJXXzNXdXdwRDJkZWozMTZSdl80MjBBclI1Nl9waExIQUd3a25OT3JEMWg2TzQ2bHc2Yk5iS3UzMUlsU3Z5bkJlMHlqem9XdFZCY3FuazlzaU02dWNYUzFsdFFsbmRGa21nazNjTGpmSXlRQkI0MXhwQUV5aks4T1lyZWxNYThQSzUybjZaUG5yLXRsUnIyX2czblhZMXBsaWlrbllXbzNZYTM5NmZzNXU3bDFWbnFMUVFGTzhfb1h3dm52U2h0MXE1UXJjOGJjMHNmYUI5bEZhTXptNFZTMVd2MVVzWHJoeDhhWXRucWlqMVhhc005aTBlYWt3aTdONFdaU0tVaUw5NmpOejdnWnlvWWluaUxCVkdjWjUzcGo5UWxoS05pUEpvN2N5S09B?oc=5",
+   "data": "2026-12-08T18:58:00.000Z",
+   "temas": [
+    "edital"
+   ],
+   "orgs": [
+    "ref-cnpq"
+   ],
+   "edital": true,
+   "resumo": "Programa \"Antes que Aconteça\" faz aporte de R$ 1 milhão a chamada do CNPq para pesquisas sobre violência de gênero; inscrições até 02/03 — Conselho Nacional de Desenvolvimento Científico e Tecnológico Governo Federal",
+   "coletadoEm": "2026-12-15T06:39:20.964Z"
   },
   {
    "id": "5299d3076c77",
@@ -2831,6 +3480,20 @@
    "edital": false,
    "resumo": "Bitcoin amplia debate sobre defesa quântica e chaves antigas SpaceMoney",
    "coletadoEm": "2026-12-08T21:22:52.344Z"
+  },
+  {
+   "id": "596719dddf85",
+   "titulo": "Preço do Bitcoin pode saltar 50% com uma correção quântica — Charles Edwards",
+   "fonte": "CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMmgtSkY1a1BRcFhkNW9KRTFnY3JhV1Bqb2c0RXlsNVV4QmRBWTFiZG9NdkxiMFVIMk11TmxKakJ5bmlEN2R0c3FaUE5oSTFUSEtyZWlicjJMYUluR1lQcFlTT1dwM0xualNqZVIyQVY1YnBYSG5IbUxHQ05LbFZ2WGNMcUt1U2Nsb1hVSGQzLWdFUQ?oc=5",
+   "data": "2026-12-08T16:24:15.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Preço do Bitcoin pode saltar 50% com uma correção quântica — Charles Edwards CoinMarketCap",
+   "coletadoEm": "2026-12-15T06:38:59.883Z"
   },
   {
    "id": "3ddeb5324381",
@@ -2960,6 +3623,20 @@
    "edital": false,
    "resumo": "Pesquisa da Zcash revela apoio quase unânime a medidas de segurança quântica TradingView",
    "coletadoEm": "2026-12-08T21:22:36.887Z"
+  },
+  {
+   "id": "8e41dc31aacd",
+   "titulo": "Previsão de preço da Ripple: XRP busca reversão de alta em meio a esforços de resistência à computação quântica",
+   "fonte": "www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPT2FTa1d2M25pbW5zTzJPa09iLTVkLThxVnhqdXJtZFducmVvVXp5SnppeVNhUm04Z3doTTYxX1RYcUMwUC1OalNaNDJ3dkF4TThycUYwVUpRZGwwT1c5REVEQlJoWFFrbmxlbGdSd1R6Q29LdVhoV1cwWWlaLUpxc1pfZWFoZlN4NTBzNnNUdjJOVUdHUjBIWFNFVWNNMHVVQ213OFhuWG5sWjBWMk5uM1VsX1U1dFZ5dVcxRURwMkI4aFdMTVh2cjZRSWJGNUh6WDlKZzZiWUJ0YTIyRWdRSmlB?oc=5",
+   "data": "2026-12-08T13:00:34.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Previsão de preço da Ripple: XRP busca reversão de alta em meio a esforços de resistência à computação quântica www.tmgm.com",
+   "coletadoEm": "2026-12-15T06:38:59.887Z"
   },
   {
    "id": "67ab6a93a6be",
@@ -3945,7 +4622,8 @@
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNm1RTGdlSllFaEM4YlpaQTNEVmpOblpQekZocXZoZEhreXEwaHRkRzZodi1fZ3lnOW9JbFZPOEFqUmtyTDQxM0w2b0tYSW83emI1STFXUnhHamhjQ2pNUnQtR0c4VGhVZW02dEpBLXFzbXJPdl9pb2pOd2tocThwdG42RTA1R3lUaTBWdkFkTGVRV3ZYSXNpQWZhdjhaMkU0bTE5TzlCNjVrZXl6WjAxbTdZV0dPRVpnZHUtNE5VQXFybE9RMk1jYzV3Wk3SAdIBQVVfeXFMT0tKdWdGNXVfbUZoLVphbERzbkVyWS1yajVDMkRZSWF6ZmxuYVZ6aUJPOWpoeWtpUXJGQy1BZXZmZFViNGNiNld2SmNkU281d1llVzJZQnQ4N0Z3Tk5XaHVuTWJSU2JUSDI2aG5IclBGVWlEYmctR1JXdUlEV3RlRk9RV29CbU83Z1dKbVA0VGFRbWxLVzNtdGxnWVhUd1FyUW5zQnR4YXUwVnVPRFl4eXBBZzNuRm5WbHE0b2VaTHNyVzhqYTVhOTlmaTNMMGxKSGRn?oc=5",
    "data": "2026-12-07T13:05:00.000Z",
    "temas": [
-    "quantica"
+    "quantica",
+    "seguranca"
    ],
    "orgs": [],
    "edital": false,
@@ -5785,7 +6463,8 @@
    "temas": [
     "seguranca",
     "saude",
-    "energia"
+    "energia",
+    "financeiro"
    ],
    "orgs": [],
    "edital": false,
@@ -6349,6 +7028,20 @@
    "coletadoEm": "2026-12-04T17:58:10.251Z"
   },
   {
+   "id": "d2d64dfd6ba1",
+   "titulo": "O que são as ameaças quânticas e o que o seu bolso tem a ver com isso",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd2wtMDZpTG5lbG81Zk5nR05hbVZjb2JNZWpBSlBkaVIxMGpadFlGdkZqd0lIaWExZDN3M05rXzhmekMtNlk0c3NVTUVuLW8wUEZkdjNoWXF0UHdUUlNmeUQtbmIyVE9qeFdKZnd2V2g4cU9ZamcyRzNxZ2ZGSjF6TGlEMDZYamFZMC1vcWpzVzI1SjVmQXpVRmloUEVUU05zdFlYcjcyc2FvUVBiSWNTLQ?oc=5",
+   "data": "2026-12-04T08:00:00.000Z",
+   "temas": [
+    "financeiro"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "O que são as ameaças quânticas e o que o seu bolso tem a ver com isso Exame",
+   "coletadoEm": "2026-12-15T06:39:09.550Z"
+  },
+  {
    "id": "75e383ee561d",
    "titulo": "O próximo teste pós-quântico do Ethereum coloca 65.536 validadores contra o relógio",
    "fonte": "Cointelegraph Brasil",
@@ -6585,7 +7278,8 @@
    "data": "2026-12-04T01:10:10.000Z",
    "temas": [
     "quantica",
-    "saude"
+    "saude",
+    "seguranca"
    ],
    "orgs": [],
    "edital": false,
@@ -7993,693 +8687,6 @@
    "edital": false,
    "resumo": "Amazon, Google, Microsoft e outras gigantes de tecnologia pedem adoção urgente da criptografia pós-quântica diante do avanço da IA Times Brasil | CNBC",
    "coletadoEm": "2026-12-03T19:59:14.506Z"
-  },
-  {
-   "id": "2bb1195bc88e",
-   "titulo": "NSA alerta para novo risco da inteligência artificial e pede aceleração da criptografia pós-quântica",
-   "fonte": "Expresso",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQb0tQWWt3OEVzcGNLWFpja211UzJ2SHM5blIxaUZ5WGxRTVNQVGpHZURiZ1R3WjZSckFmeXFlY1JMTWQ2aEI4dVAwdnBXcW5nMm5vLU1IR2FORGxjUXZXdnJNa3hyb1ptOXBQOXp4VEZob3dRRU5NMkVMamtHWExWT0pjeE81bno2bWpDY05wRDYtRFFMdFNoekkyWENtNFZPYWc5VFoySUhuVlNKOUM0UnZfcTNKV1NjdHc?oc=5",
-   "data": "2026-12-03T11:33:17.000Z",
-   "temas": [
-    "quantica",
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "NSA alerta para novo risco da inteligência artificial e pede aceleração da criptografia pós-quântica Expresso",
-   "coletadoEm": "2026-12-03T19:59:06.975Z"
-  },
-  {
-   "id": "df74c04966f7",
-   "titulo": "Ações de computação quântica e cibersegurança sobem enquanto criptomoedas despencam",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOFltMTNqTlZQTEpVbS1PUUlqNFFmVFBLM1o0ZFdyd1pDYTRqS2JEaHNydWI0QmQ0UTMtSllmWDFHTjVlVUdCSEVqT2p6ajZFUGdaNFpJc3ZmTnZRdVpkNnFFTmluNjNKR2RZTHhKTTN5dWE3Rll6S091bGxxbVhZeHhXRUVrclNpNk9rLWFjMU5obFN4WlFoVUkzMm84b2E4cUtXQlkyMmNPTGk1bnplNC0wcUZiSlhHZnVGVUtaZE95VFFvaTlqRFl6U004LUlYQnFlTTNn?oc=5",
-   "data": "2026-12-03T11:33:00.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Ações de computação quântica e cibersegurança sobem enquanto criptomoedas despencam Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "coletadoEm": "2026-12-03T19:59:06.968Z"
-  },
-  {
-   "id": "5b0b0ef33f20",
-   "titulo": "Ações de computação quântica e segurança disparam enquanto criptomoedas caem",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOFltMTNqTlZQTEpVbS1PUUlqNFFmVFBLM1o0ZFdyd1pDYTRqS2JEaHNydWI0QmQ0UTMtSllmWDFHTjVlVUdCSEVqT2p6ajZFUGdaNFpJc3ZmTnZRdVpkNnFFTmluNjNKR2RZTHhKTTN5dWE3Rll6S091bGxxbVhZeHhXRUVrclNpNk9rLWFjMU5obFN4WlFoVUkzMm84b2E4cUtXQlkyMmNPTGk1bnplNC0wcUZiSlhHZnVGVUtaZE95VFFvaTlqRFl6U004LUlYQnFlTTNn?oc=5",
-   "data": "2026-12-03T11:33:00.000Z",
-   "temas": [
-    "quantica",
-    "saude"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Ações de computação quântica e segurança disparam enquanto criptomoedas caem Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "coletadoEm": "2026-12-04T17:58:10.244Z"
-  },
-  {
-   "id": "61938187df8b",
-   "titulo": "Minerador de 2009 move Bitcoins pela primeira vez em 17 anos após riscos da IA e computação quântica acabarem com o BTC",
-   "fonte": "BitNotícias",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ3ZLZkZCSWphUUtZc0hCS2ZXeDQzQ0U3SGpwWHQ1bnZYNXZUa0ZtUXVhYzVSYmxjWnlVeWkxZFN3bTJQTDB4OGhCXzctc3BiVjkySUV6Ymt2WUxJS1ZGalRYdXJiMnlZa2JTXzQzOGxyUHBhc05iRHhsbjh2ZWVlZWh6YkVGM2N3dWJr?oc=5",
-   "data": "2026-12-03T11:30:04.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Minerador de 2009 move Bitcoins pela primeira vez em 17 anos após riscos da IA e computação quântica acabarem com o BTC BitNotícias",
-   "coletadoEm": "2026-12-03T19:59:06.974Z"
-  },
-  {
-   "id": "50afc3ec3608",
-   "titulo": "Big techs fazem apelo por migração para criptografia pós-quântica",
-   "fonte": "tmc.com.br",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOFpwS1lpbGNNb3J3NXZ3QU5kQll4OXQ1aDktQnNkRWZmb0FmeGZtWktrRDBBOVR3OERFSTAxWXVKWC02YlpaUUtKcnNKbVo0d2lTX0lpYTNnZGJIQUsxaUhQbFJMaGR4bnVxdko4NUM0VGtXdnJKUXZuTXl5RWRUVmVSbUtYSDgwdmJtNk9mU3lFSFBhZGtv?oc=5",
-   "data": "2026-12-03T11:24:51.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Big techs fazem apelo por migração para criptografia pós-quântica tmc.com.br",
-   "coletadoEm": "2026-12-03T11:37:01.691Z"
-  },
-  {
-   "id": "0cf41e44648e",
-   "titulo": "IA e computação quântica ameaçam encriptação que protege dados online",
-   "fonte": "Euronews.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWVpcWpicXVhMlhiQW9zOFZVNXk1QjNhQlBfc0pLdVdXSFpDRmJvX0JmWFRzM09tQXo5Y1JsVWFCelF3ZnZ2bWRicDlTQXMtb1NGbXFaSjVLZTZmYTh0emtlRmtOTVhLQXQzemwzckFzbGtTNVZLYzNzd2JnOWxiV2ZqWmQwR1hTMGxkSDA0VG15bi1ZNGJDWE1pWUFucTg4cldpV0pnVQ?oc=5",
-   "data": "2026-12-03T11:24:50.000Z",
-   "temas": [
-    "quantica",
-    "saude"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "IA e computação quântica ameaçam encriptação que protege dados online Euronews.com",
-   "coletadoEm": "2026-12-03T11:36:54.265Z"
-  },
-  {
-   "id": "e090a8209468",
-   "titulo": "Estados Unidos e gigantes da IA aceleram mudança para encriptação pós-quântica",
-   "fonte": "Euronews.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZXJQSzk1RFBnUTlCM29qb3ZrdFpGRFFJbTRkNTUtdmtkV1BWN3FVbGNMNjA3SnFmb2l4VWpOZWdjNkFzdHVGY1ZaVlpYOWM1Z3dDSHVEQ2RZM1VIX3FySktSeGliUmdncmF6bGlaenhtZjN6anlvdXEtNWVycWVjSHNoWEpoUUY4aUpNek1ZT1lmTnAxT3B2dEtmai0zUzd5SzBIQVpMZ0tzLWpaX0V2RkV6Yw?oc=5",
-   "data": "2026-12-03T11:24:50.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Estados Unidos e gigantes da IA aceleram mudança para encriptação pós-quântica Euronews.com",
-   "coletadoEm": "2026-12-03T19:59:06.972Z"
-  },
-  {
-   "id": "44bd3ade6ac8",
-   "titulo": "Criptografia pós-quântica: Big Tech pede migração urgente",
-   "fonte": "iMasters",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOEpvaDdDNzFYNzBfN0tFOW1iSy1IVHFzN3pPblpCZ1ZVV09CVUtzZ05RWmFuLVpzNjhYcEZ4ZkxvWnZnejN5SGdIeEEwN2xnN21GeVdQeks5YWpVRTlkaTRBMVA5UXJvX0JHWGViaDhiaVBLZVAxVXR5XzkwUjQtMkJBekVIRmszT0RpQzhOMXRZWEZMYzQzbE1CbVZKdVExRUlVUEpBT3pwaGszNE01NHdn?oc=5",
-   "data": "2026-12-03T11:15:55.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Criptografia pós-quântica: Big Tech pede migração urgente iMasters",
-   "coletadoEm": "2026-12-03T11:37:01.691Z"
-  },
-  {
-   "id": "1fd336ca8f8d",
-   "titulo": "Anthropic, OpenAI e outras gigantes de IA pedem migração urgente para criptografia pós-quântica",
-   "fonte": "iMasters",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOEpvaDdDNzFYNzBfN0tFOW1iSy1IVHFzN3pPblpCZ1ZVV09CVUtzZ05RWmFuLVpzNjhYcEZ4ZkxvWnZnejN5SGdIeEEwN2xnN21GeVdQeks5YWpVRTlkaTRBMVA5UXJvX0JHWGViaDhiaVBLZVAxVXR5XzkwUjQtMkJBekVIRmszT0RpQzhOMXRZWEZMYzQzbE1CbVZKdVExRUlVUEpBT3pwaGszNE01NHdn?oc=5",
-   "data": "2026-12-03T11:15:55.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Anthropic, OpenAI e outras gigantes de IA pedem migração urgente para criptografia pós-quântica iMasters",
-   "coletadoEm": "2026-12-03T19:59:14.506Z"
-  },
-  {
-   "id": "5587db53f621",
-   "titulo": "Por que as ações da Quantum Computing estão em alta hoje?",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd3VsX2hRQ0ZjYXNQblA3clR5bDdSUWVmU0R6NldEcko0VVhSRkQxVFk5dWtUdFp2SWcweUVmUTBFbzdBLUE2WjJvU2RjLWVMS3ZtdjlpUzVya2tlTkpDR0RheE5tNG5GT0pvdF9oNUExTnpraTdHQlZxVUtRbHZZNU1nSzFWclZVMVlnTDNDY0s5UVlYcm13N1RJd05vYmdWRkROVEpxbmdhNnhJM3RnMGtGcU85NjAt?oc=5",
-   "data": "2026-12-03T11:09:00.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Por que as ações da Quantum Computing estão em alta hoje? Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "coletadoEm": "2026-12-06T17:52:26.812Z"
-  },
-  {
-   "id": "fcf73385ad6f",
-   "titulo": "Criptografia pós-quântica: NSA pede migração imediata",
-   "fonte": "iMasters",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYWpqRF9VZllKc2hQOUJPVDZnbzR2ekZpLXZPYUlEMFZ5ZDUtQnI3YXdOVnUtSkloVG5iejk5dXl3NmxWUklTYVNPOHZ2MlZUNmtQazdINENlOU1SeTdTcWVDN2dTWlRldktudlhVb0pxWFZUYXVqWkNEZUlkT1M1U19SNmw2dzIydHd2Tjd5NmlvOWNCa1dMYW54b1JCbm8?oc=5",
-   "data": "2026-12-03T11:05:46.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Criptografia pós-quântica: NSA pede migração imediata iMasters",
-   "coletadoEm": "2026-12-03T11:37:01.691Z"
-  },
-  {
-   "id": "21f2e7212c19",
-   "titulo": "NSA pede transição imediata para criptografia pós-quântica nos EUA",
-   "fonte": "iMasters",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYWpqRF9VZllKc2hQOUJPVDZnbzR2ekZpLXZPYUlEMFZ5ZDUtQnI3YXdOVnUtSkloVG5iejk5dXl3NmxWUklTYVNPOHZ2MlZUNmtQazdINENlOU1SeTdTcWVDN2dTWlRldktudlhVb0pxWFZUYXVqWkNEZUlkT1M1U19SNmw2dzIydHd2Tjd5NmlvOWNCa1dMYW54b1JCbm8?oc=5",
-   "data": "2026-12-03T11:05:46.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "NSA pede transição imediata para criptografia pós-quântica nos EUA iMasters",
-   "coletadoEm": "2026-12-03T19:59:14.506Z"
-  },
-  {
-   "id": "11732955009e",
-   "titulo": "Big techs pedem migração urgente para criptografia pós-quântica",
-   "fonte": "Poder360",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWThXbVlxckJraTQ4QWZWeGZnMWllWkE5UWdIdW1wVGVDR245UEFDTFRsSktMZWhudnpneVNEc3Zzd0I1a2dlQlRfVVlOSG5VaTBlTUZZanY1Qk9ZRi05Q2l3aEZKcThtVkx1dHpuQ3hRbWM1czEyd0ZsOE1USWJMcVJDZDg5V084ZWxtbkowa1M4RzBZRmlzeG9CbDN3MjV2cm5aa0dn?oc=5",
-   "data": "2026-12-03T11:02:31.000Z",
-   "temas": [
-    "quantica",
-    "seguranca",
-    "saude"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Big techs pedem migração urgente para criptografia pós-quântica Poder360",
-   "coletadoEm": "2026-12-03T11:36:54.264Z"
-  },
-  {
-   "id": "f3ae19fc6010",
-   "titulo": "Empresas alertam para adoção de criptografia pós-quântica",
-   "fonte": "Jornal Diário do Povo",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSE9iRXNSR1FaNjFNNjR3TjZEMzA0dF9YM3JLZ3Y4X056Q2ZYRFhsMjRDV3RscmhnRGtMOTRrcDRYc1FLS29ZYUM5N21EOW5MT1ExR1BNamJ1cGlONUh4c3dnOTA5NUcxOFlqcE1scEpjbnRqQVA0c3czWjl6ZzY5TGZ0WExOUFVmam04cENDU3dwckdydjJCYy1nSQ?oc=5",
-   "data": "2026-12-03T11:01:00.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Empresas alertam para adoção de criptografia pós-quântica Jornal Diário do Povo",
-   "coletadoEm": "2026-12-03T19:59:14.507Z"
-  },
-  {
-   "id": "a61a0dd9113d",
-   "titulo": "Criptografia pós-quântica: gigantes da tecnologia alertam para risco à segurança",
-   "fonte": "Movimento Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcU5SWHVFaHEwLXlMTk5GNjBQdXk0eV9IMlRiWTd6eWtzamlvSmtWc3RQSkU1YzhGWjZyUlVDczBOczZDNjNxRHVwaEdhQTg4TFFNaXdxMUJKbWZSV0JWUUJOdkJONHlMMDFxc1BOZm1QdTRvYld1N01NWmFxLVcxa0dNdjFGSWZRS0RzR1A5M2Q0ZEhnU1kyRXRJMUhUUnQtSzRGMmdVVnpxU0pkRFp5aGRDZ2pHZXg5ZGR0N3lZWnZCdjdGOVpVNWQ3d2JLS1JtUFE?oc=5",
-   "data": "2026-12-03T10:56:47.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Criptografia pós-quântica: gigantes da tecnologia alertam para risco à segurança Movimento Econômico",
-   "coletadoEm": "2026-12-03T11:37:01.691Z"
-  },
-  {
-   "id": "311062e1c2e1",
-   "titulo": "Este pânico quântico já não faz sentido.",
-   "fonte": "Binance",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxX1dpUXljOHRsVWhEVXpkTnpQRXJpV3FRR1kwY2dMOTlFS1VBSXJVa2haRUF5ZGwxQkZPc3RQTlU2ekhkV0xHNkZrVVB2OHdHM3czQUM5cklQV1ZTbEF0MEIyOWM?oc=5",
-   "data": "2026-12-03T10:56:22.000Z",
-   "temas": [
-    "financeiro"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Este pânico quântico já não faz sentido. Binance",
-   "coletadoEm": "2026-12-03T19:59:16.476Z"
-  },
-  {
-   "id": "eb9ee65dc3f7",
-   "titulo": "Bitcoin e criptomoedas desabam após alerta quântico da agência de segurança nacional dos EUA",
-   "fonte": "InvestNews",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQWRvVVBlNlJyZFAyVXR4Q1N3WUVsWk5qRlBTMWZNZXpBWktMWG0tY0hyWUotdjY2ZlRMZnRKS01HVk5rMWJhTklQS2oxZmpFdTA0TW1sTy1hSTNCWEptOUxsUnV4MkljVTVHSllFVk1uZDBVTFhvbGFFRG9JdkdXSDcxVnhpU2RNTmVOY0w2V2FqQng1QS1ELWtUZnBOLUZOci1HMHZaQkktbmF6eGFGeTBiM2xQVFlMNnpnQmJaM2QtNlNhbmFNN1JCVm9Nd9IB0wFBVV95cUxNbF9Kd2FRX3Ryd0llRkZLVEk4a2M3Qks5aDNLekZUX2p6eUluZHpweUlOTlJuX1ZMXzktTWRmX29pNWMzNUsxZC1ia2ktN25aUzg0Wm1HRXE5UEFaREMtNkNNdXhqUEloeXdoQlNKT1pBVnh5enFCal9DOEppVFp1ckh4eXNyZkxhckZ3a1dhSTJQc1VzR3pzbm8tVndLNkNCV1FYVkpyQ0Q3T2xxQVdvNnNuTFh4THYtRjVJMWRhdHZFanUwc2pyZUhteTFuOUloMWNV?oc=5",
-   "data": "2026-12-03T10:53:33.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Bitcoin e criptomoedas desabam após alerta quântico da agência de segurança nacional dos EUA InvestNews",
-   "coletadoEm": "2026-12-03T19:59:06.970Z"
-  },
-  {
-   "id": "cb2ce75432d0",
-   "titulo": "Anthropic publica apelo de oito empresas pela migração pós-quântica",
-   "fonte": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUEstSHRDVnF2R2dBQXlHdDdhTVRkeWhSWXYtellWYUNUNTduSXMyem1oVmxJd28xTHVIaGNoNEhQcjFQd1UtbjZpR0p5cDRVaWhTTDRWRG9JZW1veEd3aFlZMkQwaDB1dnFOVDMtZmZHdnpGWE9pNXdZVFJ1RjVNT1pZMTgtZ0czSlAxbDR4ZS03b19v?oc=5",
-   "data": "2026-12-03T10:48:04.000Z",
-   "temas": [
-    "saude"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Anthropic publica apelo de oito empresas pela migração pós-quântica Unite.AI",
-   "coletadoEm": "2026-12-03T19:59:18.364Z"
-  },
-  {
-   "id": "a838ddfaccfa",
-   "titulo": "World Quantum Cannes Festival: comercialização quântica e valor para o cliente - Notícias e Estatísticas",
-   "fonte": "IndexBox",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTJaQzBOOEFubXZFeXE4dy1Mc0JZMnZUZWxKTEsyMFpQMkxfempaeUx2M0I0QkVlVWpZeml5ckQyenQxMXhVVXNKN2tZbDhyMldsaDZCZ2F1a2NWU3NfRzM5U2NISHNzd0NkMUlYRW83RXh0eWhweFNtdUVHVmhIbUZWdi1EVE8xUFVGQll0Y0IxeXY1THVsWXVucE9PYm5UemZaU3FkVXFvS0NQY3FOcGhsWjVIS3J6UDEyZ0xHNjQ?oc=5",
-   "data": "2026-12-03T10:43:34.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "World Quantum Cannes Festival: comercialização quântica e valor para o cliente - Notícias e Estatísticas IndexBox",
-   "coletadoEm": "2026-12-04T17:58:12.105Z"
-  },
-  {
-   "id": "5c708f86271d",
-   "titulo": "Bitcoin hoje: BTC desaba mais de 10% e perde US$ 53 mil após alerta sobre computação quântica",
-   "fonte": "Portal do Bitcoin",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd25KQ3BLRDQteDZpMkdkMTJUdDRueDJPMEFRMDRYdHNtaGJSUXZJdnhKcEdpejNNaXlIVVd5UmI3bkFVZ0toQU91QUNtdl9PYVNlRnhLdzhDbXQ1Q3M1QUkzUWhSZmdkMmRkNkd5cDlJNURUTFI0MVhMck5DZnBvbjBUcFJsc0VlbXZhNVk0ZDhBZlR3T3k4X29tX0dwZTU1VXJyUFZUWXRDUG5oUnM1RmxNakY3SnNUMGptTk1JalBOYVNJ0gHKAUFVX3lxTFB4OTdSVi1WWUF3ZUJ4VE83Q2k4OWJSaHI4alJOYmxwZDJHTVoyaXJnVXlBU3NGTTlsajFRVVUyS0x0c25oRXI1SDFsTDdsMG5pSmxGdXk2b1BTSW1oM3NPLWN3cEdkUW9VZnF1YTlGSW1JTEFJMFl5aTRYY1JTb3ZGS2FYa3F2bk1fTWlNT0NSUUJ5Q0Z1TU80cjZ0SWVjd0pEWmRBTlBWNFkwdFl0dS0yekJicjNZZ1JKV2xkRm5mLUNpUG1XekNKMnc?oc=5",
-   "data": "2026-12-03T10:37:55.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Bitcoin hoje: BTC desaba mais de 10% e perde US$ 53 mil após alerta sobre computação quântica Portal do Bitcoin",
-   "coletadoEm": "2026-12-03T11:36:54.267Z"
-  },
-  {
-   "id": "f359e6d09f8a",
-   "titulo": "Preço do Bitcoin (BTC) despenca após governo dos EUA acelerar adoção de criptografia resistente à computação quântica",
-   "fonte": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTmNBTHR1TC04MTJjNUZsM3UzRXZzVWVwcGs4Uk8zdXh1V0d3Q19Yb21Eblp5RVVZYUZqcWczRXhpV2xxd2pwTko5NDlSZTBaRUJyVWs1N0l3RlMyUFYtSnVpaGxXRHdfNk04cW12Qnl5eTJYVVljRUJmTktzZ2lpZHVTLXVneXY0OG5jOGgycWxyWTJfZ1hRZEhjQmZubTFieVRfR0Z1Y2hyeEhPSjhPMmZKZmNFZE9PYXlFV3ZVcWYxTi1Saml1d1p2YlVITlcyZ1poVjZJa1lEaWc?oc=5",
-   "data": "2026-12-03T10:27:34.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Preço do Bitcoin (BTC) despenca após governo dos EUA acelerar adoção de criptografia resistente à computação quântica CoinDesk",
-   "coletadoEm": "2026-12-03T11:36:54.267Z"
-  },
-  {
-   "id": "a6d6ec0676ae",
-   "titulo": "Urgente: Bitcoin cai abaixo de US$ 55.000 em meio à alta dos juros e a temores sobre a computação quântica",
-   "fonte": "www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTGlybnRVNEhLRXNRdk1UV1JDblptUXZwLU5WQ240V01JQzIxaExqWXdlWkN4RDEwd0E5SlBUOHhDTzRuTFIxZHpLMjFRZTJMYUpiM0VBb3gzWTBKUlFhaWRyb1E5ZVFZbkxMNGNiTnFEektEWXJOdEhMRkliNnFQUFBRNGRSalYtMUxDV1luRUZtVGw5dnNyc3VXLUJrSFRTeU0zOTF1aEVUejlBM3RyRUsyNDhBMUpWdUpJUExOVFdfemQ1bWVCX0Jwd2FyT3piaWNF?oc=5",
-   "data": "2026-12-03T10:11:16.000Z",
-   "temas": [
-    "energia"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Urgente: Bitcoin cai abaixo de US$ 55.000 em meio à alta dos juros e a temores sobre a computação quântica www.tmgm.com",
-   "coletadoEm": "2026-12-05T01:23:46.045Z"
-  },
-  {
-   "id": "bb53b9135145",
-   "titulo": "EUA descartam risco à criptografia pós-quântica",
-   "fonte": "Tecnoblog",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGRUMHNnRWVZTlNoS19ERDNhRzdnS2FMS2cxam1aWTZsV3p5VFFmQnVVdTh6TTBzaGNBQzVORmpKZlhTZms4NjFVVW5JajRxb2pCcTRzZlRFNjNUeHdRQjZ0WnI3YVJldUg0QzJydnVvRGdoTjc4MEZ5TlJ0VUJHMlhCNGVzOWl2NFJlWktaYl91RVdvanpBdjAxZmFHcUVsTlpKZk5iUzRPU3JS?oc=5",
-   "data": "2026-12-03T10:02:59.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "EUA descartam risco à criptografia pós-quântica Tecnoblog",
-   "coletadoEm": "2026-12-03T19:59:14.506Z"
-  },
-  {
-   "id": "d9500578d178",
-   "titulo": "Anthropic, Google e Microsoft apoiam iniciativa dos EUA por criptografia pós-quântica",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Nd01WbG85TjlRbTRnOXNVbGZkYllzbWxmdDkwQ1VyaUliNEx0V0NjNWhnMkRrUGVSb245cXR6bUIyRVpudFBSN2NQZjlkTFpEdTdBVDU2RTh4aEVHRV9zQ0o5dS1RZTlmRVcycG1GMA?oc=5",
-   "data": "2026-12-03T09:13:18.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Anthropic, Google e Microsoft apoiam iniciativa dos EUA por criptografia pós-quântica TradingView",
-   "coletadoEm": "2026-12-03T19:59:14.506Z"
-  },
-  {
-   "id": "c25350987c2a",
-   "titulo": "Criptografia pós-quântica: migração urgente, diz Cloudflare",
-   "fonte": "iMasters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaWxPVnllcUdnQXRnZkxsRXU1VjJSNlpyQnZuN3U3b2tOQWh6WlE2czJZTGZqWkpXU3NubmtoZVktWWlKc1FwbWhOQU5VTlQtWS1pQ1lmTGVtbHA5QkZmczVkODB1Yl9xRkdfMG9TMHJKTkZRbEtCNHZfYlhQa2E3bXcyR25QaG40OXJobHJBVGE1ZTB4YjExM1BHa3lvWkRVcjliSFNqY0pwendOcnlQN01Pa3Q5d01JR2c?oc=5",
-   "data": "2026-12-03T09:08:08.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Criptografia pós-quântica: migração urgente, diz Cloudflare iMasters",
-   "coletadoEm": "2026-12-03T11:37:01.691Z"
-  },
-  {
-   "id": "38a214bef321",
-   "titulo": "CEO da Cloudflare pede migração urgente para criptografia pós-quântica",
-   "fonte": "iMasters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaWxPVnllcUdnQXRnZkxsRXU1VjJSNlpyQnZuN3U3b2tOQWh6WlE2czJZTGZqWkpXU3NubmtoZVktWWlKc1FwbWhOQU5VTlQtWS1pQ1lmTGVtbHA5QkZmczVkODB1Yl9xRkdfMG9TMHJKTkZRbEtCNHZfYlhQa2E3bXcyR25QaG40OXJobHJBVGE1ZTB4YjExM1BHa3lvWkRVcjliSFNqY0pwendOcnlQN01Pa3Q5d01JR2c?oc=5",
-   "data": "2026-12-03T09:08:08.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "CEO da Cloudflare pede migração urgente para criptografia pós-quântica iMasters",
-   "coletadoEm": "2026-12-03T19:59:14.507Z"
-  },
-  {
-   "id": "f78b44425d45",
-   "titulo": "Estados Unidos apelam à criptografia pós-quântica com apoio das empresas tecnológicas",
-   "fonte": "Euronews.com",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUXYyVHQ3ZklobWJ0c3BwRzJHejNTX1MxbU0wTkk4X0pGTVNtbWZEaThYQUVVTTZONDktT2dKQkJ4ZE1HWjZTSkoxQlNTZlpSbHRTTFZzWFJIOC1PSjhEd2FlZG1VcjJWeElwQkhSaG82dVR6UFd6ejhoVmhHYWF2eHZ0bWRHM1prR193OVZqQnJNY1VweE9qcmRnN00xV3hxdjR2TkRiYWNtOVdwYXBNTENMeERjcmtrSjhkVg?oc=5",
-   "data": "2026-12-03T08:45:28.000Z",
-   "temas": [
-    "saude",
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Estados Unidos apelam à criptografia pós-quântica com apoio das empresas tecnológicas Euronews.com",
-   "coletadoEm": "2026-12-07T22:52:03.231Z"
-  },
-  {
-   "id": "2de617bb4e3f",
-   "titulo": "Espanha e Portugal apostam na criptografia à prova de computadores quânticos para proteger pagamentos",
-   "fonte": "Portal do Holanda",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOam5WZ1h3NkNtYmZkUU8tbjQ1OWdyUEJEakZxYW5vdjVuWldSMlRqS05Ib1JlREo1V3MwZUdOX2VQWU1FdEhsN3c1dUt4SWQ3bzlOOUlFVWlKallYRVJfaXptdWhFMzA5YVpDYUZ4bGVpQUxKYURiNHNGMHVOVW13MXV0Y3V0RTQ0QWNWX1lmeHV5dzlOX1RQQ2VUY1V5ZHNNem5pRkdRcVphcVY1WG1EYWJjazVEMU1qRzBJZGtZd29HNmFEeXlEaDNNbjZsb3Ezd3NaaVRfMF9YUEp6azZvd3B1U1hqanM?oc=5",
-   "data": "2026-12-03T08:29:00.000Z",
-   "temas": [
-    "saude",
-    "financeiro"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Espanha e Portugal apostam na criptografia à prova de computadores quânticos para proteger pagamentos Portal do Holanda",
-   "coletadoEm": "2026-12-04T17:58:21.637Z"
-  },
-  {
-   "id": "51d5c0f1f3c8",
-   "titulo": "Bitcoin cai abaixo de US$ 56 mil depois que a NSA recomenda atualização de segurança quântica",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrWndGaFNyZ2V3WjAxZFhoQkpmbzVUOU9CV2gtOEdBQUZXcXhVX2NJN1p2TVNCYnNEY2NER043UnpZMUZndTNhNWd1MFNPY0tGVWQ2SW4wSjZITXBiUElXQVVNQmwxSVN1UTNHTEEwOA?oc=5",
-   "data": "2026-12-03T08:21:03.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Bitcoin cai abaixo de US$ 56 mil depois que a NSA recomenda atualização de segurança quântica TradingView",
-   "coletadoEm": "2026-12-03T11:36:54.267Z"
-  },
-  {
-   "id": "124c0c691711",
-   "titulo": "NSA pede mudança urgente para criptografia pós-quântica: adversários já recolhem dados",
-   "fonte": "TugaTech",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONnp4ZGhaSTlzcnFDWjJscHBIeTE5YVdNRGhpdXlaMGNWeGczSHAyckxIbTlBcWFNZXN3Y2NmQ2ZoYU1xdW5IUkhXa1NfV05MaWlmcEVSVmJsY2gtSEZGQjFoaENaQk92dklRbGxybjFvcW1XdXgwN0pxTzBTZ1lOdVJzWVFkVHFTNkV1Ry1xZ1lENkVJTy10enlCZ1dJMHBEZndHam1JVmd0SGkxaVY4OXcxSFBibUE?oc=5",
-   "data": "2026-12-03T08:09:56.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "NSA pede mudança urgente para criptografia pós-quântica: adversários já recolhem dados TugaTech",
-   "coletadoEm": "2026-12-03T11:36:54.268Z"
-  },
-  {
-   "id": "65b726cbddc3",
-   "titulo": "6.26 milhões de Bitcoins estão em endereços expostos à computação quântica, valendo US$ 331 bilhões",
-   "fonte": "FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZElYdXhCNmlnVTdOdmIwek1fYUU4eWcyemJtTjJTN0Fqem5nWWlwLUlKeksyd01Dc3FHbHJNOGR4dXY5WThXenJNQzJxeHlBTFRUblhvUVoxbkJfbzVrYk1IQWd5UVlzMXFrYVBDV3BZT0pjRWQ0YXpVckN6aXlEOFViVjhxUG1IaWhYZjlTNi03MUxZVGlYdTNBM2pfSEJVMnFLTEg4ZVpjcHNITWFSa1VrT0Q5WGV0MEpOV3JqemxHNG5xbzltWnJJNUZENHFXOTdicHdrZ3pZRDlGWWVkN3JMQmJYTmM?oc=5",
-   "data": "2026-12-03T08:00:00.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "6.26 milhões de Bitcoins estão em endereços expostos à computação quântica, valendo US$ 331 bilhões FourWeekMBA",
-   "coletadoEm": "2026-12-05T01:23:32.994Z"
-  },
-  {
-   "id": "989c309fd29c",
-   "titulo": "ICP-Brasil deve iniciar troca pós-quântica em 2028, diz ITI",
-   "fonte": "Let's Money",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWnl0TV9zVzlsTVcwdmM4Y3lYc0t4bFZ3TzlHUDV6MjQzb1UtWUYycWhnd2FhYlVsMFlWNTViaFYxakxHNXdKN25mdlhBWDBHVW9wRWVHbmpWNHVJczU3NDJlYWF4My01RG1hMGx3bE5wZGRnMktLdHVlejhfRzQzWUdOMFdzaVZHLXYwNg?oc=5",
-   "data": "2026-12-03T08:00:00.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "ICP-Brasil deve iniciar troca pós-quântica em 2028, diz ITI Let's Money",
-   "coletadoEm": "2026-12-07T22:51:59.213Z"
-  },
-  {
-   "id": "8f23f0791bd1",
-   "titulo": "Governo de Goiás lança edital de R$ 2 milhões para incubação de startups de inteligência artificial",
-   "fonte": "Goias.GOV",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ1Y0SS0yOVFqRmlqRWZYdUVPNlhXUmZiRGM5c1FkLWZ6MUpIMmZvbEpKTG1zWTlDMkVYSi0wMjZzdVY3OVlVYWEyRWpQQUxud09NbDVMLVJwRzBkSTdvYWtxay1yMlhIS252TWlodWR2bW4zNDhmY1dHNjVpNVdEUkgybldHbWRQZWNBZEV2YlhtWlRDaExTU2dZY3RYcDdIQUpyRUNWN2VoMEZsazZsd0NnNlJYa0ZXcEpjaEJYY29QeE9XSXdTVw?oc=5",
-   "data": "2026-12-03T08:00:00.000Z",
-   "temas": [
-    "edital"
-   ],
-   "orgs": [],
-   "edital": true,
-   "resumo": "Governo de Goiás lança edital de R$ 2 milhões para incubação de startups de inteligência artificial Goias.GOV",
-   "coletadoEm": "2026-12-10T00:05:40.161Z"
-  },
-  {
-   "id": "56dab70c41db",
-   "titulo": "Ethereum: temores sobre segurança quântica podem levar o ETH a uma nova mínima em 2026?",
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOHliSGdNWklONmQ3VExTUzFwY0piWTA0bHF0VjdZTW9pTm5wRnVlSFhMd3QxclRBYXA3aE1ackhCQ0VZYjFRTnNEM05qa0VRLVNvSEU1RUpvUWgwZHZTUXNhVzd3NzZjbzVHMFdreXVIdTYxT0REdjY4bXBfTk1fd2VSR2JrRGViRDQ5RUQ1QVBLYXY0N1BKQVBWQTc3QQ?oc=5",
-   "data": "2026-12-03T07:54:11.000Z",
-   "temas": [
-    "energia"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Ethereum: temores sobre segurança quântica podem levar o ETH a uma nova mínima em 2026? Traders Union",
-   "coletadoEm": "2026-12-05T01:23:46.047Z"
-  },
-  {
-   "id": "59ca0876a8f4",
-   "titulo": "Do Pix ao Bitcoin: o que está em jogo na corrida pela criptografia pós-quântica",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVUM1STdVTmY2WW5hV2N1dDJrTFlvZldoblZza1pQQlZjTGpRNW5xZDcxVmZzT0ZRSXM4b2dZTHFLX04zekhuSDd2a3R1MHY4VmZ6NWtrWnVya3A2dUg1TlNGSFdtOFQtdXBOb2R0OXVHT09zZXFFcUZybEhHSE51cGlyVFRjT042OTRGa3IwbFV1a2Jpd2kzaTBYUHFpTTZ2NXkwX0taSXp1VUo3?oc=5",
-   "data": "2026-12-03T06:50:46.000Z",
-   "temas": [
-    "quantica",
-    "financeiro",
-    "agro"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Do Pix ao Bitcoin: o que está em jogo na corrida pela criptografia pós-quântica Exame",
-   "coletadoEm": "2026-12-03T11:36:54.266Z"
-  },
-  {
-   "id": "79ff4220d818",
-   "titulo": "OpenAI, Anthropic e Google divulgam apelo por criptografia pós-quântica",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS3dpSlhHeXRCQnc3Q09Hand5dXFvdGVzT3FuX2l1U3UyUVl2dkVlWldBYmNYbUhIMUUySHNQMllZMk1WcnVYVHFIWWpBOThEUVdfNWU0VmVkRjV3WFMxdmNPRXJ0X0t0Y0E2NE5xb2pTQ3FEZzExbEVMWDh4RDBicm1OUmlPNEFPRmJHbU8xcmlVVEtnM2ZwMjdpWXB2Zy1OYThTTGdJYmRvMXRCSFh0QWpXQQ?oc=5",
-   "data": "2026-12-03T06:45:17.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "OpenAI, Anthropic e Google divulgam apelo por criptografia pós-quântica Exame",
-   "coletadoEm": "2026-12-03T11:37:01.690Z"
-  },
-  {
-   "id": "feb0b9d32877",
-   "titulo": "O Vietname e a Áustria revelam um potencial significativo para a cooperação na área da tecnologia quântica.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTThUUnRWM1JaMlpKYk9ibTc3UUJVR0NQam92ZExwOHJmR2pHVzZJc1ZSZ21CUjF0LTQ3R09NcUhGcV9zYjFPbTVTNFk0OGhPOHduclFFeGZvcWQ5TGVDZnhBRzhyX0RWZ3NKTHAxb2hNYjl4ZHRCV05VOF9BdlBrZjctLWFZSUtLUWFPZmdkRGpZejRUZi1peXpXQzg1Zw?oc=5",
-   "data": "2026-12-03T05:38:04.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "O Vietname e a Áustria revelam um potencial significativo para a cooperação na área da tecnologia quântica. Vietnam.vn",
-   "coletadoEm": "2026-12-03T11:36:56.078Z"
-  },
-  {
-   "id": "6bb3a91440b6",
-   "titulo": "Gigantes da Tecnologia Apoiam Iniciativa dos EUA por Padrões de Criptografia Pós-Quântica",
-   "fonte": "blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdzJPUHJoLXUwUXN4bzVmbWtEX2dVdmt0SVVIYnRKX3p5RW4yZUlfRzVKS1NZaWcwMWJXdUxEeGhGLWw1R2FneUdFVEVmLWlmVC1Od3ZsLTlOa0oxSDYxZV93VE45OXpTOWJsaDV4c2U0dGNVeWEwTGNwaVpsNWdYQ0lYSThzU3M?oc=5",
-   "data": "2026-12-03T04:46:06.000Z",
-   "temas": [
-    "financeiro"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Gigantes da Tecnologia Apoiam Iniciativa dos EUA por Padrões de Criptografia Pós-Quântica blockchain.news",
-   "coletadoEm": "2026-12-03T11:37:03.603Z"
-  },
-  {
-   "id": "ef5d023c660e",
-   "titulo": "NVIDIA projeta expansão de infraestrutura computacional para energia, robótica e pesquisa quântica",
-   "fonte": "Brasil Inovador",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON2VXcm1YQ29YbUpDcTBWcGxWRG00SUc0ZlFxRzFiSzB2RWdHcEJnSGlkZ3BkelQ2VHJqSVVUbk9jUHlxbmQwWGJwTFdZYXVxSWowZVVLSGRxLXlFeEN0SmRzZlpjUzliUDMwTmlhSC16cUJoUVRlVGZ6NURwYXp0QUZtZnBKVlhKOFA3akVsWTNEWmhoWXBTc2REUlU4a25yZ196VGhqbnZ6V0xSR1U1ek13cFhmMURXOVZLV0FYU0phZVgyeWVr?oc=5",
-   "data": "2026-12-03T04:08:44.000Z",
-   "temas": [
-    "energia"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "NVIDIA projeta expansão de infraestrutura computacional para energia, robótica e pesquisa quântica Brasil Inovador",
-   "coletadoEm": "2026-12-03T11:37:07.381Z"
-  },
-  {
-   "id": "d69464f6c001",
-   "titulo": "Anthropic e outras empresas apoiam as diretrizes dos EUA sobre criptografia pós-quântica",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EelIya1A5bk9WMWx3ZkFsaHFPMkFZbVI5U0Y1a2dIVm54N0k0WEZrdEhhc0Z0aEpFdG4xU3FMOVMwblhpUlpOdXRocmlCU2VuWWZpcktWRF9ra1V5N2VMZVV3M1hHM0ZlNWJiZi1uZDhKN19oV0tF?oc=5",
-   "data": "2026-12-03T04:03:00.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Anthropic e outras empresas apoiam as diretrizes dos EUA sobre criptografia pós-quântica TradingView",
-   "coletadoEm": "2026-12-03T11:37:01.691Z"
-  },
-  {
-   "id": "5c286ccde047",
-   "titulo": "Quarto Fórum Tecnológico Áustria-Vietnã: Ampliando a Cooperação no Campo Quântico",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ09VdjFDN1Z4bTlsSHZNWmtXS21tT3l4NkFfcmRTN1JiYnQ2Z21TdkhiaEp1RWVhSVh5cm5CbmJBNzQzSXJ6cDNyY3doUFYtQkJXS0QyVlpCZDItQTQ5TjlzQ0NhX2lqT3hrN1RIUWFPdllTWGs0VEZadktzNExZYk9IdTNaclB3bXY3M2lsWE0xWFZYM3A0dlBjSHQwdENUSHVz?oc=5",
-   "data": "2026-12-03T02:13:08.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Quarto Fórum Tecnológico Áustria-Vietnã: Ampliando a Cooperação no Campo Quântico Vietnam.vn",
-   "coletadoEm": "2026-12-03T19:59:08.804Z"
-  },
-  {
-   "id": "1ce4a7b37105",
-   "titulo": "Vietnã e Áustria promovem cooperação em tecnologia quântica.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUlU4dDFVX3NzaXBTRkJoYVFIR3U4MVU3RGFVdEhtRElkLXNuRUJjaE9tTTVJRU9pOVdzWWsxN3lLT2hvcEd3NVBXZGs0cEtpUWw1XzBseWR4VjJHMmVqcHJKQ0V5YXVBMzE1a21FMG5xMmJCcDlHY2VOWEs2dGVNMGxCREJjdw?oc=5",
-   "data": "2026-12-03T02:01:07.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Vietnã e Áustria promovem cooperação em tecnologia quântica. Vietnam.vn",
-   "coletadoEm": "2026-12-03T11:36:56.078Z"
-  },
-  {
-   "id": "16290cab1fd9",
-   "titulo": "Vietnã e Áustria ampliam cooperação em tecnologia quântica.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRC1lcU9vVWY4OFhQbmpJUmwxOHhncUVwYXQ2VVZhUXozb01iVTBCdTFmU3RoTjQxRWI1TS1ZWmlBMDlNNk9BWkE3Rm1pQWhJSzNEWU9sV0kzbko1UFRoLW1FU3k1cjVUenFYQUJQS3RZZ0ViYVBtNjh5bGdoMUk4WXVTZ2toQWRl?oc=5",
-   "data": "2026-12-03T01:23:08.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Vietnã e Áustria ampliam cooperação em tecnologia quântica. Vietnam.vn",
-   "coletadoEm": "2026-12-03T11:36:56.078Z"
-  },
-  {
-   "id": "21c7948ef782",
-   "titulo": "NSA pede mudança imediata para segurança resistente à computação quântica após avanços em IA",
-   "fonte": "Cointelegraph Brasil",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU2FnNWxBVk9SQVJsWjcycGtmWjZRTVpHSDlEX2lMWVVfWFdsZlozUjc5eUdKQ0R2X0pOLTZfRUZWRjhPVnp6NGs4QXpfb1A5Wkh2MVVkZmRDRnpUaDZtWjlISVJmMUdXRkR1bU9ZZVhtdlFEX0xoYUlEdmItenROaGs5Zld2LW1jV1lLYUkwMkg?oc=5",
-   "data": "2026-12-02T23:54:35.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "NSA pede mudança imediata para segurança resistente à computação quântica após avanços em IA Cointelegraph Brasil",
-   "coletadoEm": "2026-12-03T11:36:54.263Z"
-  },
-  {
-   "id": "849e0880682a",
-   "titulo": "MAI/DAI - CNPq/Embrapii: chamada de mestrado e doutorado acadêmico para inovação tem inscrições abertas até 12/02",
-   "fonte": "Governo Federal",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNRklaNnFULU1QVE5aQjRiU1lGYzFFYmc2QWFWZTZOQTRXU1hRVEUwYkRqWXdYM2dsQ21oYlRuRy1UeXFtNmVTbnEyTnp3ZkJqaDBlTjUxald5UWZ2TG5UaDRVbHFWLXRKUzdPMnV6MjU2ZnpuRi1JbUVsQTBCZjBNaGtacTJOQ0t3cjEyZW5oSjBOMi1LLUw1bkhGMTEyczJ4Nnp1TzBlaHlDU284aFhUenhkeDNmOXp1dVV6emQ4T3N0M1lPTV9LRC1DcHVHNk1nemE5ZTdTZ0QtUklsRFVHNmZlbkVGdkpmT3pQaEExdHR4dldTTHVaYlY4cDhmRlN2LTIzREZHdGF2WFcxb21sTU9PSEhZSms3eDBWTUxxS2RxNlU2MW04QzRLNk0?oc=5",
-   "data": "2026-12-02T21:43:23.000Z",
-   "temas": [
-    "edital"
-   ],
-   "orgs": [
-    "ref-embrapii",
-    "ref-cnpq"
-   ],
-   "edital": true,
-   "resumo": "MAI/DAI - CNPq/Embrapii: chamada de mestrado e doutorado acadêmico para inovação tem inscrições abertas até 12/02 Governo Federal",
-   "coletadoEm": "2026-12-03T11:37:16.631Z"
-  },
-  {
-   "id": "38bf758afbad",
-   "titulo": "Quantinuum avança com NVIDIA na computação quântica",
-   "fonte": "Webitcoin",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUVpPb3hRejlFZTdhbm9rTzI3eFVVVEQyNlBMcEJYNnVDN3dBWGZpdG1yMGtYaEhQRlh2ZHpVbW5fd3hvOURHNkRqU0xaMTlLYVl4cWJvNUNzeTNsUzFZZE9kNHRoQzlSQUMyeDRMcjM4ZnZDVVJkdW5yMUJybUZIVEkycw?oc=5",
-   "data": "2026-12-02T21:31:10.000Z",
-   "temas": [
-    "quantica",
-    "financeiro"
-   ],
-   "orgs": [
-    "ref-quantinuum"
-   ],
-   "edital": false,
-   "resumo": "Quantinuum avança com NVIDIA na computação quântica Webitcoin",
-   "coletadoEm": "2026-12-03T11:36:54.264Z"
-  },
-  {
-   "id": "16481030e0b7",
-   "titulo": "NSA pede mudança imediata para o pós-quântico após empresas de IA divulgarem descobertas",
-   "fonte": "CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc1dvTGZ0bXBVSWY5TGF1Y1pkaThkSzJLNXJ4SjdvaE5rOTZSYV9RVDNkTlJWcmNyLVg3RVJMclUwekY2T3RoQXFWYWJ4LUp0V3FwVk96TGJBRXE5YnlSMzl6WFByNXF6VXUyNTNxZHp1d0xjSFRYZ29CUG5XLVp3MGx3N0xfazN1c2hKMmk5SHNoWjA?oc=5",
-   "data": "2026-12-02T20:18:00.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "NSA pede mudança imediata para o pós-quântico após empresas de IA divulgarem descobertas CoinMarketCap",
-   "coletadoEm": "2026-12-03T11:37:01.692Z"
-  },
-  {
-   "id": "87201b3ebbd9",
-   "titulo": "NSA pede aceleração da migração para criptografia pós-quântica após pesquisa da Anthropic",
-   "fonte": "OneBullEx",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUmJhTHFZV1FTSktHY2dZaXNqTml6VUFNY0xwcWttbEZac250SE40Y29tVmg1YTVnWXpTbjVRMzdfZ1NkMDFxT3RSOExkNDdadWE0dE5seVNxbXNoX2NqTDkzQ0kyODZjOW5IaFpkNXMtby05MmFoRVk5U1hzOFVrVGlFak5UOEc3eFFvXzJPeGR2bGduc3UyRFBIUHZBWTdxY1JOd1F1cDd6TXd5dkd0TWt1RUZWdnZDQmttblZoamM?oc=5",
-   "data": "2026-12-02T20:14:22.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "NSA pede aceleração da migração para criptografia pós-quântica após pesquisa da Anthropic OneBullEx",
-   "coletadoEm": "2026-12-03T11:37:01.692Z"
   }
  ]
 }

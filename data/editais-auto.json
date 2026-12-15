@@ -1,7 +1,27 @@
 {
- "atualizadoEm": "2026-12-14T00:55:22.937Z",
+ "atualizadoEm": "2026-12-15T06:39:32.514Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
+  {
+   "id": "ed-576e22f233b3",
+   "titulo": "Chamada apoia pesquisas voltadas ao fortalecimento do Sistema Nacional de Promoção da Igualdade Racial: inscrições até 15/02",
+   "orgao": "Governo Federal",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPejRCSzhrSk4wMG5Mb1J3a0NkVlFDRW9RZklxak1HWV9qWHA2Q0dRX2p2dWl4X3liVUlqU0YwanBxQ0phX1ZHY1dqNXBYY2w1ejhqOXd1aTY1blNzY1pIcldNZWw4bjlvbE44XzdLQzBsNkgxdU11eG45aVdGMjRCQ2ZPYy1xNlNmUlFrS3lSbzJnTGVVaHktS1d3dEphX1hiTWhHbVhNUUJtc1JiU3FaRW51dU8ySm5nWUoxeGNoWFozWHViVmxrYkk1SWJGU3lVR0ljMmQ0U2VXeFBHQjl4cjNxYUNXOEVLUUREM2Q2c3ZBX2hIUmxfY2E5WE5wVzNOZnBscjNPWkVSanJwQnBjX05FVkdsWlVhRjZFRC1rRWtfUQ?oc=5",
+   "publicado": "2026-12-14T15:03:00.000Z",
+   "prazo": "2027-02-15",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-15T06:39:20.963Z"
+  },
+  {
+   "id": "ed-78b9c936fcba",
+   "titulo": "Embrapii E MCTI Lançam Edital De R$ 60 Milhões Para Minerais Críticos E Terras Raras",
+   "orgao": "Cenário Energia",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSnc2MHFnTzBweUYwZWs1QVc4anRVVVpUYjBnUHFhY0hDejZobHN0dHdDTUNTWkhVUExvRGxUbjJkTjNFcHFBaHBrZVRSdmt0a2ZNWDRPWXRhZ2JPTHd5NHVuelhTT1RxTFRvRTR4WGhQN1ZwZjdCbnpLdXoxWHNPUGthSEE2SU8xUVpGQUNmRW5VQVBpTld1ejk2ZjQ1ZjNvaXJ1Wkl2QmxnMmVGelh6LWx1cEZoMGVxY2VxT1dzdDFTSGc?oc=5",
+   "publicado": "2026-12-14T14:35:46.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-15T06:39:20.964Z"
+  },
   {
    "id": "ed-284a9424175f",
    "titulo": "NAVE-ANP: ANP publica edital da 2ª edição do seu programa de empreendedorismo",
@@ -31,6 +51,16 @@
    "prazo": "2027-03-02",
    "fonte": "Google Notícias",
    "coletadoEm": "2026-12-09T03:56:04.521Z"
+  },
+  {
+   "id": "ed-fc378e9d2596",
+   "titulo": "Programa \"Antes que Aconteça\" faz aporte de R$ 1 milhão a chamada do CNPq para pesquisas sobre violência de gênero; inscrições até 02/03 — Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+   "orgao": "Governo Federal",
+   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOcGxjVmJXXzNXdXdwRDJkZWozMTZSdl80MjBBclI1Nl9waExIQUd3a25OT3JEMWg2TzQ2bHc2Yk5iS3UzMUlsU3Z5bkJlMHlqem9XdFZCY3FuazlzaU02dWNYUzFsdFFsbmRGa21nazNjTGpmSXlRQkI0MXhwQUV5aks4T1lyZWxNYThQSzUybjZaUG5yLXRsUnIyX2czblhZMXBsaWlrbllXbzNZYTM5NmZzNXU3bDFWbnFMUVFGTzhfb1h3dm52U2h0MXE1UXJjOGJjMHNmYUI5bEZhTXptNFZTMVd2MVVzWHJoeDhhWXRucWlqMVhhc005aTBlYWt3aTdONFdaU0tVaUw5NmpOejdnWnlvWWluaUxCVkdjWjUzcGo5UWxoS05pUEpvN2N5S09B?oc=5",
+   "publicado": "2026-12-08T18:58:00.000Z",
+   "prazo": "2027-03-02",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-15T06:39:20.963Z"
   },
   {
    "id": "ed-5299d3076c77",
