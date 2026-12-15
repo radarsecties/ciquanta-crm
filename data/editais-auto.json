@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-15T06:39:32.514Z",
+ "atualizadoEm": "2026-12-15T14:27:17.368Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
   {
@@ -111,6 +111,16 @@
    "prazo": "2027-02-01",
    "fonte": "Google Notícias",
    "coletadoEm": "2026-12-04T17:58:33.100Z"
+  },
+  {
+   "id": "ed-f97e4442ebcc",
+   "titulo": "Chamada investe R$ 150 milhões em pesquisas sobre vulnerabilidades decorrentes de eventos climáticos extremos; inscrições até 01/02 — Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+   "orgao": "Governo Federal",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSGJMMmR5bFlQa1N1ZnhFc2loZ205Ty1qM1NUb3c1YlBvU2lRUmx4Q2tIWENpNVdpVjZFblpMcVNmaTM5X3RnNnFzR2xZWkR2el9UN2kzY0hrSGxpLUlTX2I1VG56WGkxMEp0UGpFcWdLcE9qeWY1SHoxeXN3dmYzQUswYlh2VEFIUjNnWXQ3dy1EOXRnZGwtM3JhTGVfSXUxc0xwLWtDYUxjR0NqVUVMbHVnS3lkRHpOLU5OSzI3UGRrdl80ZDRfdXhZZmJGWGZvUGlEdkJDVkdveUlBeUhBcG1aZXBzRHhWZmEwTHpLU0FvZXBtQkZpS2JURVZ3dU1WbmJVOEpuSWUxRFF6QUlWNEZaWE5TOFRRQTNZdzhNVEJPc1EtcGZ1NQ?oc=5",
+   "publicado": "2026-12-04T08:00:00.000Z",
+   "prazo": "2027-02-01",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-15T14:27:06.451Z"
   },
   {
    "id": "ed-84b685d3ac8f",
