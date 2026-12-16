@@ -1,21 +1,21 @@
 {
- "coletadoEm": "2026-12-16T08:49:56.606Z",
+ "coletadoEm": "2026-12-16T19:27:24.131Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-16T05:49",
-  "total": 192,
-  "pessoas": 182,
+  "atualizado": "2026-12-16T16:27",
+  "total": 197,
+  "pessoas": 187,
   "instituicoes": 10,
   "ufs": 19,
   "cidades": 71,
-  "fora": 0.609375,
+  "fora": 0.6091370558375635,
   "porUf": [
    {
     "uf": "PB",
-    "pessoas": 72,
+    "pessoas": 74,
     "insts": 3,
-    "total": 75
+    "total": 77
    },
    {
     "uf": "SP",
@@ -55,6 +55,12 @@
    },
    {
     "uf": "MG",
+    "pessoas": 6,
+    "insts": 0,
+    "total": 6
+   },
+   {
+    "uf": "CE",
     "pessoas": 5,
     "insts": 0,
     "total": 5
@@ -72,9 +78,9 @@
     "total": 4
    },
    {
-    "uf": "CE",
-    "pessoas": 4,
-    "insts": 0,
+    "uf": "DF",
+    "pessoas": 3,
+    "insts": 1,
     "total": 4
    },
    {
@@ -87,12 +93,6 @@
     "uf": "BA",
     "pessoas": 3,
     "insts": 0,
-    "total": 3
-   },
-   {
-    "uf": "DF",
-    "pessoas": 2,
-    "insts": 1,
     "total": 3
    },
    {
@@ -129,11 +129,11 @@
   "regioes": [
    {
     "r": "Nordeste",
-    "n": 112
+    "n": 115
    },
    {
     "r": "Sudeste",
-    "n": 43
+    "n": 44
    },
    {
     "r": "Sul",
@@ -141,7 +141,7 @@
    },
    {
     "r": "Centro-Oeste",
-    "n": 11
+    "n": 12
    },
    {
     "r": "Norte",
@@ -361,11 +361,11 @@
    },
    {
     "dia": "2026-12-16",
-    "n": 0,
-    "acum": 192
+    "n": 5,
+    "acum": 197
    }
   ],
-  "cad7": 30,
+  "cad7": 35,
   "prev": 12,
   "rec": 329,
   "img": 0.8770491803278688,
@@ -397,9 +397,9 @@
    }
   ],
   "exp": [
-   25,
-   80,
-   69
+   26,
+   81,
+   71
   ],
   "atuantesUf": [
    {
@@ -411,12 +411,12 @@
     "n": 7
    },
    {
-    "r": "RJ",
+    "r": "PB",
     "n": 3
    },
    {
-    "r": "PB",
-    "n": 2
+    "r": "RJ",
+    "n": 3
    },
    {
     "r": "DF",
@@ -442,52 +442,52 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 141,
+    "n": 145,
     "b": 9
    },
    {
     "r": "IA e computação quântica",
-    "n": 141,
+    "n": 145,
     "b": 9
    },
    {
     "r": "Algoritmos e software quântico",
-    "n": 120,
+    "n": 122,
     "b": 9
    },
    {
     "r": "Otimização",
-    "n": 88,
+    "n": 91,
     "b": 9
    },
    {
     "r": "Comunicação quântica",
-    "n": 73,
+    "n": 75,
     "b": 5
    },
    {
     "r": "Criptografia pós-quântica",
-    "n": 70,
+    "n": 73,
     "b": 4
    },
    {
     "r": "Hardware e qubits supercondutores",
-    "n": 66,
+    "n": 68,
     "b": 3
    },
    {
     "r": "Simulação de moléculas e materiais",
-    "n": 45,
+    "n": 46,
     "b": 7
    },
    {
     "r": "Materiais quânticos",
-    "n": 47,
+    "n": 49,
     "b": 3
    },
    {
     "r": "Sensores e metrologia quântica",
-    "n": 38,
+    "n": 39,
     "b": 5
    }
   ],
@@ -498,7 +498,7 @@
    },
    {
     "r": "Profissional da indústria",
-    "n": 34
+    "n": 36
    },
    {
     "r": "Empreendedor(a)",
@@ -506,11 +506,11 @@
    },
    {
     "r": "Pesquisador(a)",
-    "n": 26
+    "n": 28
    },
    {
     "r": "Mestrando(a) ou doutorando(a)",
-    "n": 20
+    "n": 21
    },
    {
     "r": "Docente",
@@ -826,8 +826,8 @@
   },
   {
    "dia": "2026-12-16",
-   "cadastros": 192,
-   "pessoas": 182,
+   "cadastros": 197,
+   "pessoas": 187,
    "instituicoes": 10,
    "ufs": 19,
    "previstos": 12,
