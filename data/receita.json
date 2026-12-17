@@ -296,13 +296,13 @@
    "cnae": "6619399",
    "cnaeDesc": "Outras atividades auxiliares dos serviços financeiros não especificadas anteriormente",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Fechada",
+   "natureza": "Sociedade Anonima Fechada",
    "municipio": "SAO PAULO",
    "uf": "SP",
-   "capital": 10872130000,
+   "capital": 10320194000,
    "abertura": "2013-06-04",
    "email": "",
-   "atualizadoEm": "2026-11-17T18:38:08.097Z"
+   "atualizadoEm": "2026-12-17T22:30:25.899Z"
   },
   "ref-febraban": {
    "cnpj": "00068353000123",
@@ -312,13 +312,13 @@
    "cnae": "9411100",
    "cnaeDesc": "Atividades de organizações associativas patronais e empresariais",
    "porte": "DEMAIS",
-   "natureza": "Associação Privada",
+   "natureza": "Associacao Privada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 0,
    "abertura": "1972-02-02",
    "email": "",
-   "atualizadoEm": "2026-11-17T18:38:09.473Z"
+   "atualizadoEm": "2026-12-17T22:30:27.281Z"
   },
   "ref-amaggi": {
    "cnpj": "00315457000195",
@@ -328,13 +328,13 @@
    "cnae": "115600",
    "cnaeDesc": "Cultivo de soja",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Empresária Limitada",
+   "natureza": "Sociedade Empresaria Limitada",
    "municipio": "CUIABA",
    "uf": "MT",
    "capital": 1574213800,
    "abertura": "1983-09-01",
    "email": "",
-   "atualizadoEm": "2026-11-17T18:38:11.029Z"
+   "atualizadoEm": "2026-12-17T22:30:28.830Z"
   },
   "ref-ccee": {
    "cnpj": "03034433000156",
@@ -344,13 +344,13 @@
    "cnae": "9411100",
    "cnaeDesc": "Atividades de organizações associativas patronais e empresariais",
    "porte": "DEMAIS",
-   "natureza": "Associação Privada",
+   "natureza": "Associacao Privada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 0,
    "abertura": "1999-03-10",
    "email": "",
-   "atualizadoEm": "2026-11-17T18:38:12.561Z"
+   "atualizadoEm": "2026-12-17T22:30:30.263Z"
   },
   "ref-raizen": {
    "cnpj": "33453598000123",
@@ -360,13 +360,13 @@
    "cnae": "4681801",
    "cnaeDesc": "Comércio atacadista de álcool carburante, biodiesel, gasolina e demais derivados de petróleo, exceto lubrificantes, não realizado por transportador re",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Aberta",
+   "natureza": "Sociedade Anonima Aberta",
    "municipio": "RIO DE JANEIRO",
    "uf": "RJ",
    "capital": 6859670000,
    "abertura": "1983-02-11",
    "email": "",
-   "atualizadoEm": "2026-11-17T18:38:14.157Z"
+   "atualizadoEm": "2026-12-17T22:30:31.808Z"
   },
   "ref-grupo-moura": {
    "cnpj": "09811654000170",
@@ -376,13 +376,13 @@
    "cnae": "2722801",
    "cnaeDesc": "Fabricação de baterias e acumuladores para veículos automotores",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Fechada",
+   "natureza": "Sociedade Anonima Fechada",
    "municipio": "BELO JARDIM",
    "uf": "PE",
    "capital": 2722166000,
    "abertura": "1986-03-25",
    "email": "",
-   "atualizadoEm": "2026-11-17T18:38:17.245Z"
+   "atualizadoEm": "2026-12-17T22:30:34.856Z"
   },
   "ref-samsung-brasil": {
    "cnpj": "00280273000137",
@@ -392,13 +392,13 @@
    "cnae": "2640000",
    "cnaeDesc": "Fabricação de aparelhos de recepção, reprodução, gravação e amplificação de áudio e vídeo",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Empresária Limitada",
+   "natureza": "Sociedade Empresaria Limitada",
    "municipio": "MANAUS",
    "uf": "AM",
    "capital": 1038408450,
    "abertura": "1994-10-31",
    "email": "",
-   "atualizadoEm": "2026-11-17T18:38:18.754Z"
+   "atualizadoEm": "2026-12-17T22:30:36.219Z"
   },
   "ref-lg-electronics-do-brasil": {
    "cnpj": "01166372000155",
@@ -881,5 +881,5 @@
    "atualizadoEm": "2026-11-21T16:48:09.530Z"
   }
  },
- "atualizadoEm": "2026-12-17T15:49:48.755Z"
+ "atualizadoEm": "2026-12-17T22:30:37.519Z"
 }
