@@ -1,7 +1,85 @@
 {
- "atualizadoEm": "2026-12-16T19:27:56.773Z",
+ "atualizadoEm": "2026-12-17T00:37:26.789Z",
  "aviso": "Títulos e links de notícias públicas; o conteúdo pertence a cada veículo.",
  "itens": [
+  {
+   "id": "212737d1aeb1",
+   "titulo": "Fujitsu prevê alcançar a computação quântica com valor comercial em 2030",
+   "fonte": "IT Insight",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdjlTTVZKZzg4aVlTWlNfWW05VVZkZXdvUlZmZmFOUjczZ3ZrS2hhOU1vemRWRHlZWXNxOXZ2T2JxeTRmV0FJbWNja0xGRWZzc292UXVlby0tWFIyUmxScFJhSzUzbU5WRm5vWUJrb09zNXB3RE1mNjI5SktZejkwMGVmcF80QURQc3JuODBocURpQ1RXN251R0I5QTBZWkdNT19JRGJUb1FqU2RTbGtXNw?oc=5",
+   "data": "2026-12-16T22:11:45.000Z",
+   "temas": [
+    "quantica",
+    "saude"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Fujitsu prevê alcançar a computação quântica com valor comercial em 2030 IT Insight",
+   "coletadoEm": "2026-12-17T00:36:51.379Z"
+  },
+  {
+   "id": "fb8dc6a7dbca",
+   "titulo": "Instituto Eldorado cria plataforma híbrida de inteligência artificial e computação quântica",
+   "fonte": "Expresso222",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQmVmdXY5dlRpZE14Z0sxVzVySlozNEVOVnpWdnp1X0UwQU1tYUtZNm5jOWFzZEVvZktqaDRHNzdsYWdyOV9IWHFzSnNCODFIWGVqNGVGeDg4dXoyWWRyam43LV9KdlQweGl0NGhOWlgyMUh6MG9ST2tLRENmUE9mRWdn?oc=5",
+   "data": "2026-12-16T21:32:02.000Z",
+   "temas": [
+    "quantica",
+    "saude"
+   ],
+   "orgs": [
+    "ref-instituto-eldorado"
+   ],
+   "edital": false,
+   "resumo": "Instituto Eldorado cria plataforma híbrida de inteligência artificial e computação quântica Expresso222",
+   "coletadoEm": "2026-12-17T00:36:51.380Z"
+  },
+  {
+   "id": "c4886381bef2",
+   "titulo": "Optimism antecipa para 2029 prazo de migração de carteiras para tecnologia pós-quântica",
+   "fonte": "CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeHVueU1SNElJYWVkQmpUT0dTeWt6S21ESmNaVlBLMGZXLTNYd1NtVUg1bThmZWFYdm9jQzE2aUxKZjlGYXFjcmE0ODYyRHk2Nk9BZ0VtOEJNRC1HLVZ6R0ZXV1kzUW1uSlUyd3EtbjFiWV82YUhqQkNpTWhLU3EyME1ZR1dCRkE?oc=5",
+   "data": "2026-12-16T19:45:00.000Z",
+   "temas": [
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Optimism antecipa para 2029 prazo de migração de carteiras para tecnologia pós-quântica CoinMarketCap",
+   "coletadoEm": "2026-12-17T00:37:00.906Z"
+  },
+  {
+   "id": "c5b4df6a2e29",
+   "titulo": "CNPq abre edital de R$ 3 milhões para combater feminicídio",
+   "fonte": "Rede Onda Digital",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNW00UTJEelN0RVU0ZEdjc3NEc0hjZFBPTE5fT0pXeFEyX1RrN1F6SDhlLVUwaUdwdDRvTUZDNTdwT3VEXzBzdUhnVm5TNzY0bjg3cFFFaFN2ZWE3UDZLNzc4b2IxYThmQ0U2ZmRCNlVCSXhiUi1kSVd4S0ZNYVYybUpvcHp2d3FQT0VILXhZSndFdEhNUnRMdjl1dw?oc=5",
+   "data": "2026-12-16T19:44:00.000Z",
+   "temas": [
+    "edital"
+   ],
+   "orgs": [
+    "ref-cnpq"
+   ],
+   "edital": true,
+   "resumo": "CNPq abre edital de R$ 3 milhões para combater feminicídio Rede Onda Digital",
+   "coletadoEm": "2026-12-17T00:37:16.296Z"
+  },
+  {
+   "id": "67475400d031",
+   "titulo": "CNPq abre chamada para financiar pesquisas sobre violência de gênero",
+   "fonte": "Agência Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMjVIZDQtVEdVVkpGdExHWUFOZVhUU0lZOGpnSjgwSVIxc19mc2FhRy1GYlBBYUV6d3owbUhOUk1mbzlDVG1pbWFKT1Y2RzBqYUxNLTNGdUNrSFBDQVAzYnUzTC1SSUtFaTd2cEY1Y2YtLXZGWDQ0TGd0MHlKblJaaVl6bFdMN2VGRUs3WU5zY1FfNUlYVFpwYTU2UjhMcDJJNURhZUFlamFpNkRaY0xESUxZVlhWdXJRenlFNUF0TWVTTzhMdnQxd18xcjA1RmxXdzBobWl6TVVQOUZoYk1WRlg1THU4bUVYaUE?oc=5",
+   "data": "2026-12-16T19:30:00.000Z",
+   "temas": [
+    "edital"
+   ],
+   "orgs": [
+    "ref-cnpq"
+   ],
+   "edital": true,
+   "resumo": "CNPq abre chamada para financiar pesquisas sobre violência de gênero Agência Brasil",
+   "coletadoEm": "2026-12-17T00:37:16.296Z"
+  },
   {
    "id": "ffb51c9c9cea",
    "titulo": "Teste pós-quântico da Solana atinge 21 mil TPS antes da meta para a mainnet em 2027",
@@ -313,6 +391,20 @@
    "edital": false,
    "resumo": "Desenvolvedores da Ethereum alertam contra pressa por carteiras resistentes à computação quântica Cointelegraph Brasil",
    "coletadoEm": "2026-12-16T04:19:22.331Z"
+  },
+  {
+   "id": "8142b8e5f09b",
+   "titulo": "Correr para usar carteiras resistentes à computação quântica não vale o risco, diz desenvolvedor da Ethereum",
+   "fonte": "Cointelegraph Brasil",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2tLR2UzTjFMaFRUSEpLM0NuamQxZFh5d3l1aEJTbUxLc0hDWDl2QmJUODhtcFFha1daNktyWXdpQkRYeGVoT2xnZjRjNTIxVmpVVzZaMlB6QVdrTGRiU2hVVFVuZFdMbnlvU0hrQXhlazA3R3NCU1pUVVdzWTk0dmVFcTVYX05fS1hPekotbk5BeF9oV2FDMXVIeTE3MUZNWTFkd053?oc=5",
+   "data": "2026-12-16T02:09:59.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Correr para usar carteiras resistentes à computação quântica não vale o risco, diz desenvolvedor da Ethereum Cointelegraph Brasil",
+   "coletadoEm": "2026-12-17T00:36:51.379Z"
   },
   {
    "id": "67398dd87ab9",
@@ -1383,6 +1475,20 @@
    "edital": false,
    "resumo": "Kaspa mira bifurcação pós-quântica em janeiro de 2027 SpaceMoney",
    "coletadoEm": "2026-12-15T06:39:15.290Z"
+  },
+  {
+   "id": "262c187e7dd3",
+   "titulo": "Proposta para desenvolver um programa para o desenvolvimento de tecnologia de fabricação de máquinas agrícolas.",
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcGRZTmhxNHR4SGxFUE9hRXpxdENSZUpNRHIzblhBSzFZVmUwY21zNlA1LXVfcjhSSktSZjVaTTFEY1RnQUFDNEJMRjQ2Wkx5V3lfNTJfaFpmQlZFUDFGamJ6bnh2SXRyNUxKMnVfSU1ROHdYU0NpdXJKR2MzRkFqdGhjQTNBWUFneTVTam9lbTFKQ2VRRnNzRHk5eF9iZHFkUkE?oc=5",
+   "data": "2026-12-13T08:00:00.000Z",
+   "temas": [
+    "pdi"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Proposta para desenvolver um programa para o desenvolvimento de tecnologia de fabricação de máquinas agrícolas. Vietnam.vn",
+   "coletadoEm": "2026-12-17T00:37:12.352Z"
   },
   {
    "id": "bcd224974161",
@@ -8584,105 +8690,6 @@
    "edital": false,
    "resumo": "Solana mira março de 2027 para segurança de ativos pós-quântica CoinMarketCap",
    "coletadoEm": "2026-12-04T17:58:17.626Z"
-  },
-  {
-   "id": "1957f2dfe53d",
-   "titulo": "Bitcoin despenca mais de 13% e fica abaixo de US$ 52 mil. Alerta sobre computação quântica aumenta tensão no mercado",
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeUVJTkxoTnFwaXViQ0NHYm9zSk5fTHNMaXBqUDNYeFdqQTU1OHBIRUF2N3Ezd1dSd2pyY1JDbXNtUjlFS01PX1VLY3Y3TkZTQS1MSThRMlVVdWpreTBWQU1fZVlUWl8tRWhDSHJLZ1c3ZENCSlpyUzg0cjZDOEFwb2JLX2pkMVJFTWZPLUFxMUpTNUpQenNJbTh2SmlhZTlwc2dYejUtU0hLVDdmcEFJcU1jTVdHU1RZVjF1QjlZcUJ4MFpBVDBqRFpib0pVN25kZXVNYVFWc1dnc0NZblBpUk1qbw?oc=5",
-   "data": "2026-12-03T18:50:17.000Z",
-   "temas": [
-    "quantica",
-    "saude"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Bitcoin despenca mais de 13% e fica abaixo de US$ 52 mil. Alerta sobre computação quântica aumenta tensão no mercado ADVFN",
-   "coletadoEm": "2026-12-03T19:59:06.970Z"
-  },
-  {
-   "id": "a81d17e08b00",
-   "titulo": "criptografia pós-quântica",
-   "fonte": "ISTOÉ DINHEIRO",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14VDJsV2xxeWdPdWh5akRtVlQwb1d3VW12YzZQZFIyaFphd1ViT3JLXzZhWk1HakVMY2pGVmVyblp4NkxGT3VBQUpPQzZpRmZwMllyMS1relNsZ2tqT3o0NU15SGl1Q0IydVE?oc=5",
-   "data": "2026-12-03T18:44:05.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "criptografia pós-quântica ISTOÉ DINHEIRO",
-   "coletadoEm": "2026-12-04T17:58:10.249Z"
-  },
-  {
-   "id": "90806aa6f67b",
-   "titulo": "ID Talk | Enylson Camolesi detalha a preparação da ICP-Brasil para o pós-quântico",
-   "fonte": "CryptoID",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnFoYk8zNDhWNjczaWZuLW1oRWFtczJjZ1VFZzc4cUV6TjRoZUJabnJORGtFVFR1MlRtUmNQVlc3RnJyOW5zUWlqblA2c2pzVHlISnVJREFwWHZvTE1meEYyYWRXRFdqRTk5em1RQldpTFJfSkZqU3E1SXJwRVQyOXlLZTE1UmlodzNNVUZiUkRHSUU?oc=5",
-   "data": "2026-12-03T18:36:17.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "ID Talk | Enylson Camolesi detalha a preparação da ICP-Brasil para o pós-quântico CryptoID",
-   "coletadoEm": "2026-12-03T19:59:14.507Z"
-  },
-  {
-   "id": "1e5d7151be21",
-   "titulo": "Computação quântica levará criptomoedas à ruína? Tokens quânticos lucram até 66%",
-   "fonte": "Investidor10",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPalBtajVESnN1N0w3WFl1WXphR0kya2RwVFNMR2ZEZEMxeTRQcTJsUjczbXFwdDJqUDBvbEN5aWNzbVFiMHgxNEFxVXZwTTN1Qi16dmlGZGJsdVpYOG0yY1JPQU0taFpPM0ZBZjQ0ZU81TmRRQ0lpNXRjWXZXWTk3bEVDeGIySTFRYnk0ckZyQXRFME1DQldzREQ2TGV0WVBxY3JfejNHZU9jdFpWZzFoTlZDRmwwOWFKd0xTMFdObDDSAcYBQVVfeXFMTy0yMjVfVDJabTdGR0pyY285VjhxWmRGbF9hSFRBOVVIZVVCdHdpakZhQ2RIOUd3YTM2UTlQQ1NwakxWV2hMa0dRZ2p1UFh4anRMQk9kV1JFUENsME1UZGc0QTNoSllkNmMxTWNOelFFWWR0eVk5Sy1VRGtkSVBOaUZrZFE0TXhISG80TnpPaXRmUDNBbGJUa0Z6aWh6QWtRM2hZVmxOd0xjNmNVTUtjY1RQOUxoSktFYUx4SFVQNWRzRGJ1eExR?oc=5",
-   "data": "2026-12-03T18:30:00.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Computação quântica levará criptomoedas à ruína? Tokens quânticos lucram até 66% Investidor10",
-   "coletadoEm": "2026-12-03T19:59:06.969Z"
-  },
-  {
-   "id": "856f8a2f34ee",
-   "titulo": "CNN Summit | Blockchain Confluence | Moon Talks: At the crossroads of blockchain, AI and quantum computing",
-   "fonte": "CNN Portugal",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVTg0MldyUjIwc0w4cndPbmRCZnZ3b2FCU0VHNU8waF84ZTY0Q0tJdlhoZmMyenoxQ3hYSEVVS29lZUxCZ1VtZklwQWQtUXgxMDZYeld6VGJNVkhXWHNhbm1CQTF0NF9Sb2c4REpwNmVrRTNFNDMtWG04YTFVVFpYc29nQmNDQlZOamI0alBuM25kQ1dVaHJaaEZtY1FlM0tJdGw0TFBoWEsxSXBOdUVvdUZjcktVeUtrNHZ4QUZmTXR5aThHbk16ODZUeGJ6eUx5cngwSHlhR3NGcFhjQTR3a1pVTHplYnFWUHZlTWJPTGI?oc=5",
-   "data": "2026-12-03T18:28:00.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "CNN Summit | Blockchain Confluence | Moon Talks: At the crossroads of blockchain, AI and quantum computing CNN Portugal",
-   "coletadoEm": "2026-12-06T17:52:26.814Z"
-  },
-  {
-   "id": "97f362384523",
-   "titulo": "Deeptech Hub usa IA para conectar empresas a startups e oportunidades de inovação",
-   "fonte": "The Builders Santa Catarina",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUlhfUFh2ckdnOUxEZkx2d2FjdXpKMEtlMlpSUnRRVzR6MGgxQW5HLVRBaFNBdm9sTTFmZ29RSnJGbjNndkRnWnFrYlBaMWduUExlQmZSa1BVQ21oUWktOXFIa2JUUmR3MktkSFZrWUJRQVNMdzJVYTNSZjQ1N0hmeUdqOFp2aFFUc0NIRkgzWnMxTjVEQl9lYTEwMDFRREM1ZXoyMmE2RHc5c0ozRC1heFlHZ0kwaXJDOUNDX05vVFNLZw?oc=5",
-   "data": "2026-12-03T18:22:15.000Z",
-   "temas": [
-    "investimento"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Deeptech Hub usa IA para conectar empresas a startups e oportunidades de inovação The Builders Santa Catarina",
-   "coletadoEm": "2026-12-04T17:58:27.372Z"
-  },
-  {
-   "id": "7358c0ae417b",
-   "titulo": "Sistema FIEPA promove formação para ampliar o uso da Lei do Bem pelas indústrias paraenses",
-   "fonte": "Portal Guarany Júnior",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd1h4NkZVNXo5dWJTM2FRa09RMEVKQ1NxYmNoelpmQTQ2RTA1R3RyaVRvWklxbWdfZk0zdjB2aWNUaUhDZ01BcWVNZDc1WGNpZy1hVUlzVThEdTBpMm02ajM3X0VLaDhWZ3RYNWo2WFgtdXliZDlzVGJmLTYwb2FtQmwyTk1fcVQxVnhqRUg5eHpBa0xIdzY5eFlGd19hcklGVEZuZjBRYm5ueFp3d2ZlckZVUDlqNWx1ODFveDRTX0VTWWpBU0xZUXhUZmtvRkVT?oc=5",
-   "data": "2026-12-03T18:20:21.000Z",
-   "temas": [
-    "pdi"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Sistema FIEPA promove formação para ampliar o uso da Lei do Bem pelas indústrias paraenses Portal Guarany Júnior",
-   "coletadoEm": "2026-12-03T19:59:25.791Z"
   }
  ]
 }

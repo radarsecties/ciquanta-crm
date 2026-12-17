@@ -1,7 +1,27 @@
 {
- "atualizadoEm": "2026-12-16T19:27:56.776Z",
+ "atualizadoEm": "2026-12-17T00:37:26.792Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
+  {
+   "id": "ed-c5b4df6a2e29",
+   "titulo": "CNPq abre edital de R$ 3 milhões para combater feminicídio",
+   "orgao": "Rede Onda Digital",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNW00UTJEelN0RVU0ZEdjc3NEc0hjZFBPTE5fT0pXeFEyX1RrN1F6SDhlLVUwaUdwdDRvTUZDNTdwT3VEXzBzdUhnVm5TNzY0bjg3cFFFaFN2ZWE3UDZLNzc4b2IxYThmQ0U2ZmRCNlVCSXhiUi1kSVd4S0ZNYVYybUpvcHp2d3FQT0VILXhZSndFdEhNUnRMdjl1dw?oc=5",
+   "publicado": "2026-12-16T19:44:00.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-17T00:37:16.296Z"
+  },
+  {
+   "id": "ed-67475400d031",
+   "titulo": "CNPq abre chamada para financiar pesquisas sobre violência de gênero",
+   "orgao": "Agência Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMjVIZDQtVEdVVkpGdExHWUFOZVhUU0lZOGpnSjgwSVIxc19mc2FhRy1GYlBBYUV6d3owbUhOUk1mbzlDVG1pbWFKT1Y2RzBqYUxNLTNGdUNrSFBDQVAzYnUzTC1SSUtFaTd2cEY1Y2YtLXZGWDQ0TGd0MHlKblJaaVl6bFdMN2VGRUs3WU5zY1FfNUlYVFpwYTU2UjhMcDJJNURhZUFlamFpNkRaY0xESUxZVlhWdXJRenlFNUF0TWVTTzhMdnQxd18xcjA1RmxXdzBobWl6TVVQOUZoYk1WRlg1THU4bUVYaUE?oc=5",
+   "publicado": "2026-12-16T19:30:00.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-17T00:37:16.296Z"
+  },
   {
    "id": "ed-46d33692d0b7",
    "titulo": "CNPq abre chamada de R$ 2,85 milhões para pesquisas sobre desinformação digital, com recursos de acordo com o iFood",

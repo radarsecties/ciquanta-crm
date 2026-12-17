@@ -8,12 +8,13 @@
    "cnae": "6431000",
    "cnaeDesc": "Bancos múltiplos, sem carteira comercial",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Aberta",
+   "natureza": "Sociedade Anonima Aberta",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 124063060000,
    "abertura": "1965-12-31",
-   "atualizadoEm": "2026-11-16T22:32:45.236Z"
+   "email": "",
+   "atualizadoEm": "2026-12-17T00:37:27.012Z"
   },
   "ref-santander-brasil": {
    "cnpj": "90400888000142",
@@ -23,12 +24,13 @@
    "cnae": "6422100",
    "cnaeDesc": "Bancos múltiplos, com carteira comercial",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Aberta",
+   "natureza": "Sociedade Anonima Aberta",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 65000000000,
    "abertura": "1985-08-12",
-   "atualizadoEm": "2026-11-17T00:17:21.576Z"
+   "email": "",
+   "atualizadoEm": "2026-12-17T00:37:28.457Z"
   },
   "ref-xp-inc": {
    "cnpj": "02332886000104",
@@ -38,12 +40,13 @@
    "cnae": "6612601",
    "cnaeDesc": "Corretoras de títulos e valores mobiliários",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Fechada",
+   "natureza": "Sociedade Anonima Fechada",
    "municipio": "RIO DE JANEIRO",
    "uf": "RJ",
    "capital": 5298353000,
    "abertura": "1997-12-18",
-   "atualizadoEm": "2026-11-17T00:17:24.533Z"
+   "email": "",
+   "atualizadoEm": "2026-12-17T00:37:29.924Z"
   },
   "ref-banco-safra": {
    "cnpj": "30902142000105",
@@ -53,12 +56,13 @@
    "cnae": "6511101",
    "cnaeDesc": "Sociedade seguradora de seguros vida",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Fechada",
+   "natureza": "Sociedade Anonima Fechada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 222434700,
    "abertura": "1980-06-24",
-   "atualizadoEm": "2026-11-17T00:17:26.169Z"
+   "email": "",
+   "atualizadoEm": "2026-12-17T00:37:31.285Z"
   },
   "ref-banco-bv": {
    "cnpj": "59588111000103",
@@ -68,12 +72,13 @@
    "cnae": "6422100",
    "cnaeDesc": "Bancos múltiplos, com carteira comercial",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Fechada",
+   "natureza": "Sociedade Anonima Fechada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 8480372000,
    "abertura": "1988-09-30",
-   "atualizadoEm": "2026-11-17T00:17:27.640Z"
+   "email": "",
+   "atualizadoEm": "2026-12-17T00:37:32.734Z"
   },
   "ref-sicredi": {
    "cnpj": "03795072000160",
@@ -88,7 +93,8 @@
    "uf": "RS",
    "capital": 0,
    "abertura": "2000-04-26",
-   "atualizadoEm": "2026-11-17T00:17:29.266Z"
+   "email": "",
+   "atualizadoEm": "2026-12-17T00:37:34.102Z"
   },
   "ref-stone": {
    "cnpj": "16501555000157",
@@ -98,12 +104,13 @@
    "cnae": "6619399",
    "cnaeDesc": "Outras atividades auxiliares dos serviços financeiros não especificadas anteriormente",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Fechada",
+   "natureza": "Sociedade Anonima Fechada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 1389445200,
    "abertura": "2012-06-22",
-   "atualizadoEm": "2026-11-17T00:17:30.739Z"
+   "email": "",
+   "atualizadoEm": "2026-12-17T00:37:35.565Z"
   },
   "ref-pagbank": {
    "cnpj": "08561701000101",
@@ -113,12 +120,13 @@
    "cnae": "6619399",
    "cnaeDesc": "Outras atividades auxiliares dos serviços financeiros não especificadas anteriormente",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Fechada",
+   "natureza": "Sociedade Anonima Fechada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 5473662500,
    "abertura": "2006-12-20",
-   "atualizadoEm": "2026-11-17T00:17:32.185Z"
+   "email": "",
+   "atualizadoEm": "2026-12-17T00:37:36.991Z"
   },
   "ref-mercado-pago": {
    "cnpj": "10573521000191",
@@ -128,12 +136,13 @@
    "cnae": "8291100",
    "cnaeDesc": "Atividades de cobranças e informações cadastrais",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Empresária Limitada",
+   "natureza": "Sociedade Empresaria Limitada",
    "municipio": "OSASCO",
    "uf": "SP",
    "capital": 1247340000,
    "abertura": "2008-12-22",
-   "atualizadoEm": "2026-11-17T00:17:33.563Z"
+   "email": "",
+   "atualizadoEm": "2026-12-17T00:37:38.442Z"
   },
   "ref-banco-do-nordeste": {
    "cnpj": "07237373000120",
@@ -148,7 +157,8 @@
    "uf": "CE",
    "capital": 15139032000,
    "abertura": "1966-09-29",
-   "atualizadoEm": "2026-11-17T00:17:36.539Z"
+   "email": "",
+   "atualizadoEm": "2026-12-17T00:37:39.878Z"
   },
   "ref-porto": {
    "cnpj": "46350164000140",
@@ -158,12 +168,13 @@
    "cnae": "6461100",
    "cnaeDesc": "Holdings de instituições financeiras",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Fechada",
+   "natureza": "Sociedade Anonima Fechada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 2209426400,
    "abertura": "2022-05-11",
-   "atualizadoEm": "2026-11-17T00:17:38.364Z"
+   "email": "",
+   "atualizadoEm": "2026-12-17T00:37:41.379Z"
   },
   "ref-bradesco-seguros": {
    "cnpj": "33055146000193",
@@ -173,12 +184,13 @@
    "cnae": "6512000",
    "cnaeDesc": "Sociedade seguradora de seguros não vida",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Fechada",
+   "natureza": "Sociedade Anonima Fechada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 8096444400,
    "abertura": "1966-08-10",
-   "atualizadoEm": "2026-11-17T00:17:40.042Z"
+   "email": "",
+   "atualizadoEm": "2026-12-17T00:37:42.826Z"
   },
   "ref-caixa-seguridade": {
    "cnpj": "22543331000100",
@@ -188,12 +200,13 @@
    "cnae": "6462000",
    "cnaeDesc": "Holdings de instituições não-financeiras",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Aberta",
+   "natureza": "Sociedade Anonima Aberta",
    "municipio": "BRASILIA",
    "uf": "DF",
    "capital": 3678771500,
    "abertura": "2015-05-27",
-   "atualizadoEm": "2026-11-17T00:17:41.484Z"
+   "email": "",
+   "atualizadoEm": "2026-12-17T00:37:44.254Z"
   },
   "ref-tokio-marine-brasil": {
    "cnpj": "33164021000100",
@@ -203,12 +216,13 @@
    "cnae": "6512000",
    "cnaeDesc": "Sociedade seguradora de seguros não vida",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Fechada",
+   "natureza": "Sociedade Anonima Fechada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 3205214000,
    "abertura": "1973-05-31",
-   "atualizadoEm": "2026-11-17T00:17:42.928Z"
+   "email": "",
+   "atualizadoEm": "2026-12-17T00:37:45.689Z"
   },
   "ref-hapvida-notredame-intermedica": {
    "cnpj": "44649812000138",
@@ -218,12 +232,13 @@
    "cnae": "6550200",
    "cnaeDesc": "Planos de saúde",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Fechada",
+   "natureza": "Sociedade Anonima Fechada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 12338758000,
    "abertura": "1973-03-02",
-   "atualizadoEm": "2026-11-17T00:17:44.308Z"
+   "email": "",
+   "atualizadoEm": "2026-12-17T00:37:47.149Z"
   },
   "ref-ems": {
    "cnpj": "00923140000131",
@@ -233,12 +248,13 @@
    "cnae": "2121101",
    "cnaeDesc": "Fabricação de medicamentos alopáticos para uso humano",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Empresária Limitada",
+   "natureza": "Sociedade Empresaria Limitada",
    "municipio": "HORTOLANDIA",
    "uf": "SP",
    "capital": 7739849,
    "abertura": "1995-11-14",
-   "atualizadoEm": "2026-11-17T00:17:45.946Z"
+   "email": "",
+   "atualizadoEm": "2026-12-17T00:37:48.597Z"
   },
   "ref-bayer-brasil": {
    "cnpj": "18459628000115",
@@ -248,12 +264,13 @@
    "cnae": "2099199",
    "cnaeDesc": "Fabricação de outros produtos químicos não especificados anteriormente",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Fechada",
+   "natureza": "Sociedade Anonima Fechada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 1633001700,
    "abertura": "1975-09-15",
-   "atualizadoEm": "2026-11-17T00:17:47.391Z"
+   "email": "",
+   "atualizadoEm": "2026-12-17T00:37:50.078Z"
   },
   "ref-minerva-foods": {
    "cnpj": "67620377000114",
@@ -263,12 +280,13 @@
    "cnae": "1013901",
    "cnaeDesc": "Fabricação de produtos de carne",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Aberta",
+   "natureza": "Sociedade Anonima Aberta",
    "municipio": "BARRETOS",
    "uf": "SP",
-   "capital": 3134595000,
+   "capital": 3134601000,
    "abertura": "1992-03-11",
-   "atualizadoEm": "2026-11-17T00:17:48.886Z"
+   "email": "",
+   "atualizadoEm": "2026-12-17T00:37:51.538Z"
   },
   "ref-nubank": {
    "cnpj": "18236120000158",
@@ -863,5 +881,5 @@
    "atualizadoEm": "2026-11-21T16:48:09.530Z"
   }
  },
- "atualizadoEm": "2026-12-16T19:27:58.341Z"
+ "atualizadoEm": "2026-12-17T00:37:54.436Z"
 }
