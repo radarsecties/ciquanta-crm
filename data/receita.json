@@ -408,13 +408,13 @@
    "cnae": "2622100",
    "cnaeDesc": "Fabricação de periféricos para equipamentos de informática",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Empresária Limitada",
+   "natureza": "Sociedade Empresaria Limitada",
    "municipio": "TAUBATE",
    "uf": "SP",
    "capital": 246267870,
    "abertura": "1996-04-23",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:21:58.884Z"
+   "atualizadoEm": "2026-12-18T15:46:56.772Z"
   },
   "ref-motorola-mobility": {
    "cnpj": "01472720000384",
@@ -424,13 +424,13 @@
    "cnae": "4652400",
    "cnaeDesc": "Comércio atacadista de componentes eletrônicos e equipamentos de telefonia e comunicação",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Empresária Limitada",
+   "natureza": "Sociedade Empresaria Limitada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 756663400,
    "abertura": "2001-03-30",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:22:00.335Z"
+   "atualizadoEm": "2026-12-18T15:46:58.174Z"
   },
   "ref-dell-technologies-brasil": {
    "cnpj": "72381189000110",
@@ -440,13 +440,13 @@
    "cnae": "6209100",
    "cnaeDesc": "Suporte técnico, manutenção e outros serviços em tecnologia da informação",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Empresária Limitada",
+   "natureza": "Sociedade Empresaria Limitada",
    "municipio": "ELDORADO DO SUL",
    "uf": "RS",
    "capital": 1431507300,
    "abertura": "1993-06-24",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:22:01.767Z"
+   "atualizadoEm": "2026-12-18T15:46:59.561Z"
   },
   "ref-lenovo-brasil": {
    "cnpj": "07275920000161",
@@ -456,13 +456,13 @@
    "cnae": "2621300",
    "cnaeDesc": "Fabricação de equipamentos de informática",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Empresária Limitada",
+   "natureza": "Sociedade Empresaria Limitada",
    "municipio": "INDAIATUBA",
    "uf": "SP",
    "capital": 8311660500,
    "abertura": "2005-03-03",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:22:03.275Z"
+   "atualizadoEm": "2026-12-18T15:47:00.977Z"
   },
   "ref-hp-brasil": {
    "cnpj": "22086683000184",
@@ -472,13 +472,13 @@
    "cnae": "4651601",
    "cnaeDesc": "Comércio atacadista de equipamentos de informática",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Empresária Limitada",
+   "natureza": "Sociedade Empresaria Limitada",
    "municipio": "BARUERI",
    "uf": "SP",
    "capital": 679216700,
    "abertura": "2015-03-19",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:22:04.729Z"
+   "atualizadoEm": "2026-12-18T15:47:02.375Z"
   },
   "ref-localiza": {
    "cnpj": "16670085000155",
@@ -488,13 +488,13 @@
    "cnae": "7711000",
    "cnaeDesc": "Locação de automóveis sem condutor",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Aberta",
+   "natureza": "Sociedade Anonima Aberta",
    "municipio": "BELO HORIZONTE",
    "uf": "MG",
    "capital": 19973526000,
    "abertura": "1973-09-28",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:22:06.153Z"
+   "atualizadoEm": "2026-12-18T15:47:03.759Z"
   },
   "ref-correios": {
    "cnpj": "34028316000103",
@@ -504,13 +504,13 @@
    "cnae": "5310501",
    "cnaeDesc": "Atividades do Correio Nacional",
    "porte": "DEMAIS",
-   "natureza": "Empresa Pública",
+   "natureza": "Empresa Publica",
    "municipio": "BRASILIA",
    "uf": "DF",
    "capital": 3403457800,
    "abertura": "1970-02-13",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:22:07.527Z"
+   "atualizadoEm": "2026-12-18T15:47:05.118Z"
   },
   "ref-latam-brasil": {
    "cnpj": "02012862000160",
@@ -520,13 +520,13 @@
    "cnae": "5111100",
    "cnaeDesc": "Transporte aéreo de passageiros regular",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Fechada",
+   "natureza": "Sociedade Anonima Fechada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 6157372400,
    "abertura": "1986-07-09",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:22:08.885Z"
+   "atualizadoEm": "2026-12-18T15:47:06.506Z"
   },
   "ref-gol": {
    "cnpj": "07575651000159",
@@ -536,13 +536,13 @@
    "cnae": "5111100",
    "cnaeDesc": "Transporte aéreo de passageiros regular",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Fechada",
+   "natureza": "Sociedade Anonima Fechada",
    "municipio": "RIO DE JANEIRO",
    "uf": "RJ",
    "capital": 6949111300,
    "abertura": "2005-08-31",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:22:10.310Z"
+   "atualizadoEm": "2026-12-18T15:47:07.889Z"
   },
   "ref-santos-brasil": {
    "cnpj": "02762121000953",
@@ -552,13 +552,13 @@
    "cnae": "5231102",
    "cnaeDesc": "Atividades do Operador Portuário",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Aberta",
+   "natureza": "Sociedade Anonima Aberta",
    "municipio": "GUARUJA",
    "uf": "SP",
    "capital": 329268160,
    "abertura": "2010-05-13",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:22:11.749Z"
+   "atualizadoEm": "2026-12-18T15:47:09.260Z"
   },
   "ref-mercado-livre": {
    "cnpj": "03007331000141",
@@ -568,13 +568,13 @@
    "cnae": "7490104",
    "cnaeDesc": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Empresária Limitada",
+   "natureza": "Sociedade Empresaria Limitada",
    "municipio": "OSASCO",
    "uf": "SP",
-   "capital": 2250558200,
+   "capital": 5262001700,
    "abertura": "1999-02-12",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:22:13.188Z"
+   "atualizadoEm": "2026-12-18T15:47:10.631Z"
   },
   "ref-cpqd": {
    "cnpj": "02641663000110",
@@ -584,13 +584,13 @@
    "cnae": "7210000",
    "cnaeDesc": "Pesquisa e desenvolvimento experimental em ciências físicas e naturais",
    "porte": "DEMAIS",
-   "natureza": "Fundação Privada",
+   "natureza": "Fundacao Privada",
    "municipio": "CAMPINAS",
    "uf": "SP",
    "capital": 0,
    "abertura": "1998-07-23",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:22:14.618Z"
+   "atualizadoEm": "2026-12-18T15:47:13.369Z"
   },
   "ref-tim-brasil": {
    "cnpj": "02421421000111",
@@ -600,13 +600,13 @@
    "cnae": "6110801",
    "cnaeDesc": "Serviços de telefonia fixa comutada - STFC",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Aberta",
+   "natureza": "Sociedade Anonima Aberta",
    "municipio": "RIO DE JANEIRO",
    "uf": "RJ",
    "capital": 13477890000,
    "abertura": "1998-03-09",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:22:15.986Z"
+   "atualizadoEm": "2026-12-18T15:47:14.754Z"
   },
   "ref-claro-brasil": {
    "cnpj": "40432544000147",
@@ -616,13 +616,13 @@
    "cnae": "6120501",
    "cnaeDesc": "Telefonia móvel celular",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Fechada",
+   "natureza": "Sociedade Anonima Fechada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 27893744000,
    "abertura": "1992-04-23",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:22:17.344Z"
+   "atualizadoEm": "2026-12-18T15:47:16.167Z"
   },
   "ref-algar-telecom": {
    "cnpj": "71208516000174",
@@ -632,13 +632,13 @@
    "cnae": "6110801",
    "cnaeDesc": "Serviços de telefonia fixa comutada - STFC",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Aberta",
+   "natureza": "Sociedade Anonima Aberta",
    "municipio": "UBERLANDIA",
    "uf": "MG",
    "capital": 901831200,
    "abertura": "1993-04-30",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:22:18.709Z"
+   "atualizadoEm": "2026-12-18T15:47:17.538Z"
   },
   "ref-brisanet": {
    "cnpj": "04601397000128",
@@ -648,13 +648,13 @@
    "cnae": "6110803",
    "cnaeDesc": "Serviços de comunicação multimídia - SCM",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Aberta",
+   "natureza": "Sociedade Anonima Aberta",
    "municipio": "PEREIRO",
    "uf": "CE",
    "capital": 1402326000,
    "abertura": "2001-08-01",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:22:20.134Z"
+   "atualizadoEm": "2026-12-18T15:47:18.913Z"
   },
   "ref-venturus": {
    "cnpj": "96499728000189",
@@ -664,13 +664,13 @@
    "cnae": "7210000",
    "cnaeDesc": "Pesquisa e desenvolvimento experimental em ciências físicas e naturais",
    "porte": "DEMAIS",
-   "natureza": "Associação Privada",
+   "natureza": "Associacao Privada",
    "municipio": "CAMPINAS",
    "uf": "SP",
    "capital": 0,
    "abertura": "1995-03-01",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:22:21.584Z"
+   "atualizadoEm": "2026-12-18T15:47:20.291Z"
   },
   "ref-microsoft-brasil": {
    "cnpj": "04712500000107",
@@ -680,13 +680,13 @@
    "cnae": "6203100",
    "cnaeDesc": "Desenvolvimento e licenciamento de programas de computador não-customizáveis",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Empresária Limitada",
+   "natureza": "Sociedade Empresaria Limitada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 1310999400,
    "abertura": "2001-10-15",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:22:23.006Z"
+   "atualizadoEm": "2026-12-18T15:47:21.640Z"
   },
   "ref-totvs": {
    "cnpj": "53113791000122",
@@ -696,13 +696,13 @@
    "cnae": "6201501",
    "cnaeDesc": "Desenvolvimento de programas de computador sob encomenda",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Aberta",
+   "natureza": "Sociedade Anonima Aberta",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 2962584600,
    "abertura": "1983-12-13",
    "email": "",
-   "atualizadoEm": "2026-11-18T01:22:24.371Z"
+   "atualizadoEm": "2026-12-18T15:47:23.056Z"
   },
   "ref-banco-do-brasil": {
    "cnpj": "00000000000191",
@@ -879,7 +879,23 @@
    "abertura": "2008-11-19",
    "email": "",
    "atualizadoEm": "2026-11-21T16:48:09.530Z"
+  },
+  "ref-ime-instituto-militar-de-engenharia": {
+   "cnpj": "00394452000103",
+   "razao": "COMANDO DO EXERCITO",
+   "fantasia": "GABINETE DO COMANDANTE DO EXERCITO",
+   "situacao": "ATIVA",
+   "cnae": "8422100",
+   "cnaeDesc": "Defesa",
+   "porte": "DEMAIS",
+   "natureza": "Orgao Publico do Poder Executivo Federal",
+   "municipio": "BRASILIA",
+   "uf": "DF",
+   "capital": 0,
+   "abertura": "1974-11-29",
+   "email": "",
+   "atualizadoEm": "2026-12-18T15:47:12.026Z"
   }
  },
- "atualizadoEm": "2026-12-17T22:30:37.519Z"
+ "atualizadoEm": "2026-12-18T15:47:24.355Z"
 }
