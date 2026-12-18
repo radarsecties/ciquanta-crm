@@ -718,7 +718,7 @@
    "capital": 120000000000,
    "abertura": "1966-08-01",
    "email": "",
-   "atualizadoEm": "2026-11-18T18:07:34.288Z"
+   "atualizadoEm": "2026-12-18T22:27:14.311Z"
   },
   "ref-btg-pactual": {
    "cnpj": "30306294000226",
@@ -728,13 +728,13 @@
    "cnae": "6422100",
    "cnaeDesc": "Bancos múltiplos, com carteira comercial",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Aberta",
+   "natureza": "Sociedade Anonima Aberta",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 62415688000,
    "abertura": "1989-07-12",
    "email": "",
-   "atualizadoEm": "2026-11-18T18:07:36.243Z"
+   "atualizadoEm": "2026-12-18T22:27:15.746Z"
   },
   "ref-ufrn": {
    "cnpj": "24365710000183",
@@ -750,7 +750,7 @@
    "capital": 0,
    "abertura": "1989-05-24",
    "email": "",
-   "atualizadoEm": "2026-11-18T18:07:39.883Z"
+   "atualizadoEm": "2026-12-18T22:27:18.612Z"
   },
   "ref-suframa": {
    "cnpj": "04407029000143",
@@ -766,7 +766,7 @@
    "capital": 0,
    "abertura": "1970-12-10",
    "email": "",
-   "atualizadoEm": "2026-11-18T18:07:41.570Z"
+   "atualizadoEm": "2026-12-18T22:27:20.049Z"
   },
   "ref-emerge": {
    "cnpj": "38456796000164",
@@ -776,13 +776,13 @@
    "cnae": "8211300",
    "cnaeDesc": "Serviços combinados de escritório e apoio administrativo",
    "porte": "EMPRESA DE PEQUENO PORTE",
-   "natureza": "Sociedade Empresária Limitada",
+   "natureza": "Sociedade Empresaria Limitada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 10000,
    "abertura": "2020-09-15",
    "email": "",
-   "atualizadoEm": "2026-11-18T18:07:43.487Z"
+   "atualizadoEm": "2026-12-18T22:27:21.484Z"
   },
   "ref-cubo-itau": {
    "cnpj": "42267898000109",
@@ -792,13 +792,13 @@
    "cnae": "9499500",
    "cnaeDesc": "Atividades associativas não especificadas anteriormente",
    "porte": "DEMAIS",
-   "natureza": "Associação Privada",
+   "natureza": "Associacao Privada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 0,
    "abertura": "1973-05-30",
    "email": "",
-   "atualizadoEm": "2026-11-18T18:07:45.403Z"
+   "atualizadoEm": "2026-12-18T22:27:22.930Z"
   },
   "ref-rede-d-or": {
    "cnpj": "06047087000139",
@@ -897,5 +897,5 @@
    "atualizadoEm": "2026-12-18T15:47:12.026Z"
   }
  },
- "atualizadoEm": "2026-12-18T15:47:24.355Z"
+ "atualizadoEm": "2026-12-18T22:27:24.230Z"
 }

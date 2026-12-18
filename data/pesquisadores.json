@@ -15451,47 +15451,47 @@
   },
   "ref-bunge-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T01:23:57.141Z",
+   "buscadoEm": "2026-12-18T22:27:24.733Z",
    "pessoas": []
   },
   "ref-amaggi": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T01:23:57.451Z",
+   "buscadoEm": "2026-12-18T22:27:25.059Z",
    "pessoas": []
   },
   "ref-slc-agricola": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T01:23:57.701Z",
+   "buscadoEm": "2026-12-18T22:27:25.361Z",
    "pessoas": []
   },
   "ref-corteva-agriscience-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T01:23:57.965Z",
+   "buscadoEm": "2026-12-18T22:27:25.685Z",
    "pessoas": []
   },
   "ref-jacto": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T01:23:58.170Z",
+   "buscadoEm": "2026-12-18T22:27:25.916Z",
    "pessoas": []
   },
   "ref-john-deere-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T01:23:58.404Z",
+   "buscadoEm": "2026-12-18T22:27:26.152Z",
    "pessoas": []
   },
   "ref-cnh-industrial-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T01:23:58.708Z",
+   "buscadoEm": "2026-12-18T22:27:26.358Z",
    "pessoas": []
   },
   "ref-solinftec": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T01:23:58.926Z",
+   "buscadoEm": "2026-12-18T22:27:26.566Z",
    "pessoas": []
   },
   "ref-cemaden": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T01:23:59.223Z",
+   "buscadoEm": "2026-12-18T22:27:26.816Z",
    "pessoas": []
   },
   "ref-instituto-tecnologico-vale-itv": {
@@ -15501,76 +15501,76 @@
     "tipo": "education",
     "trabalhos": 2856
    },
-   "buscadoEm": "2026-11-18T01:23:59.482Z",
+   "buscadoEm": "2026-12-18T22:27:26.816Z",
    "pessoas": [
     {
      "id": "A5029337220",
      "nome": "Markus Gastauer",
      "orcid": "0000-0002-9599-0902",
-     "trabalhos": 7,
+     "trabalhos": 11,
      "ultimoAno": 2026,
      "temas": [
-      "Botany and Plant Ecology Studies",
-      "Plant Stress Responses and Tolerance",
-      "Fern and Epiphyte Biology"
+      "Environmental Conservation and Management",
+      "Conservation, Biodiversity, and Resource Management",
+      "Botany and Plant Ecology Studies"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Metabolic acclimation enables Dyckia rariflora (Bromeliaceae) to tolerate combined heat and drought stress",
+      "titulo": "Accelerated microbial iron cycling promotes in situ ferruginous protocrust development in mining overburden piles, Southeastern Amazonia",
       "ano": 2026,
-      "url": "https://doi.org/10.1016/j.envexpbot.2026.106505",
+      "url": "https://doi.org/10.1016/j.scitotenv.2026.182431",
       "quantico": false
      },
-     "relevancia": 39,
-     "orcidVistoEm": "2026-11-18T01:24:00.371Z"
+     "relevancia": 48,
+     "orcidVistoEm": "2026-12-18T22:27:27.854Z"
     },
     {
      "id": "A5030048706",
      "nome": "Tereza Cristina Giannini",
      "orcid": "0000-0001-9830-1204",
-     "trabalhos": 7,
+     "trabalhos": 8,
      "ultimoAno": 2026,
      "temas": [
       "Plant and animal studies",
       "Species Distribution and Climate Change",
-      "Insect and Arachnid Ecology and Behavior"
+      "Environmental Conservation and Management"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Suitability maps: functional traits and climate vulnerability of Amazonian bees",
+      "titulo": "Topsoil organic carbon and microbial attributes in cacao agroforestry systems of the eastern Amazon",
       "ano": 2026,
-      "url": "https://doi.org/10.5281/zenodo.23935164",
+      "url": "https://doi.org/10.1016/j.tfp.2026.101593",
       "quantico": false
      },
-     "relevancia": 39,
+     "relevancia": 42,
      "cargo": "",
-     "orcidVistoEm": "2026-11-18T01:24:00.690Z"
+     "orcidVistoEm": "2026-12-18T22:27:28.177Z"
     },
     {
-     "id": "A5052609445",
-     "nome": "Alexandre Luis Padovan Aleixo",
-     "orcid": "0000-0002-7816-9725",
+     "id": "A5064728771",
+     "nome": "Sílvio Júnio Ramos",
+     "orcid": "0000-0001-5909-8418",
      "trabalhos": 6,
      "ultimoAno": 2026,
      "temas": [
-      "Genomics and Phylogenetic Studies",
-      "Environmental DNA in Biodiversity Studies",
-      "Subterranean biodiversity and taxonomy"
+      "Heavy metals in environment",
+      "Coal and Its By-products",
+      "X-ray Spectroscopy and Fluorescence Analysis"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Active Filtration of Airborne eDNA for Vertebrate Surveys in Tropical Caves",
+      "titulo": "pXRF Reveals Soil and Plant Nutritional Status of Pilocarpus microphyllus Populations in the Brazilian Amazon",
       "ano": 2026,
-      "url": "https://doi.org/10.1111/1755-0998.70218",
+      "url": "https://doi.org/10.1007/s42729-026-03741-4",
       "quantico": false
      },
      "relevancia": 36,
-     "email": "alexandre.aleixo@itv.org",
-     "cargo": "",
-     "orcidVistoEm": "2026-11-18T01:24:01.011Z"
+     "email": "silvio.ramos@itv.org",
+     "cargo": "Pesquisador Associado, Desenvolvimento Sustentável",
+     "orcidVistoEm": "2026-12-18T22:27:28.504Z"
     },
     {
      "id": "A5082212068",
@@ -15579,20 +15579,20 @@
      "trabalhos": 6,
      "ultimoAno": 2026,
      "temas": [
+      "Environmental DNA in Biodiversity Studies",
       "Subterranean biodiversity and taxonomy",
-      "Bat Biology and Ecology Studies",
-      "Genetic diversity and population structure"
+      "Bat Biology and Ecology Studies"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Active Filtration of Airborne eDNA for Vertebrate Surveys in Tropical Caves",
+      "titulo": "DNA Barcoding of Terrestrial Mammals From Brazil and French Guiana: A Large‐Scale Voucher‐Based Reference Database",
       "ano": 2026,
-      "url": "https://doi.org/10.1111/1755-0998.70218",
+      "url": "https://doi.org/10.1111/1755-0998.70243",
       "quantico": false
      },
      "relevancia": 36,
-     "orcidVistoEm": "2026-11-18T01:24:01.321Z"
+     "orcidVistoEm": "2026-12-18T22:27:28.825Z"
     },
     {
      "id": "A5055443268",
@@ -15614,7 +15614,7 @@
       "quantico": false
      },
      "relevancia": 36,
-     "orcidVistoEm": "2026-11-18T01:24:01.626Z"
+     "orcidVistoEm": "2026-12-18T22:27:29.143Z"
     },
     {
      "id": "A5055770820",
@@ -15636,30 +15636,50 @@
       "quantico": false
      },
      "relevancia": 36,
-     "orcidVistoEm": "2026-11-18T01:24:01.932Z"
+     "orcidVistoEm": "2026-12-18T22:27:29.462Z"
     },
     {
-     "id": "A5039270736",
-     "nome": "Leonardo Carreira Trevelin",
-     "orcid": "0000-0002-1041-6902",
-     "trabalhos": 5,
+     "id": "A5039622636",
+     "nome": "Kerollan da Silva Ramos",
+     "orcid": "0000-0001-8627-6523",
+     "trabalhos": 1,
      "ultimoAno": 2026,
      "temas": [
-      "Subterranean biodiversity and taxonomy",
-      "Bat Biology and Ecology Studies",
-      "Amphibian and Reptile Biology"
+      "Metaheuristic Optimization Algorithms Research",
+      "Reinforcement Learning in Robotics"
      ],
      "quantico": false,
-     "afim": false,
+     "afim": true,
      "destaque": {
-      "titulo": "Active Filtration of Airborne eDNA for Vertebrate Surveys in Tropical Caves",
+      "titulo": "Automated Reinforcement Learning with Bayesian Hyperparameter Optimization and invalid action masking for the Sequential Ordering Problem",
       "ano": 2026,
-      "url": "https://doi.org/10.1111/1755-0998.70218",
+      "url": "https://doi.org/10.1016/j.cor.2026.107763",
       "quantico": false
      },
      "relevancia": 33,
-     "cargo": "Assistant researcher",
-     "orcidVistoEm": "2026-11-18T01:24:02.242Z"
+     "orcidVistoEm": "2026-12-18T22:27:29.777Z"
+    },
+    {
+     "id": "A5134314544",
+     "nome": "Thomas Vargas Barsante Pinto",
+     "orcid": "0000-0002-4638-0112",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "Metaheuristic Optimization Algorithms Research",
+      "Reinforcement Learning in Robotics"
+     ],
+     "quantico": false,
+     "afim": true,
+     "destaque": {
+      "titulo": "Automated Reinforcement Learning with Bayesian Hyperparameter Optimization and invalid action masking for the Sequential Ordering Problem",
+      "ano": 2026,
+      "url": "https://doi.org/10.1016/j.cor.2026.107763",
+      "quantico": false
+     },
+     "relevancia": 33,
+     "cargo": "",
+     "orcidVistoEm": "2026-12-18T22:27:30.111Z"
     },
     {
      "id": "A5004486151",
@@ -15680,53 +15700,100 @@
       "quantico": false
      },
      "relevancia": 33,
-     "orcidVistoEm": "2026-11-18T01:24:02.560Z"
+     "orcidVistoEm": "2026-12-18T22:27:30.436Z"
     },
     {
-     "id": "A5000457683",
-     "nome": "Ronnie Cley de Oliveira Alves",
-     "orcid": "0000-0003-4139-0562",
-     "trabalhos": 1,
-     "ultimoAno": 2026,
-     "temas": [
-      "Topic Modeling",
-      "Information Retrieval and Search Behavior"
-     ],
-     "quantico": false,
-     "afim": true,
-     "destaque": {
-      "titulo": "Beyond Vector Search: Comparing Classical RAG with Hybrid GraphRAG for Climate Science Q\\&A",
-      "ano": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2608.28766",
-      "quantico": false
-     },
-     "relevancia": 33,
-     "cargo": "Principal Researcher, Environmental Intelligence",
-     "orcidVistoEm": "2026-11-18T01:24:02.866Z"
-    },
-    {
-     "id": "A5064728771",
-     "nome": "Sílvio Júnio Ramos",
-     "orcid": "0000-0001-5909-8418",
+     "id": "A5071158393",
+     "nome": "José Augusto Pires Bitencourt",
+     "orcid": "0000-0002-3571-5183",
      "trabalhos": 4,
      "ultimoAno": 2026,
      "temas": [
-      "Heavy metals in environment",
-      "Plant Stress Responses and Tolerance",
-      "Fern and Epiphyte Biology"
+      "Microbial Applications in Construction Materials",
+      "Metal Extraction and Bioleaching",
+      "Microbial bioremediation and biosurfactants"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Metabolic acclimation enables Dyckia rariflora (Bromeliaceae) to tolerate combined heat and drought stress",
+      "titulo": "Accelerated microbial iron cycling promotes in situ ferruginous protocrust development in mining overburden piles, Southeastern Amazonia",
       "ano": 2026,
-      "url": "https://doi.org/10.1016/j.envexpbot.2026.106505",
+      "url": "https://doi.org/10.1016/j.scitotenv.2026.182431",
       "quantico": false
      },
      "relevancia": 30,
-     "email": "silvio.ramos@itv.org",
-     "cargo": "Pesquisador Associado, Desenvolvimento Sustentável",
-     "orcidVistoEm": "2026-11-18T01:24:03.178Z"
+     "cargo": "Pesquisador, Genômica Ambiental",
+     "orcidVistoEm": "2026-12-18T22:27:30.761Z"
+    },
+    {
+     "id": "A5052609445",
+     "nome": "Alexandre Luis Padovan Aleixo",
+     "orcid": "0000-0002-7816-9725",
+     "trabalhos": 4,
+     "ultimoAno": 2026,
+     "temas": [
+      "Genomics and Phylogenetic Studies",
+      "Chromosomal and Genetic Variations",
+      "Environmental DNA in Biodiversity Studies"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Chromosome-level genome assembly of the jaguar, Panthera onca (Linnaeus, 1758) (Mammalia, Carnivora, Felidae)",
+      "ano": 2026,
+      "url": "https://doi.org/10.1038/s41597-026-08876-8",
+      "quantico": false
+     },
+     "relevancia": 30,
+     "email": "alexandre.aleixo@itv.org",
+     "cargo": "",
+     "orcidVistoEm": "2026-12-18T22:27:31.096Z"
+    },
+    {
+     "id": "A5079778844",
+     "nome": "Cecílio Fróis Caldeira",
+     "orcid": "0000-0003-4762-3515",
+     "trabalhos": 4,
+     "ultimoAno": 2026,
+     "temas": [
+      "Soil Carbon and Nitrogen Dynamics",
+      "Cocoa and Sweet Potato Agronomy",
+      "X-ray Spectroscopy and Fluorescence Analysis"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Topsoil organic carbon and microbial attributes in cacao agroforestry systems of the eastern Amazon",
+      "ano": 2026,
+      "url": "https://doi.org/10.1016/j.tfp.2026.101593",
+      "quantico": false
+     },
+     "relevancia": 30,
+     "cargo": "Reseacher in Plant Physiology, Vale Institute of Technology - Sustenable Development",
+     "orcidVistoEm": "2026-12-18T22:27:31.419Z"
+    },
+    {
+     "id": "A5039270736",
+     "nome": "Leonardo Carreira Trevelin",
+     "orcid": "0000-0002-1041-6902",
+     "trabalhos": 4,
+     "ultimoAno": 2026,
+     "temas": [
+      "Subterranean biodiversity and taxonomy",
+      "Bat Biology and Ecology Studies",
+      "Environmental DNA in Biodiversity Studies"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Active Filtration of Airborne eDNA for Vertebrate Surveys in Tropical Caves",
+      "ano": 2026,
+      "url": "https://doi.org/10.1111/1755-0998.70218",
+      "quantico": false
+     },
+     "relevancia": 30,
+     "cargo": "Assistant researcher",
+     "orcidVistoEm": "2026-12-18T22:27:31.732Z"
     },
     {
      "id": "A5086403992",
@@ -15748,120 +15815,49 @@
       "quantico": false
      },
      "relevancia": 30,
-     "orcidVistoEm": "2026-11-18T01:24:03.478Z"
+     "orcidVistoEm": "2026-12-18T22:27:32.045Z"
     },
     {
-     "id": "A5034201726",
-     "nome": "Sibelle Torres Vilaça",
-     "orcid": "0000-0002-6887-4703",
-     "trabalhos": 4,
+     "id": "A5004517820",
+     "nome": "Henrique Vieira Figueiró",
+     "orcid": "0000-0002-8368-7156",
+     "trabalhos": 3,
      "ultimoAno": 2026,
      "temas": [
       "Genomics and Phylogenetic Studies",
       "Chromosomal and Genetic Variations",
-      "Fish Biology and Ecology Studies"
+      "Environmental DNA in Biodiversity Studies"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Generating eukaryotic reference genome assemblies: Earth BioGenome Project quality standards and recommendations",
+      "titulo": "Chromosome-level genome assembly of the jaguar, Panthera onca (Linnaeus, 1758) (Mammalia, Carnivora, Felidae)",
       "ano": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2610.03075",
+      "url": "https://doi.org/10.1038/s41597-026-08876-8",
       "quantico": false
      },
-     "relevancia": 30,
-     "cargo": "Researcher, Environmental Genomics",
-     "orcidVistoEm": "2026-11-18T01:24:03.792Z"
-    },
-    {
-     "id": "A5030284237",
-     "nome": "Bárbara Simões Santos Leal",
-     "orcid": "0000-0003-4401-3252",
-     "trabalhos": 4,
-     "ultimoAno": 2026,
-     "temas": [
-      "Genetic diversity and population structure",
-      "Plant Diversity and Evolution",
-      "Plant Taxonomy and Phylogenetics"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Influence of Mating Systems, Contemporary Niches, and Historical Demography on the Genetic Patterns of Flagship Plants From the Amazonian Cangas",
-      "ano": 2026,
-      "url": "https://doi.org/10.1111/eva.70325",
-      "quantico": false
-     },
-     "relevancia": 30,
-     "cargo": "Biodiversity and Ecosystem Services",
-     "orcidVistoEm": "2026-11-18T01:24:04.111Z"
-    },
-    {
-     "id": "A5047136190",
-     "nome": "Carlos Eduardo de Araújo Batista",
-     "orcid": "0000-0003-4691-4142",
-     "trabalhos": 4,
-     "ultimoAno": 2026,
-     "temas": [
-      "Subterranean biodiversity and taxonomy",
-      "Amphibian and Reptile Biology",
-      "Genetic diversity and population structure"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Influence of Mating Systems, Contemporary Niches, and Historical Demography on the Genetic Patterns of Flagship Plants From the Amazonian Cangas",
-      "ano": 2026,
-      "url": "https://doi.org/10.1111/eva.70325",
-      "quantico": false
-     },
-     "relevancia": 30,
-     "orcidVistoEm": "2026-11-18T01:24:04.422Z"
-    },
-    {
-     "id": "A5057289469",
-     "nome": "Maurício Takashi Coutinho Watanabe",
-     "orcid": "0000-0001-9690-5565",
-     "trabalhos": 4,
-     "ultimoAno": 2026,
-     "temas": [
-      "Genetic diversity and population structure",
-      "Botany and Plant Ecology Studies",
-      "Plant and Fungal Species Descriptions"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Influence of Mating Systems, Contemporary Niches, and Historical Demography on the Genetic Patterns of Flagship Plants From the Amazonian Cangas",
-      "ano": 2026,
-      "url": "https://doi.org/10.1111/eva.70325",
-      "quantico": false
-     },
-     "relevancia": 30,
-     "email": "mauricio.watanabe@itv.org",
-     "cargo": "Pesquisador, Biodiversidade e Serviços de Ecossistema",
-     "orcidVistoEm": "2026-11-18T01:24:04.738Z"
+     "relevancia": 27
     }
    ]
   },
   "ref-edp-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T01:24:05.370Z",
+   "buscadoEm": "2026-12-18T22:27:32.607Z",
    "pessoas": []
   },
   "ref-engie-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T01:24:05.620Z",
+   "buscadoEm": "2026-12-18T22:27:32.819Z",
    "pessoas": []
   },
   "ref-taesa": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T01:24:05.843Z",
+   "buscadoEm": "2026-12-18T22:27:33.028Z",
    "pessoas": []
   },
   "ref-isa-energia-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T01:24:06.050Z",
+   "buscadoEm": "2026-12-18T22:27:33.250Z",
    "pessoas": []
   },
   "ref-eneva": {
@@ -15871,8 +15867,50 @@
     "tipo": "company",
     "trabalhos": 63
    },
-   "buscadoEm": "2026-11-18T01:24:06.280Z",
+   "buscadoEm": "2026-12-18T22:27:33.250Z",
    "pessoas": [
+    {
+     "id": "A5109743227",
+     "nome": "Ulisses Daniel Enes de Souza Lebre",
+     "orcid": "",
+     "trabalhos": 13,
+     "ultimoAno": 2026,
+     "temas": [
+      "High voltage insulation and dielectric phenomena",
+      "Power Transformer Diagnostics and Insulation",
+      "Advanced Neural Network Applications"
+     ],
+     "quantico": false,
+     "afim": true,
+     "destaque": {
+      "titulo": "Corrigendum to Multispectral correlation of infrared, ultraviolet, and leakage current attributes in a 500 kV substation under coastal environmental stress. [Electric Power Systems Research, 265PA (2027) 113973]",
+      "ano": 2026,
+      "url": "https://doi.org/10.1016/j.epsr.2026.114011",
+      "quantico": false
+     },
+     "relevancia": 60
+    },
+    {
+     "id": "A5068334296",
+     "nome": "Diogo Michelon",
+     "orcid": "",
+     "trabalhos": 13,
+     "ultimoAno": 2026,
+     "temas": [
+      "Seismic Imaging and Inversion Techniques",
+      "Geological Studies and Exploration",
+      "Hydrocarbon exploration and reservoir analysis"
+     ],
+     "quantico": false,
+     "afim": true,
+     "destaque": {
+      "titulo": "A Multimodal Deep Learning for Natural Gas Segmentation Using Spatial-Temporal Feature Fusion",
+      "ano": 2026,
+      "url": "https://doi.org/10.1007/978-3-032-30805-4_23",
+      "quantico": false
+     },
+     "relevancia": 60
+    },
     {
      "id": "A5107904968",
      "nome": "Roberto Ribeiro",
@@ -15895,25 +15933,25 @@
      "relevancia": 60
     },
     {
-     "id": "A5068334296",
-     "nome": "Diogo Michelon",
+     "id": "A5114210166",
+     "nome": "Charles A. C. Araujo",
      "orcid": "",
-     "trabalhos": 12,
+     "trabalhos": 8,
      "ultimoAno": 2026,
      "temas": [
-      "Seismic Imaging and Inversion Techniques",
-      "Geological Studies and Exploration",
-      "Hydrocarbon exploration and reservoir analysis"
+      "High voltage insulation and dielectric phenomena",
+      "Advanced Neural Network Applications",
+      "Industrial Vision Systems and Defect Detection"
      ],
      "quantico": false,
      "afim": true,
      "destaque": {
-      "titulo": "Compositional kinetic scheme for the selected organic-rich levels in the Pimenteiras Formation, Devonian of the Parnaíba Basin – Implications for atypical petroleum systems modeling",
+      "titulo": "Corrigendum to Multispectral correlation of infrared, ultraviolet, and leakage current attributes in a 500 kV substation under coastal environmental stress. [Electric Power Systems Research, 265PA (2027) 113973]",
       "ano": 2026,
-      "url": "https://doi.org/10.1016/j.marger.2026.207692",
+      "url": "https://doi.org/10.1016/j.epsr.2026.114011",
       "quantico": false
      },
-     "relevancia": 60
+     "relevancia": 54
     },
     {
      "id": "A5085534018",
@@ -15937,27 +15975,6 @@
      "relevancia": 47
     },
     {
-     "id": "A5109743227",
-     "nome": "Ulisses Daniel Enes de Souza Lebre",
-     "orcid": "",
-     "trabalhos": 12,
-     "ultimoAno": 2025,
-     "temas": [
-      "High voltage insulation and dielectric phenomena",
-      "Advanced Neural Network Applications",
-      "Power Line Inspection Robots"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Statistical Analysis of Insulation Leakage Currents Under Pollution Incidence in a 500 kV Substation",
-      "ano": 2025,
-      "url": "https://doi.org/10.1109/wcnps69127.2025.11295915",
-      "quantico": false
-     },
-     "relevancia": 44
-    },
-    {
      "id": "A5018507167",
      "nome": "Eduardo de Mio",
      "orcid": "0009-0006-8662-5627",
@@ -15977,13 +15994,13 @@
       "quantico": false
      },
      "relevancia": 42,
-     "orcidVistoEm": "2026-11-18T01:24:06.786Z"
+     "orcidVistoEm": "2026-12-18T22:27:33.761Z"
     },
     {
      "id": "A5018772344",
      "nome": "Henrique Araújo Lopes",
      "orcid": "",
-     "trabalhos": 3,
+     "trabalhos": 4,
      "ultimoAno": 2026,
      "temas": [
       "Geological Studies and Exploration",
@@ -15993,12 +16010,12 @@
      "quantico": false,
      "afim": true,
      "destaque": {
-      "titulo": "Compositional kinetic scheme for the selected organic-rich levels in the Pimenteiras Formation, Devonian of the Parnaíba Basin – Implications for atypical petroleum systems modeling",
+      "titulo": "The Integration of the Kübler Index and Vitrinite Reflectance as Thermal Calibration Parameters in the Numerical Modelling of the Atypical Petroleum System of the Pimenteiras Formation, Devonian of the Parnaíba Basin, NE—Brazil",
       "ano": 2026,
-      "url": "https://doi.org/10.1016/j.marger.2026.207692",
+      "url": "https://doi.org/10.1111/bre.70134",
       "quantico": false
      },
-     "relevancia": 39
+     "relevancia": 42
     },
     {
      "id": "A5016820796",
@@ -16022,28 +16039,6 @@
      "relevancia": 39
     },
     {
-     "id": "A5145800680",
-     "nome": "Henrique A. Lopes",
-     "orcid": "0000-0003-4947-6846",
-     "trabalhos": 2,
-     "ultimoAno": 2026,
-     "temas": [
-      "Hydrocarbon exploration and reservoir analysis",
-      "Geological Studies and Exploration",
-      "Analytical Chemistry and Chromatography"
-     ],
-     "quantico": false,
-     "afim": true,
-     "destaque": {
-      "titulo": "The Integration of the Kübler Index and Vitrinite Reflectance as Thermal Calibration Parameters in the Numerical Modelling of the Atypical Petroleum System of the Pimenteiras Formation, Devonian of the Parnaíba Basin, NE—Brazil",
-      "ano": 2026,
-      "url": "https://doi.org/10.1111/bre.70134",
-      "quantico": false
-     },
-     "relevancia": 36,
-     "orcidVistoEm": "2026-11-18T01:24:07.097Z"
-    },
-    {
      "id": "A5068643165",
      "nome": "Frederico Miranda",
      "orcid": "",
@@ -16064,29 +16059,29 @@
      "relevancia": 36
     },
     {
-     "id": "A5114210166",
-     "nome": "Charles A. C. Araujo",
+     "id": "A5111009097",
+     "nome": "Charles Antony Cordeiro",
      "orcid": "",
      "trabalhos": 7,
      "ultimoAno": 2025,
      "temas": [
       "High voltage insulation and dielectric phenomena",
-      "Advanced Neural Network Applications",
-      "Industrial Vision Systems and Defect Detection"
+      "Thermography and Photoacoustic Techniques",
+      "Power Line Inspection Robots"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Correction: Santos et al. Performance Assessment of Object Detection Models Trained with Synthetic Data: A Case Study on Electrical Equipment Detection. Sensors 2024, 24, 4219",
+      "titulo": "Comparative Analysis of Thermal Profile Alignment Techniques for Surge Arresters",
       "ano": 2025,
-      "url": "https://doi.org/10.3390/s25154801",
+      "url": "https://doi.org/10.1109/wcnps69127.2025.11295890",
       "quantico": false
      },
      "relevancia": 35
     },
     {
-     "id": "A5144914323",
-     "nome": "Lilian Souza da Silveira",
+     "id": "A5014506964",
+     "nome": "Lilian S. Silveira",
      "orcid": "",
      "trabalhos": 1,
      "ultimoAno": 2026,
@@ -16123,7 +16118,7 @@
       "quantico": false
      },
      "relevancia": 33,
-     "orcidVistoEm": "2026-11-18T01:24:07.405Z"
+     "orcidVistoEm": "2026-12-18T22:27:34.087Z"
     },
     {
      "id": "A5026485506",
@@ -16146,6 +16141,27 @@
      "relevancia": 33
     },
     {
+     "id": "A5145800680",
+     "nome": "Henrique A. Lopes",
+     "orcid": "0000-0003-4947-6846",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "Analytical Chemistry and Chromatography",
+      "Petroleum Processing and Analysis"
+     ],
+     "quantico": false,
+     "afim": true,
+     "destaque": {
+      "titulo": "Multivariate Optimization of Column Liquid Chromatography for the Separation of Saturated, Aromatic, and Acidic Biomarkers in Petroleum and Rock Extracts",
+      "ano": 2026,
+      "url": "https://doi.org/10.1002/cem.70102",
+      "quantico": false
+     },
+     "relevancia": 33,
+     "orcidVistoEm": "2026-12-18T22:27:34.401Z"
+    },
+    {
      "id": "A5154265277",
      "nome": "Rodrigo A.S. Costa",
      "orcid": "",
@@ -16164,83 +16180,62 @@
       "quantico": false
      },
      "relevancia": 33
-    },
-    {
-     "id": "A5111009097",
-     "nome": "Charles Antony Cordeiro",
-     "orcid": "",
-     "trabalhos": 6,
-     "ultimoAno": 2025,
-     "temas": [
-      "High voltage insulation and dielectric phenomena",
-      "Power Line Inspection Robots",
-      "High-Voltage Power Transmission Systems"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Statistical Analysis of Insulation Leakage Currents Under Pollution Incidence in a 500 kV Substation",
-      "ano": 2025,
-      "url": "https://doi.org/10.1109/wcnps69127.2025.11295915",
-      "quantico": false
-     },
-     "relevancia": 32
     }
    ]
   },
   "ref-auren-energia": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T01:24:08.033Z",
+   "buscadoEm": "2026-12-18T22:27:34.948Z",
    "pessoas": []
   },
   "ref-galp-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:07:47.168Z",
+   "buscadoEm": "2026-12-18T22:27:35.159Z",
    "pessoas": []
   },
   "ref-repsol-sinopec-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:07:47.437Z",
+   "buscadoEm": "2026-12-18T22:27:35.382Z",
    "pessoas": []
   },
   "ref-prio": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:07:47.718Z",
+   "buscadoEm": "2026-12-18T22:27:35.680Z",
    "pessoas": []
   },
   "ref-exxonmobil-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:07:47.985Z",
+   "buscadoEm": "2026-12-18T22:27:35.908Z",
    "pessoas": []
   },
   "ref-bp-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:07:48.228Z",
+   "buscadoEm": "2026-12-18T22:27:36.115Z",
    "pessoas": []
   },
   "ref-raizen": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:07:48.491Z",
+   "buscadoEm": "2026-12-18T22:27:36.327Z",
    "pessoas": []
   },
   "ref-acelen": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:07:49.148Z",
+   "buscadoEm": "2026-12-18T22:27:36.524Z",
    "pessoas": []
   },
   "ref-transpetro": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:07:49.436Z",
+   "buscadoEm": "2026-12-18T22:27:36.739Z",
    "pessoas": []
   },
   "ref-ibp-instituto-brasileiro-de-petroleo-e-g": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:07:50.042Z",
+   "buscadoEm": "2026-12-18T22:27:36.978Z",
    "pessoas": []
   },
   "ref-gerdau": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:07:51.488Z",
+   "buscadoEm": "2026-12-18T22:27:37.189Z",
    "pessoas": []
   },
   "ref-csn": {
@@ -16250,12 +16245,12 @@
     "tipo": "company",
     "trabalhos": 291
    },
-   "buscadoEm": "2026-11-18T18:07:53.261Z",
+   "buscadoEm": "2026-12-18T22:27:37.189Z",
    "pessoas": [
     {
      "id": "A5114273916",
      "nome": "Erik de Souza Couto",
-     "orcid": "0009-0008-8775-4484",
+     "orcid": "",
      "trabalhos": 2,
      "ultimoAno": 2026,
      "temas": [
@@ -16271,8 +16266,7 @@
       "url": "https://doi.org/10.4322/2176-1523.20263323",
       "quantico": false
      },
-     "relevancia": 36,
-     "orcidVistoEm": "2026-11-18T18:07:55.545Z"
+     "relevancia": 36
     },
     {
      "id": "A5114273875",
@@ -16379,12 +16373,12 @@
      "id": "A5036032786",
      "nome": "Daniel Alexandre da Costa Ximenes",
      "orcid": "",
-     "trabalhos": 3,
+     "trabalhos": 4,
      "ultimoAno": 2026,
      "temas": [
       "Microstructure and Mechanical Properties of Steels",
-      "High Temperature Alloys and Creep",
-      "Corrosion Behavior and Inhibition"
+      "Metallurgy and Material Forming",
+      "High Temperature Alloys and Creep"
      ],
      "quantico": false,
      "afim": false,
@@ -16394,7 +16388,7 @@
       "url": "https://doi.org/10.1016/j.jmrt.2026.08.154",
       "quantico": false
      },
-     "relevancia": 27
+     "relevancia": 30
     },
     {
      "id": "A5111346271",
@@ -16415,6 +16409,27 @@
       "quantico": false
      },
      "relevancia": 25
+    },
+    {
+     "id": "A5115887434",
+     "nome": "João Pedro Gomes Coelho",
+     "orcid": "",
+     "trabalhos": 2,
+     "ultimoAno": 2026,
+     "temas": [
+      "Microstructure and Mechanical Properties of Steels",
+      "High Temperature Alloys and Creep",
+      "Metallurgy and Material Forming"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Processing, microstructural characterization and mechanical properties of an experimental boron-free Mn-Cr-Si-Nb press-hardening steel",
+      "ano": 2026,
+      "url": "https://doi.org/10.1016/j.jmrt.2026.08.154",
+      "quantico": false
+     },
+     "relevancia": 24
     },
     {
      "id": "A5016492245",
@@ -16459,45 +16474,46 @@
      "relevancia": 24
     },
     {
-     "id": "A5005131897",
-     "nome": "Alessandro D. Oliveira",
-     "orcid": "",
-     "trabalhos": 3,
-     "ultimoAno": 2025,
-     "temas": [
-      "Corrosion Behavior and Inhibition",
-      "Hydrogen embrittlement and corrosion behaviors in metals",
-      "Synthesis and pharmacology of benzodiazepine derivatives"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Novel 1,3-Diazepines as Nontoxic Corrosion Inhibitors",
-      "ano": 2025,
-      "url": "https://doi.org/10.1021/acsomega.5c07989",
-      "quantico": false
-     },
-     "relevancia": 23
-    },
-    {
-     "id": "A5147555162",
-     "nome": "J.P.G. Coelho",
-     "orcid": "",
-     "trabalhos": 1,
+     "id": "A5105882990",
+     "nome": "Alberto Nei Carvalho Costa",
+     "orcid": "0000-0002-7302-1625",
+     "trabalhos": 2,
      "ultimoAno": 2026,
      "temas": [
-      "Microstructure and Mechanical Properties of Steels",
-      "High Temperature Alloys and Creep"
+      "Electrodeposition and Electroless Coatings",
+      "Electrophoretic Deposition in Materials Science",
+      "Corrosion Behavior and Inhibition"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Processing, microstructural characterization and mechanical properties of an experimental boron-free Mn-Cr-Si-Nb press-hardening steel",
+      "titulo": "Avaliação do efeito do óxido de grafeno na eletrodeposição de estanho",
       "ano": 2026,
-      "url": "https://doi.org/10.1016/j.jmrt.2026.08.154",
+      "url": "https://doi.org/10.29327/9786527222170.1315408",
       "quantico": false
      },
-     "relevancia": 21
+     "relevancia": 24
+    },
+    {
+     "id": "A5076644420",
+     "nome": "Alessandro Dias de Oliveira",
+     "orcid": "",
+     "trabalhos": 2,
+     "ultimoAno": 2026,
+     "temas": [
+      "Electrodeposition and Electroless Coatings",
+      "Electrophoretic Deposition in Materials Science",
+      "Corrosion Behavior and Inhibition"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Avaliação do efeito do óxido de grafeno na eletrodeposição de estanho",
+      "ano": 2026,
+      "url": "https://doi.org/10.29327/9786527222170.1315408",
+      "quantico": false
+     },
+     "relevancia": 24
     },
     {
      "id": "A5136676327",
@@ -16527,27 +16543,7 @@
      "ultimoAno": 2026,
      "temas": [
       "Fault Detection and Control Systems",
-      "Engineering and Materials Science Studies"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Development and implementation of a mathematical model for predicting zinc coating mass in continuous hot-dip galvanizing plants",
-      "ano": 2026,
-      "url": "https://doi.org/10.4322/2176-1523.20263405",
-      "quantico": false
-     },
-     "relevancia": 21
-    },
-    {
-     "id": "A5114273939",
-     "nome": "Rodrigo Carvalho de Paula",
-     "orcid": "",
-     "trabalhos": 1,
-     "ultimoAno": 2026,
-     "temas": [
-      "Fault Detection and Control Systems",
-      "Engineering and Materials Science Studies"
+      "Automotive Lightweight Materials and Body Structures"
      ],
      "quantico": false,
      "afim": false,
@@ -16563,17 +16559,17 @@
   },
   "ref-usiminas": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:07:56.114Z",
+   "buscadoEm": "2026-12-18T22:27:37.922Z",
    "pessoas": []
   },
   "ref-arcelormittal-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:07:56.365Z",
+   "buscadoEm": "2026-12-18T22:27:38.125Z",
    "pessoas": []
   },
   "ref-unigel": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:07:56.596Z",
+   "buscadoEm": "2026-12-18T22:27:38.328Z",
    "pessoas": []
   },
   "ref-dow-brasil": {
@@ -16583,88 +16579,27 @@
     "tipo": "company",
     "trabalhos": 114
    },
-   "buscadoEm": "2026-11-18T18:07:57.712Z",
+   "buscadoEm": "2026-12-18T22:27:38.328Z",
    "pessoas": [
     {
-     "id": "A5115894499",
-     "nome": "Luiz Cláudio Santos",
-     "orcid": "0009-0000-8114-6834",
-     "trabalhos": 1,
-     "ultimoAno": 2024,
-     "temas": [
-      "Electric Motor Design and Analysis",
-      "Electric Power Systems and Control"
-     ],
-     "quantico": false,
-     "afim": true,
-     "destaque": {
-      "titulo": "SYNC or ASYNC – How to Start a Synchronous Motor Driving a Reciprocating Compressor",
-      "ano": 2024,
-      "url": "https://doi.org/10.1109/pcic47799.2024.10832355",
-      "quantico": false
-     },
-     "relevancia": 25,
-     "orcidVistoEm": "2026-11-18T18:07:59.178Z"
-    },
-    {
-     "id": "A5144286371",
-     "nome": "Alex Salvoni",
+     "id": "A5038694509",
+     "nome": "Felipe Dantas Barbosa",
      "orcid": "",
      "trabalhos": 1,
-     "ultimoAno": 2026,
+     "ultimoAno": 2025,
      "temas": [
-      "Dental Implant Techniques and Outcomes",
-      "Dental materials and restorations"
+      "Polymer crystallization and properties",
+      "Waste Management and Recycling"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "A Novel 2-Piece Zygoma Extension System for Optimizing Prosthetic Emergence in the Atrophic Maxilla: A 3-Case Clinical Series",
-      "ano": 2026,
-      "url": "https://doi.org/10.1563/aaid-joi-d-25-00268",
+      "titulo": "Recycling of PE / PA / EVOH Multilayer Flexible Packaging Films via Reactive Compatibilization",
+      "ano": 2025,
+      "url": "https://doi.org/10.1002/app.57332",
       "quantico": false
      },
-     "relevancia": 21
-    },
-    {
-     "id": "A5089762893",
-     "nome": "S. Arruda",
-     "orcid": "",
-     "trabalhos": 1,
-     "ultimoAno": 2026,
-     "temas": [
-      "Hair Growth and Disorders",
-      "Nail Diseases and Treatments"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "0402 Trichoscopic interpretation of perifollicular pigmented network patterns is essential for diagnosing lymphocytic cicatricial alopecias",
-      "ano": 2026,
-      "url": "https://doi.org/10.1016/j.jid.2026.06.433",
-      "quantico": false
-     },
-     "relevancia": 21
-    },
-    {
-     "id": "A5070680272",
-     "nome": "Carolina Carvalho Silva",
-     "orcid": "",
-     "trabalhos": 1,
-     "ultimoAno": 2026,
-     "temas": [
-      "Chemotherapy-induced cardiotoxicity and mitigation",
-      "Innovations in Medical Education"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Global disparities and future directions in cardio-oncology training: an international survey of cardiology trainees from the international cardio-oncology society",
-      "ano": 2026,
-      "url": "https://doi.org/10.1186/s40959-025-00419-1",
-      "quantico": false
-     },
-     "relevancia": 21
+     "relevancia": 17
     },
     {
      "id": "A5005543779",
@@ -16727,86 +16662,6 @@
      "relevancia": 13
     },
     {
-     "id": "A5103125798",
-     "nome": "Marjorie Costa ARGOLLO",
-     "orcid": "0000-0001-9867-8861",
-     "trabalhos": 1,
-     "ultimoAno": 2024,
-     "temas": [
-      "Inflammatory Bowel Disease",
-      "Ocular Diseases and Behçet’s Syndrome"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "P74 Improvement in inflammatory biomarkers through week-12 in guselkumab-treated patients with moderately-to-severely active ulcerative colitis: results from phase-3 QUASAR induction study",
-      "ano": 2024,
-      "url": "https://doi.org/10.1136/gutjnl-2024-bsg.156",
-      "quantico": false
-     },
-     "relevancia": 13
-    },
-    {
-     "id": "A5041796542",
-     "nome": "Anna Moraes de Luna Freire Vargas",
-     "orcid": "",
-     "trabalhos": 1,
-     "ultimoAno": 2024,
-     "temas": [
-      "Spinal Dysraphism and Malformations",
-      "Congenital Anomalies and Fetal Surgery"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Length of hysterotomy for fetal spina bifida repair is associated with prematurity risk",
-      "ano": 2024,
-      "url": "https://doi.org/10.1002/pd.6547",
-      "quantico": false
-     },
-     "relevancia": 13
-    },
-    {
-     "id": "A5101320064",
-     "nome": "Marcelo O. L. Filippo",
-     "orcid": "",
-     "trabalhos": 1,
-     "ultimoAno": 2024,
-     "temas": [
-      "Spinal Dysraphism and Malformations",
-      "Congenital Anomalies and Fetal Surgery"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Length of hysterotomy for fetal spina bifida repair is associated with prematurity risk",
-      "ano": 2024,
-      "url": "https://doi.org/10.1002/pd.6547",
-      "quantico": false
-     },
-     "relevancia": 13
-    },
-    {
-     "id": "A5022785409",
-     "nome": "Cleisson Fábio Andrioli Peralta",
-     "orcid": "0000-0002-7279-5311",
-     "trabalhos": 1,
-     "ultimoAno": 2024,
-     "temas": [
-      "Spinal Dysraphism and Malformations",
-      "Congenital Anomalies and Fetal Surgery"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Length of hysterotomy for fetal spina bifida repair is associated with prematurity risk",
-      "ano": 2024,
-      "url": "https://doi.org/10.1002/pd.6547",
-      "quantico": false
-     },
-     "relevancia": 13
-    },
-    {
      "id": "A5088672794",
      "nome": "Ricardo Vagner Luiz",
      "orcid": "",
@@ -16823,26 +16678,6 @@
       "titulo": "New method for graphitizing polyurethane (PU) prepolymers over cellulose fiber surface and physical properties assessment on cementitious composites",
       "ano": 2022,
       "url": "https://doi.org/10.1016/j.conbuildmat.2022.129935",
-      "quantico": false
-     },
-     "relevancia": 8
-    },
-    {
-     "id": "A5047668250",
-     "nome": "Camila Campos Flôres",
-     "orcid": "",
-     "trabalhos": 2,
-     "ultimoAno": 2022,
-     "temas": [
-      "Lignin and Wood Chemistry",
-      "Polymer Foaming and Composites"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Viscoelastic polyurethane foams from unmodified kraft lignin dispersed into methoxy polyethylene glycol and palm kernel oil as partial substitutes of petroleum-based polyols",
-      "ano": 2022,
-      "url": "https://doi.org/10.21203/rs.3.rs-1171841/v1",
       "quantico": false
      },
      "relevancia": 8
@@ -16886,6 +16721,126 @@
       "quantico": false
      },
      "relevancia": 5
+    },
+    {
+     "id": "A5040776789",
+     "nome": "Mário Henrique Ferreira do Amaral Dal Pogetto",
+     "orcid": "0000-0001-7702-3751",
+     "trabalhos": 1,
+     "ultimoAno": 2022,
+     "temas": [
+      "Hemiptera Insect Studies",
+      "Insect-Plant Interactions and Control"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Detection and estimation of Mastigimas anjosi (Hemiptera: Calophyidae) populations on Cedrela fissilis trees",
+      "ano": 2022,
+      "url": "https://doi.org/10.1098/rsos.211340",
+      "quantico": false
+     },
+     "relevancia": 5
+    },
+    {
+     "id": "A5047668250",
+     "nome": "Camila Campos Flôres",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2021,
+     "temas": [
+      "Polymer Foaming and Composites",
+      "Lignin and Wood Chemistry"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Effect of Kraft lignin and palm kernel oil as substitutes of petroleum-based polyols on the properties of viscoelastic polyurethane foams",
+      "ano": 2021,
+      "url": "https://doi.org/10.1007/s10965-021-02827-0",
+      "quantico": false
+     },
+     "relevancia": 3
+    },
+    {
+     "id": "A5003471682",
+     "nome": "Thiago do Carmo Rufino",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2021,
+     "temas": [
+      "Polymer Foaming and Composites",
+      "Lignin and Wood Chemistry"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Effect of Kraft lignin and palm kernel oil as substitutes of petroleum-based polyols on the properties of viscoelastic polyurethane foams",
+      "ano": 2021,
+      "url": "https://doi.org/10.1007/s10965-021-02827-0",
+      "quantico": false
+     },
+     "relevancia": 3
+    },
+    {
+     "id": "A5078647697",
+     "nome": "Marli Silva",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2021,
+     "temas": [
+      "Antiplatelet Therapy and Cardiovascular Diseases",
+      "Platelet Disorders and Treatments"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Abstract 13782: Platelet Aggregation and Adenosine Levels Among Patients With Stable Chronic Coronary Artery Disease Taking Ticagrelor or Prasugrel",
+      "ano": 2021,
+      "url": "https://doi.org/10.1161/circ.144.suppl_1.13782",
+      "quantico": false
+     },
+     "relevancia": 3
+    },
+    {
+     "id": "A5076252713",
+     "nome": "Eduardo Oliveira Cruz",
+     "orcid": "0000-0003-3939-5719",
+     "trabalhos": 1,
+     "ultimoAno": 2020,
+     "temas": [
+      "Innovative concrete reinforcement materials",
+      "Hygrothermal properties of building materials"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Fiber cement boards modified with styrene-acrylic copolymer: An approach to address dimensional stability and cellulose fiber preservation",
+      "ano": 2020,
+      "url": "https://doi.org/10.1177/0021998320951224",
+      "quantico": false
+     },
+     "relevancia": 3
+    },
+    {
+     "id": "A5055679402",
+     "nome": "Nícolas Mazzola",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2020,
+     "temas": [
+      "Nanocomposite Films for Food Packaging",
+      "Meat and Animal Product Quality"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Packaging Design Alternatives for Meat Products",
+      "ano": 2020,
+      "url": "https://doi.org/10.5772/intechopen.88586",
+      "quantico": false
+     },
+     "relevancia": 3
     }
    ]
   },
@@ -16896,28 +16851,28 @@
     "tipo": "company",
     "trabalhos": 154
    },
-   "buscadoEm": "2026-11-18T18:08:00.388Z",
+   "buscadoEm": "2026-12-18T22:27:38.669Z",
    "pessoas": [
     {
      "id": "A5026685228",
      "nome": "Débora Cristina Castellani",
      "orcid": "",
-     "trabalhos": 7,
+     "trabalhos": 9,
      "ultimoAno": 2026,
      "temas": [
       "Oil Palm Production and Sustainability",
       "Soil Carbon and Nitrogen Dynamics",
-      "Precipitation Measurement and Analysis"
+      "Soil Management and Crop Yield"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Validation of Satellite-based and Gridded Precipitation Products for Gap-filling in Precipitation Series in the Eastern Amazon",
+      "titulo": "Soil water balance and dynamics in an oil palm and cocoa agroforestry system in the eastern Amazon based on HYDRUS-1D analysis",
       "ano": 2026,
-      "url": "https://doi.org/10.1007/s41976-026-00278-z",
+      "url": "https://doi.org/10.2478/johh-2026-0035",
       "quantico": false
      },
-     "relevancia": 39
+     "relevancia": 45
     },
     {
      "id": "A5013269209",
@@ -16941,6 +16896,27 @@
      "relevancia": 36
     },
     {
+     "id": "A5058630871",
+     "nome": "Bianca Aparecida Mangerona",
+     "orcid": "",
+     "trabalhos": 2,
+     "ultimoAno": 2026,
+     "temas": [
+      "Emotion and Mood Recognition",
+      "Climate Change Communication and Perception",
+      "Psychometric Methodologies and Testing"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Vocal signatures of solastalgia: acoustic correlates of eco-affective distress and well-being in a large Brazilian sample",
+      "ano": 2026,
+      "url": "https://doi.org/10.1038/s41598-026-74058-6",
+      "quantico": false
+     },
+     "relevancia": 24
+    },
+    {
      "id": "A5001381524",
      "nome": "Pedro Paulo Soldati",
      "orcid": "",
@@ -16953,7 +16929,7 @@
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "77103 Efficacy of a High-SPF Sunscreen in Improving Facial Hyperpigmentation and Skin Tone Homogenization in a Diverse Phototype Population",
+      "titulo": "Efficacy of a High-SPF Sunscreen in Improving Facial Hyperpigmentation and Skin Tone Homogenization in a Diverse Phototype Population",
       "ano": 2026,
       "url": "https://doi.org/10.1016/j.jaad.2026.04.768",
       "quantico": false
@@ -16973,7 +16949,7 @@
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "77103 Efficacy of a High-SPF Sunscreen in Improving Facial Hyperpigmentation and Skin Tone Homogenization in a Diverse Phototype Population",
+      "titulo": "Efficacy of a High-SPF Sunscreen in Improving Facial Hyperpigmentation and Skin Tone Homogenization in a Diverse Phototype Population",
       "ano": 2026,
       "url": "https://doi.org/10.1016/j.jaad.2026.04.768",
       "quantico": false
@@ -16993,7 +16969,7 @@
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "77103 Efficacy of a High-SPF Sunscreen in Improving Facial Hyperpigmentation and Skin Tone Homogenization in a Diverse Phototype Population",
+      "titulo": "Efficacy of a High-SPF Sunscreen in Improving Facial Hyperpigmentation and Skin Tone Homogenization in a Diverse Phototype Population",
       "ano": 2026,
       "url": "https://doi.org/10.1016/j.jaad.2026.04.768",
       "quantico": false
@@ -17013,7 +16989,7 @@
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "77103 Efficacy of a High-SPF Sunscreen in Improving Facial Hyperpigmentation and Skin Tone Homogenization in a Diverse Phototype Population",
+      "titulo": "Efficacy of a High-SPF Sunscreen in Improving Facial Hyperpigmentation and Skin Tone Homogenization in a Diverse Phototype Population",
       "ano": 2026,
       "url": "https://doi.org/10.1016/j.jaad.2026.04.768",
       "quantico": false
@@ -17033,7 +17009,7 @@
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "77103 Efficacy of a High-SPF Sunscreen in Improving Facial Hyperpigmentation and Skin Tone Homogenization in a Diverse Phototype Population",
+      "titulo": "Efficacy of a High-SPF Sunscreen in Improving Facial Hyperpigmentation and Skin Tone Homogenization in a Diverse Phototype Population",
       "ano": 2026,
       "url": "https://doi.org/10.1016/j.jaad.2026.04.768",
       "quantico": false
@@ -17053,7 +17029,7 @@
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "77103 Efficacy of a High-SPF Sunscreen in Improving Facial Hyperpigmentation and Skin Tone Homogenization in a Diverse Phototype Population",
+      "titulo": "Efficacy of a High-SPF Sunscreen in Improving Facial Hyperpigmentation and Skin Tone Homogenization in a Diverse Phototype Population",
       "ano": 2026,
       "url": "https://doi.org/10.1016/j.jaad.2026.04.768",
       "quantico": false
@@ -17074,7 +17050,7 @@
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "0938 Casearia sylvestris extract and hymenaea courbaril extract (Jatobá) suppresses UVB inducted premature cellular senescence in human dermal fibroblasts",
+      "titulo": "Casearia sylvestris extract and hymenaea courbaril extract (Jatobá) suppresses UVB inducted premature cellular senescence in human dermal fibroblasts",
       "ano": 2025,
       "url": "https://doi.org/10.1016/j.jid.2025.06.954",
       "quantico": false
@@ -17095,32 +17071,12 @@
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "0938 Casearia sylvestris extract and hymenaea courbaril extract (Jatobá) suppresses UVB inducted premature cellular senescence in human dermal fibroblasts",
+      "titulo": "Casearia sylvestris extract and hymenaea courbaril extract (Jatobá) suppresses UVB inducted premature cellular senescence in human dermal fibroblasts",
       "ano": 2025,
       "url": "https://doi.org/10.1016/j.jid.2025.06.954",
       "quantico": false
      },
      "relevancia": 23
-    },
-    {
-     "id": "A5058630871",
-     "nome": "Bianca Aparecida Mangerona",
-     "orcid": "",
-     "trabalhos": 1,
-     "ultimoAno": 2026,
-     "temas": [
-      "Psychometric Methodologies and Testing",
-      "Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Validation of the Brief Solastalgia Scale ( BSS ‐Br): Psychometric evidence of environmental distress in the Brazilian population",
-      "ano": 2026,
-      "url": "https://doi.org/10.1002/epr2.70011",
-      "quantico": false
-     },
-     "relevancia": 21
     },
     {
      "id": "A5140124042",
@@ -17135,7 +17091,7 @@
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "77103 Efficacy of a High-SPF Sunscreen in Improving Facial Hyperpigmentation and Skin Tone Homogenization in a Diverse Phototype Population",
+      "titulo": "Efficacy of a High-SPF Sunscreen in Improving Facial Hyperpigmentation and Skin Tone Homogenization in a Diverse Phototype Population",
       "ano": 2026,
       "url": "https://doi.org/10.1016/j.jaad.2026.04.768",
       "quantico": false
@@ -17155,7 +17111,7 @@
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "75399 Translational Efficacy of a Novel Depigmenting Formulation compared to Hydroquinone: From Melanogenesis Inhibition to Clinical Improvement Across Diverse Skin Phototypes",
+      "titulo": "Translational Efficacy of a Novel Depigmenting Formulation compared to Hydroquinone: From Melanogenesis Inhibition to Clinical Improvement Across Diverse Skin Phototypes",
       "ano": 2026,
       "url": "https://doi.org/10.1016/j.jaad.2026.04.1810",
       "quantico": false
@@ -17184,9 +17140,9 @@
      "relevancia": 21
     },
     {
-     "id": "A5104800540",
-     "nome": "M.D. Ganzerla",
-     "orcid": "",
+     "id": "A5005176557",
+     "nome": "Melissa Dibbernn Ganzerla",
+     "orcid": "0000-0001-8238-0809",
      "trabalhos": 2,
      "ultimoAno": 2025,
      "temas": [
@@ -17197,7 +17153,7 @@
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "0938 Casearia sylvestris extract and hymenaea courbaril extract (Jatobá) suppresses UVB inducted premature cellular senescence in human dermal fibroblasts",
+      "titulo": "Casearia sylvestris extract and hymenaea courbaril extract (Jatobá) suppresses UVB inducted premature cellular senescence in human dermal fibroblasts",
       "ano": 2025,
       "url": "https://doi.org/10.1016/j.jid.2025.06.954",
       "quantico": false
@@ -17208,67 +17164,67 @@
   },
   "ref-grupo-boticario": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:08:02.452Z",
+   "buscadoEm": "2026-12-18T22:27:40.730Z",
    "pessoas": []
   },
   "ref-klabin": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:08:02.719Z",
+   "buscadoEm": "2026-12-18T22:27:40.927Z",
    "pessoas": []
   },
   "ref-siemens-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:08:03.171Z",
+   "buscadoEm": "2026-12-18T22:27:41.143Z",
    "pessoas": []
   },
   "ref-ambev": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:08:03.908Z",
+   "buscadoEm": "2026-12-18T22:27:41.343Z",
    "pessoas": []
   },
   "ref-grupo-moura": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:08:04.133Z",
+   "buscadoEm": "2026-12-18T22:27:41.589Z",
    "pessoas": []
   },
   "ref-ceitec": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:08:04.416Z",
+   "buscadoEm": "2026-12-18T22:27:41.788Z",
    "pessoas": []
   },
   "ref-positivo-tecnologia": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:08:05.187Z",
+   "buscadoEm": "2026-12-18T22:27:42.003Z",
    "pessoas": []
   },
   "ref-lg-electronics-do-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:08:05.840Z",
+   "buscadoEm": "2026-12-18T22:27:42.225Z",
    "pessoas": []
   },
   "ref-motorola-mobility": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:08:06.198Z",
+   "buscadoEm": "2026-12-18T22:27:42.432Z",
    "pessoas": []
   },
   "ref-hp-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:08:06.733Z",
+   "buscadoEm": "2026-12-18T22:27:42.652Z",
    "pessoas": []
   },
   "ref-cti-renato-archer": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:08:07.044Z",
+   "buscadoEm": "2026-12-18T22:27:42.859Z",
    "pessoas": []
   },
   "ref-vli": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:08:07.991Z",
+   "buscadoEm": "2026-12-18T22:27:43.057Z",
    "pessoas": []
   },
   "ref-mrs-logistica": {
    "instituicao": null,
-   "buscadoEm": "2026-11-18T18:08:08.671Z",
+   "buscadoEm": "2026-12-18T22:27:43.264Z",
    "pessoas": []
   },
   "ref-localiza": {
@@ -34188,7 +34144,7 @@
    "pessoas": []
   }
  },
- "atualizadoEm": "2026-12-18T15:48:27.118Z",
+ "atualizadoEm": "2026-12-18T22:27:43.264Z",
  "fonte": "OpenAlex (produção científica e técnica) e ORCID (dados tornados públicos pelos próprios pesquisadores)",
  "versao": 3
 }

@@ -1,15 +1,15 @@
 {
- "coletadoEm": "2026-12-18T15:45:52.486Z",
+ "coletadoEm": "2026-12-18T22:26:40.952Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-18T12:45",
-  "total": 209,
-  "pessoas": 199,
+  "atualizado": "2026-12-18T19:26",
+  "total": 210,
+  "pessoas": 200,
   "instituicoes": 10,
   "ufs": 19,
-  "cidades": 76,
-  "fora": 0.631578947368421,
+  "cidades": 77,
+  "fora": 0.6333333333333333,
   "porUf": [
    {
     "uf": "PB",
@@ -42,13 +42,13 @@
     "total": 10
    },
    {
-    "uf": "GO",
-    "pessoas": 7,
+    "uf": "MG",
+    "pessoas": 8,
     "insts": 0,
-    "total": 7
+    "total": 8
    },
    {
-    "uf": "MG",
+    "uf": "GO",
     "pessoas": 7,
     "insts": 0,
     "total": 7
@@ -133,7 +133,7 @@
    },
    {
     "r": "Sudeste",
-    "n": 49
+    "n": 50
    },
    {
     "r": "Sul",
@@ -371,11 +371,11 @@
    },
    {
     "dia": "2026-12-18",
-    "n": 4,
-    "acum": 209
+    "n": 5,
+    "acum": 210
    }
   ],
-  "cad7": 34,
+  "cad7": 35,
   "prev": 12,
   "rec": 329,
   "img": 0.8770491803278688,
@@ -456,22 +456,22 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 156,
+    "n": 157,
     "b": 9
    },
    {
     "r": "IA e computação quântica",
-    "n": 155,
+    "n": 156,
     "b": 9
    },
    {
     "r": "Algoritmos e software quântico",
-    "n": 131,
+    "n": 132,
     "b": 9
    },
    {
     "r": "Otimização",
-    "n": 94,
+    "n": 95,
     "b": 9
    },
    {
@@ -491,7 +491,7 @@
    },
    {
     "r": "Simulação de moléculas e materiais",
-    "n": 49,
+    "n": 50,
     "b": 7
    },
    {
@@ -520,7 +520,7 @@
    },
    {
     "r": "Pesquisador(a)",
-    "n": 30
+    "n": 31
    },
    {
     "r": "Mestrando(a) ou doutorando(a)",
@@ -858,8 +858,8 @@
   },
   {
    "dia": "2026-12-18",
-   "cadastros": 209,
-   "pessoas": 199,
+   "cadastros": 210,
+   "pessoas": 200,
    "instituicoes": 10,
    "ufs": 19,
    "previstos": 12,
