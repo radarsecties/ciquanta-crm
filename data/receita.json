@@ -808,13 +808,13 @@
    "cnae": "8610101",
    "cnaeDesc": "Atividades de atendimento hospitalar, exceto pronto-socorro e unidades para atendimento a urgências",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Anônima Aberta",
+   "natureza": "Sociedade Anonima Aberta",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 15711360000,
    "abertura": "2003-12-16",
    "email": "",
-   "atualizadoEm": "2026-11-19T00:48:23.424Z"
+   "atualizadoEm": "2026-12-19T15:00:09.399Z"
   },
   "ref-hcor": {
    "cnpj": "60453024000128",
@@ -824,13 +824,13 @@
    "cnae": "8800600",
    "cnaeDesc": "Serviços de assistência social sem alojamento",
    "porte": "DEMAIS",
-   "natureza": "Associação Privada",
+   "natureza": "Associacao Privada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 0,
    "abertura": "1967-04-26",
    "email": "",
-   "atualizadoEm": "2026-11-19T00:48:24.821Z"
+   "atualizadoEm": "2026-12-19T15:00:10.836Z"
   },
   "ref-libbs": {
    "cnpj": "61230314000175",
@@ -840,13 +840,13 @@
    "cnae": "2121101",
    "cnaeDesc": "Fabricação de medicamentos alopáticos para uso humano",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Empresária Limitada",
+   "natureza": "Sociedade Empresaria Limitada",
    "municipio": "SAO PAULO",
    "uf": "SP",
    "capital": 1391556000,
    "abertura": "1966-07-14",
    "email": "",
-   "atualizadoEm": "2026-11-19T00:48:26.225Z"
+   "atualizadoEm": "2026-12-19T15:00:12.265Z"
   },
   "ref-john-deere-brasil": {
    "cnpj": "89674782000158",
@@ -856,13 +856,13 @@
    "cnae": "2833000",
    "cnaeDesc": "Fabricação de máquinas e equipamentos para a agricultura e pecuária, peças e acessórios, exceto para irrigação",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Empresária Limitada",
+   "natureza": "Sociedade Empresaria Limitada",
    "municipio": "HORIZONTINA",
    "uf": "RS",
    "capital": 10357474000,
    "abertura": "1978-12-14",
    "email": "",
-   "atualizadoEm": "2026-11-19T00:48:27.631Z"
+   "atualizadoEm": "2026-12-19T15:00:13.760Z"
   },
   "ref-toyota-do-brasil": {
    "cnpj": "59104760000604",
@@ -897,5 +897,5 @@
    "atualizadoEm": "2026-12-18T15:47:12.026Z"
   }
  },
- "atualizadoEm": "2026-12-18T22:27:24.230Z"
+ "atualizadoEm": "2026-12-19T15:00:16.631Z"
 }

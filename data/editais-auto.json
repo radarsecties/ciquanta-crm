@@ -1,7 +1,27 @@
 {
- "atualizadoEm": "2026-12-18T22:27:14.077Z",
+ "atualizadoEm": "2026-12-19T14:59:55.215Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
+  {
+   "id": "ed-636e6f9d0aad",
+   "titulo": "Finep lança edital de R$ 50 milhões para cooperativas de reciclagem",
+   "orgao": "Agência Brasil",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSDNlYThHTGk2RVk2OFhKeVBlejNpVTdTMl9WVG9YT3kxS1BwRVROS195akwtMTBORVVqMk9wcmtDOHFaRllnYlVSQ3FYLVNaNmFYYnVwdTI5Zi1KUW4wZG9ZWHVOZGlBVXVaRTlXU0g1b3J4ekFtaDBKbE9RYTAtdEJmQXVoTjRwRU9TYTZzVUVaMXJ4amJvU0V2RHp5blI0LXpRcXJsc1piWFp0VE5NRW5OdDhKRWFISkxwd1dn?oc=5",
+   "publicado": "2026-12-19T13:43:00.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-19T14:59:45.256Z"
+  },
+  {
+   "id": "ed-664b5b196e88",
+   "titulo": "MCTI e Finep lançam edital de R$ 50 milhões para cooperativas de catadores",
+   "orgao": "vermelho.org.br",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZTBXandhTHRtZ2JSZ3o1YkhhUTg5c0R4ZkRBMkNwWnlwemphVTV4QkhzVTBoZy1QWVAzN0FFSGxyVnJiamkzaV9WaWNGbUtvWmFFUHZCZ3ZtVXBXeUJ1SEhGWE9oTVA5cFpJanlDN2Y2V3d1V0F1V0FEaVJ4R0tCRUFQVmlZenlJY2ozdjJhcFYwWmpwc3BqWmplWm42bkMyMnJTRUVuR0JUdmdjMnc?oc=5",
+   "publicado": "2026-12-19T13:27:00.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-19T14:59:45.257Z"
+  },
   {
    "id": "ed-35f295571fde",
    "titulo": "MCTI e Finep lançam edital de R$ 50 milhões para levar tecnologia a cooperativas de catadores",
@@ -11,6 +31,16 @@
    "prazo": "",
    "fonte": "Google Notícias",
    "coletadoEm": "2026-12-18T22:27:02.208Z"
+  },
+  {
+   "id": "ed-0bc63ede4576",
+   "titulo": "Finep lança edital de R$ 50 milhões para desenvolver tecnologias em cooperativas de catadores",
+   "orgao": "Um só Planeta",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZXBFQUZNOTVzNFFDRFBwRVdpVlpzMUxLZUQ3bG8yT0pieHFKSUpJZ1Q5QlJUM2RqRlllWVFzYUR5cmRTZ0FfS0RPR1Q5dnd5VmFTTzVkMEtmMUJKY1RKMWNNbkdNa294bkt3SGVxQVo4d3J0V0N3U0IwQ0RKVzl0bTl4R3NNMXVIR21KRTJBZnd4VkdaWjNHcEd5LXJ2cFNlSC1pWWl5Rk9BY290TTU3R3VsNjFia2c2SEFwRFExRzNnYTBFcFJWSUliQk9vZEZMdFFiLXp2X2JnejVFY0tWb3YxWUFTVnF40gH3AUFVX3lxTE1tNnpfNXhpRUlrQUczTXBFMHpfRHlqT2JGb3hZb19RbXZFdmh0WHgtaGFocTlLSExBblhNMUJyNFRWdVIwVVE5OEVBdU1iSV9FMTZGdGU4THlqY3VaWWgtaXNfeFFDSzEtNURDclR0MWFYRlNCb1Q1U2o4QjVsLW9Sd2paQWIzUkhNN1Y0RE5qMm8wTHZnd2szS1dZdGdpeUpzOHdxM1F1MXFlUUlCbGZpdUNzTWVpZk83V0VSTFlIX2dhUFgwNy1XTHZUcVhXNHJGSG1IS2lVWExOOGIzMXJzZ2p5Vl9zblZPSHRvUXhoNkh2VjhBcnM?oc=5",
+   "publicado": "2026-12-18T20:06:09.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-19T14:59:43.330Z"
   },
   {
    "id": "ed-c5b4df6a2e29",

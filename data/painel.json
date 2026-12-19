@@ -1,15 +1,15 @@
 {
- "coletadoEm": "2026-12-18T22:26:40.952Z",
+ "coletadoEm": "2026-12-19T14:59:21.761Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-18T19:26",
-  "total": 210,
-  "pessoas": 200,
+  "atualizado": "2026-12-19T11:59",
+  "total": 212,
+  "pessoas": 202,
   "instituicoes": 10,
-  "ufs": 19,
-  "cidades": 77,
-  "fora": 0.6333333333333333,
+  "ufs": 20,
+  "cidades": 79,
+  "fora": 0.6367924528301887,
   "porUf": [
    {
     "uf": "PB",
@@ -108,16 +108,22 @@
     "total": 3
    },
    {
+    "uf": "SE",
+    "pessoas": 3,
+    "insts": 0,
+    "total": 3
+   },
+   {
     "uf": "PA",
     "pessoas": 2,
     "insts": 0,
     "total": 2
    },
    {
-    "uf": "SE",
-    "pessoas": 2,
+    "uf": "ES",
+    "pessoas": 1,
     "insts": 0,
-    "total": 2
+    "total": 1
    },
    {
     "uf": "MS",
@@ -129,11 +135,11 @@
   "regioes": [
    {
     "r": "Nordeste",
-    "n": 117
+    "n": 118
    },
    {
     "r": "Sudeste",
-    "n": 50
+    "n": 51
    },
    {
     "r": "Sul",
@@ -371,22 +377,21 @@
    },
    {
     "dia": "2026-12-18",
-    "n": 5,
-    "acum": 210
+    "n": 6,
+    "acum": 211
+   },
+   {
+    "dia": "2026-12-19",
+    "n": 1,
+    "acum": 212
    }
   ],
-  "cad7": 35,
-  "prev": 12,
+  "cad7": 34,
+  "prev": 8,
   "rec": 329,
   "img": 0.8770491803278688,
   "not": 0.7049180327868853,
   "sessoes": [
-   {
-    "data": "2026-12-18",
-    "hora": "15:30",
-    "conf": 0,
-    "pend": 4
-   },
    {
     "data": "2026-12-24",
     "hora": "15:30",
@@ -408,7 +413,7 @@
   ],
   "exp": [
    29,
-   89,
+   91,
    72
   ],
   "atuantesUf": [
@@ -456,22 +461,22 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 157,
+    "n": 158,
     "b": 9
    },
    {
     "r": "IA e computação quântica",
-    "n": 156,
+    "n": 158,
     "b": 9
    },
    {
     "r": "Algoritmos e software quântico",
-    "n": 132,
+    "n": 133,
     "b": 9
    },
    {
     "r": "Otimização",
-    "n": 95,
+    "n": 96,
     "b": 9
    },
    {
@@ -491,12 +496,12 @@
    },
    {
     "r": "Simulação de moléculas e materiais",
-    "n": 50,
+    "n": 51,
     "b": 7
    },
    {
     "r": "Materiais quânticos",
-    "n": 51,
+    "n": 52,
     "b": 3
    },
    {
@@ -508,7 +513,7 @@
   "categorias": [
    {
     "r": "Estudante de graduação",
-    "n": 54
+    "n": 55
    },
    {
     "r": "Profissional da indústria",
@@ -532,7 +537,7 @@
    },
    {
     "r": "Pós-doutorando(a)",
-    "n": 2
+    "n": 3
    }
   ],
   "escolaridade": [
@@ -863,6 +868,15 @@
    "instituicoes": 10,
    "ufs": 19,
    "previstos": 12,
+   "recebidos": 329
+  },
+  {
+   "dia": "2026-12-19",
+   "cadastros": 212,
+   "pessoas": 202,
+   "instituicoes": 10,
+   "ufs": 20,
+   "previstos": 8,
    "recebidos": 329
   }
  ]
