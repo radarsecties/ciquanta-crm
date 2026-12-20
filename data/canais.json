@@ -1809,7 +1809,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-20T15:16:46.078Z"
   },
   "ref-motorola-mobility": {
    "verificadoEm": "2026-11-18T01:20:02.900Z",
@@ -2031,7 +2032,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-20T15:16:46.182Z"
   },
   "ref-bosch-brasil": {
    "verificadoEm": "2026-11-18T01:20:24.014Z",
@@ -4393,7 +4395,57 @@
    "emails": [],
    "status": "ok",
    "buscaWebEm": "2026-12-17T22:31:46.218Z"
+  },
+  "ref-qi-tech": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-20T15:16:46.265Z"
+  },
+  "ref-dock": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-20T15:16:46.352Z"
+  },
+  "ref-c6-bank": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-20T15:16:46.438Z"
+  },
+  "ref-picpay": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-20T15:16:46.520Z"
+  },
+  "ref-banco-pan": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-20T15:16:46.601Z"
+  },
+  "ref-banrisul": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-20T15:16:46.688Z"
+  },
+  "ref-brb": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-20T15:16:46.775Z"
+  },
+  "ref-creditas": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-20T15:16:46.871Z"
+  },
+  "ref-cobli": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-20T15:16:46.957Z"
+  },
+  "ref-frete-com": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-20T15:16:47.042Z"
   }
  },
- "atualizadoEm": "2026-12-19T15:01:02.684Z"
+ "atualizadoEm": "2026-12-20T15:16:47.123Z"
 }

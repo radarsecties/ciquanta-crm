@@ -21156,7 +21156,7 @@
   },
   "ref-consecti": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T00:50:25.767Z",
+   "buscadoEm": "2026-12-20T15:15:58.530Z",
    "pessoas": []
   },
   "ref-fapemig": {
@@ -21166,13 +21166,35 @@
     "tipo": "government",
     "trabalhos": 964
    },
-   "buscadoEm": "2026-11-19T00:50:26.011Z",
+   "buscadoEm": "2026-12-20T15:15:58.530Z",
    "pessoas": [
     {
+     "id": "A5044079113",
+     "nome": "Karla Gonçalves Macedo",
+     "orcid": "0000-0002-2595-6661",
+     "trabalhos": 7,
+     "ultimoAno": 2025,
+     "temas": [
+      "Corporate Social Responsibility and Sustainability",
+      "Environmental Sustainability in Business",
+      "Robotic Process Automation Applications"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "IMPACTO DAS TECNOLOGIAS DE INFORMAÇÃO E COMUNICAÇÃO NAS PRÁTICAS CONTÁBEIS E ADMINISTRATIVAS",
+      "ano": 2025,
+      "url": "https://doi.org/10.54751/revistafoco.v18n5-070",
+      "quantico": false
+     },
+     "relevancia": 35,
+     "orcidVistoEm": "2026-12-20T15:15:59.479Z"
+    },
+    {
      "id": "A5019604899",
-     "nome": "MARCELO PESSOA",
+     "nome": "Marcelo Pessoa",
      "orcid": "0000-0002-9193-4604",
-     "trabalhos": 4,
+     "trabalhos": 5,
      "ultimoAno": 2026,
      "temas": [
       "Linguistics and Language Studies",
@@ -21187,70 +21209,92 @@
       "url": "https://doi.org/10.54899/dcs.v23i92.6333",
       "quantico": false
      },
-     "relevancia": 30,
-     "orcidVistoEm": "2026-11-19T00:50:47.802Z"
+     "relevancia": 33,
+     "orcidVistoEm": "2026-12-20T15:15:59.838Z"
+    },
+    {
+     "id": "A5126279477",
+     "nome": "Felipe Antunes",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "Hearing, Cochlea, Tinnitus, Genetics",
+      "EEG and Brain-Computer Interfaces"
+     ],
+     "quantico": false,
+     "afim": true,
+     "destaque": {
+      "titulo": "DESENVOLVIMENTO DE UM DETECTOR OBJETIVO DE RESPOSTA UTILIZANDO APRENDIZADO DE MÁQUINA",
+      "ano": 2026,
+      "url": "https://doi.org/10.29327/9786527222224.1356580",
+      "quantico": false
+     },
+     "relevancia": 33
+    },
+    {
+     "id": "A5073838004",
+     "nome": "Rodrigo Franklin Frogeri",
+     "orcid": "0000-0002-7545-7529",
+     "trabalhos": 6,
+     "ultimoAno": 2025,
+     "temas": [
+      "International Relations in Latin America",
+      "Brazilian History and Foreign Policy",
+      "Cross-Border Cooperation and Integration"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Bridging Oceans: Exploring South America’s Regional Integration Through the Bioceanic Corridor",
+      "ano": 2025,
+      "url": "https://doi.org/10.1007/978-981-95-1169-3_28",
+      "quantico": false
+     },
+     "relevancia": 32,
+     "orcidVistoEm": "2026-12-20T15:16:00.234Z"
     },
     {
      "id": "A5064033951",
      "nome": "Vanessa Oliveira Fagundes",
      "orcid": "0000-0002-8018-8490",
-     "trabalhos": 3,
-     "ultimoAno": 2026,
-     "temas": [
-      "Science and Science Education",
-      "Communication and COVID-19 Impact",
-      "Vaccine Coverage and Hesitancy"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "The politics of (mis)trust: reframing science communication in a polarized Brazil",
-      "ano": 2026,
-      "url": "https://doi.org/10.22323/330620251028234941",
-      "quantico": false
-     },
-     "relevancia": 27
-    },
-    {
-     "id": "A5027109384",
-     "nome": "Joyce Assunção Barros",
-     "orcid": "0000-0003-0845-9484",
-     "trabalhos": 3,
-     "ultimoAno": 2026,
-     "temas": [
-      "Palliative and Oncologic Care",
-      "Palliative Care and End-of-Life Issues"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Educational intervention for nursing professionals on palliative care: quasi-experimental study",
-      "ano": 2026,
-      "url": "https://doi.org/10.1590/1518-8345.8026.4822",
-      "quantico": false
-     },
-     "relevancia": 27
-    },
-    {
-     "id": "A5044079113",
-     "nome": "Karla Gonçalves Macedo",
-     "orcid": "0000-0002-2595-6661",
      "trabalhos": 4,
+     "ultimoAno": 2026,
+     "temas": [
+      "Climate Change Communication and Perception",
+      "Misinformation and Its Impacts",
+      "Science and Science Education"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Medo de mudanças climáticas em conteúdos desinformativos no Facebook, Instagram e TikTok no Brasil",
+      "ano": 2026,
+      "url": "https://doi.org/10.22323/151620260725063511",
+      "quantico": false
+     },
+     "relevancia": 30,
+     "orcidVistoEm": "2026-12-20T15:16:00.594Z"
+    },
+    {
+     "id": "A5054021474",
+     "nome": "Fernando Agostinho Dzeco",
+     "orcid": "",
+     "trabalhos": 1,
      "ultimoAno": 2025,
      "temas": [
-      "Corporate Social Responsibility and Sustainability",
-      "Environmental Sustainability in Business",
-      "Digital Marketing and Social Media"
+      "Anaerobic Digestion and Biogas Production",
+      "Municipal Solid Waste Management"
      ],
      "quantico": false,
-     "afim": false,
+     "afim": true,
      "destaque": {
-      "titulo": "A RELEVÂNCIA DAS ESTRATÉGIAS DO MARKETING DIGITAL PARA AS ORGANIZAÇÕES CONTEMPORÂNEAS",
+      "titulo": "Manure of Animals for Generation of Electricity and Production of Combustive (Vehicle Natural Gas) at Chitima District /Tete Province in Mozambique",
       "ano": 2025,
-      "url": "https://doi.org/10.54751/revistafoco.v18n4-108",
+      "url": "https://doi.org/10.38124/ijisrt/25aug1636",
       "quantico": false
      },
-     "relevancia": 26
+     "relevancia": 29
     },
     {
      "id": "A5070439508",
@@ -21271,89 +21315,67 @@
       "quantico": false
      },
      "relevancia": 25,
-     "orcidVistoEm": "2026-11-19T00:50:48.149Z"
+     "orcidVistoEm": "2026-12-20T15:16:00.939Z"
     },
     {
-     "id": "A5073838004",
-     "nome": "Rodrigo Franklin Frogeri",
-     "orcid": "0000-0002-7545-7529",
-     "trabalhos": 3,
-     "ultimoAno": 2025,
+     "id": "A5152844081",
+     "nome": "Igor Henrique de Aguiar Leite",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
      "temas": [
-      "International Relations in Latin America",
-      "Brazilian History and Foreign Policy",
-      "World Systems and Global Transformations"
+      "Body Composition Measurement Techniques",
+      "Sports Performance and Training"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Multi-Dimensional and Mutually Beneficial Relationship: Five Decades of Diplomacy Between China and Brazil (1974–2024)",
-      "ano": 2025,
-      "url": "https://doi.org/10.1007/978-981-95-1169-3_50",
+      "titulo": "Development of predictive equations for estimating regional cross-sectional areas of the quadriceps femoris in untrained young women using anthropometric measurements",
+      "ano": 2026,
+      "url": "https://doi.org/10.32098/mltj_2026_7534",
       "quantico": false
      },
-     "relevancia": 23
+     "relevancia": 21
     },
     {
-     "id": "A5057775093",
-     "nome": "Dayane Abreu Ribeiro",
-     "orcid": "0000-0001-8359-1544",
-     "trabalhos": 3,
-     "ultimoAno": 2025,
+     "id": "A5104330226",
+     "nome": "Ricardo de Oliveira Ramalho",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
      "temas": [
-      "Urinary Bladder and Prostate Research",
-      "Health Education and Validation",
-      "Sexual function and dysfunction studies"
+      "Education for Peace and Conflict Resolution",
+      "Inclusive Education and Diversity"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Validade e confiabilidade da versão brasileira do módulo Problemas Sexuais Masculinos Associados a Sintomas do Trato Urinário Inferior do questionário Consulta Internacional sobre Incontinência",
-      "ano": 2025,
-      "url": "https://doi.org/10.1590/1518-8345.7481.4546",
+      "titulo": "MEDIAÇÃO DIALÓGICA E INCLUSÃO ESCOLAR: ESTRATÉGIAS PARA A GESTÃO DE CONFLITOS EM AMBIENTES EDUCACIONAIS DIVERSOS",
+      "ano": 2026,
+      "url": "https://doi.org/10.70773/revistatopicos/782437851",
       "quantico": false
      },
-     "relevancia": 23
+     "relevancia": 21
     },
     {
-     "id": "A5074190552",
-     "nome": "Rafael Lopes Chaves",
-     "orcid": "0000-0002-7014-6705",
-     "trabalhos": 3,
-     "ultimoAno": 2025,
+     "id": "A5157374583",
+     "nome": "Phablo Lemes",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
      "temas": [
-      "COVID-19 and Mental Health",
-      "Student Stress and Coping"
+      "Education Pedagogy and Practices",
+      "Race, Identity, and Education in Brazil"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Características definidoras preditoras de desordens de saúde mental entre estudantes de graduação na era pós-COVID-19: estudo transversal multicêntrico",
-      "ano": 2025,
-      "url": "https://doi.org/10.1590/1518-8345.7741.4672",
+      "titulo": "ENTRE DATAS E DIREITOS: calendário social como instrumento de educação para a cidadania",
+      "ano": 2026,
+      "url": "https://openalex.org/W7220622668",
       "quantico": false
      },
-     "relevancia": 23
-    },
-    {
-     "id": "A5066224521",
-     "nome": "Bárbara Guimarães Lourenço",
-     "orcid": "0000-0003-2417-8666",
-     "trabalhos": 3,
-     "ultimoAno": 2025,
-     "temas": [
-      "COVID-19 and Mental Health",
-      "Student Stress and Coping"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Características definidoras preditoras de desordens de saúde mental entre estudantes de graduação na era pós-COVID-19: estudo transversal multicêntrico",
-      "ano": 2025,
-      "url": "https://doi.org/10.1590/1518-8345.7741.4672",
-      "quantico": false
-     },
-     "relevancia": 23
+     "relevancia": 21
     },
     {
      "id": "A5064144808",
@@ -21376,105 +21398,84 @@
      "relevancia": 21
     },
     {
-     "id": "A5120953920",
-     "nome": "Marcelo PESSOA",
-     "orcid": "0000-0002-9193-4604",
+     "id": "A5027109384",
+     "nome": "Joyce Assunção Barros",
+     "orcid": "0000-0003-0845-9484",
      "trabalhos": 1,
      "ultimoAno": 2026,
      "temas": [
-      "University Challenges and Reforms",
-      "Critical and Liberation Pedagogy"
+      "Palliative and Oncologic Care",
+      "Palliative Care and End-of-Life Issues"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "DIATRIBE SOBRE O LIVRO ‘LAVAGEM CEREBRAL’",
+      "titulo": "Educational intervention for nursing professionals on palliative care: quasi-experimental study",
       "ano": 2026,
-      "url": "https://doi.org/10.33726/akedia2447-7656v18a122026p40a48",
+      "url": "https://doi.org/10.1590/1518-8345.8026.4821",
       "quantico": false
      },
      "relevancia": 21
     },
     {
-     "id": "A5024705955",
-     "nome": "Isaar Soares de CARVALHO",
+     "id": "A5152621988",
+     "nome": "Júlia Virgínia Vieira",
      "orcid": "",
      "trabalhos": 1,
      "ultimoAno": 2026,
      "temas": [
-      "Legal and Social Philosophy",
-      "Philosophy and Historical Thought"
+      "Mining and Resource Management",
+      "Regional Economic Trends and Sectoral Structure"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "RESGATANDO OS CONCEITOS BÁSICOS DO POSITIVISMO",
+      "titulo": "Do boom das commodities ao período atual: encadeamentos produtivos da mineração em Ouro Preto, Mariana e Itabirito (MG)",
       "ano": 2026,
-      "url": "https://doi.org/10.33726/akedia2447-7656y12v18isc20262p77a85",
+      "url": "https://doi.org/10.29327/x-encontro-de-economia-industrial-e-inovacao-enei.1818293",
       "quantico": false
      },
      "relevancia": 21
     },
     {
-     "id": "A5015240632",
-     "nome": "Giseli Mendes Rennó",
-     "orcid": "0000-0002-7359-4239",
-     "trabalhos": 2,
-     "ultimoAno": 2025,
+     "id": "A5041113811",
+     "nome": "Fernanda Faria Silva",
+     "orcid": "0000-0003-0871-4502",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
      "temas": [
-      "Maternal and Perinatal Health Interventions",
-      "Maternal and Neonatal Healthcare"
+      "Mining and Resource Management",
+      "Regional Economic Trends and Sectoral Structure"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Facilidades e dificuldades para a assistência humanizada no trabalho de parto e parto",
-      "ano": 2025,
-      "url": "https://openalex.org/W7220035807",
+      "titulo": "Do boom das commodities ao período atual: encadeamentos produtivos da mineração em Ouro Preto, Mariana e Itabirito (MG)",
+      "ano": 2026,
+      "url": "https://doi.org/10.29327/x-encontro-de-economia-industrial-e-inovacao-enei.1818293",
       "quantico": false
      },
-     "relevancia": 20
+     "relevancia": 21
     },
     {
-     "id": "A5154377670",
-     "nome": "Cristiane Giffoni Braga",
+     "id": "A5014257560",
+     "nome": "Melquesedeque Sage Brilhante",
      "orcid": "",
-     "trabalhos": 2,
-     "ultimoAno": 2025,
+     "trabalhos": 1,
+     "ultimoAno": 2026,
      "temas": [
-      "Cultural Competency in Health Care",
-      "Criminal Justice and Corrections Analysis",
-      "Education and Critical Thinking Development"
+      "Mining and Resource Management",
+      "Regional Economic Trends and Sectoral Structure"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Enfermagem transcultural crenças e valores dos presidiários em uma Associação de Proteção e Assistência ao Condenado (APAC) no Sul de Minas Gerais",
-      "ano": 2025,
-      "url": "https://openalex.org/W7220041824",
+      "titulo": "Do boom das commodities ao período atual: encadeamentos produtivos da mineração em Ouro Preto, Mariana e Itabirito (MG)",
+      "ano": 2026,
+      "url": "https://doi.org/10.29327/x-encontro-de-economia-industrial-e-inovacao-enei.1818293",
       "quantico": false
      },
-     "relevancia": 20
-    },
-    {
-     "id": "A5004067043",
-     "nome": "Viviane Lopes Vimieiro",
-     "orcid": "0000-0001-6500-1344",
-     "trabalhos": 3,
-     "ultimoAno": 2024,
-     "temas": [
-      "Infection Control and Ventilation",
-      "Infection Control in Healthcare"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Reuse of N95/PFF2 masks in clinical practice: morphological and structural analysis",
-      "ano": 2024,
-      "url": "https://doi.org/10.1590/1518-8345.7045.4209",
-      "quantico": false
-     },
-     "relevancia": 19
+     "relevancia": 21
     }
    ]
   },
@@ -21485,8 +21486,52 @@
     "tipo": "facility",
     "trabalhos": 1062
    },
-   "buscadoEm": "2026-11-19T00:50:48.797Z",
+   "buscadoEm": "2026-12-20T15:16:01.239Z",
    "pessoas": [
+    {
+     "id": "A5032600704",
+     "nome": "Leonardo Nimrichter",
+     "orcid": "0000-0001-9281-6856",
+     "trabalhos": 10,
+     "ultimoAno": 2026,
+     "temas": [
+      "Antifungal resistance and susceptibility",
+      "Extracellular vesicles in disease",
+      "Fungal Infections and Studies"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Quercetin as a potential contributor to the antifungal activity of Schinus terebinthifolius against Sporothrix spp.",
+      "ano": 2026,
+      "url": "https://doi.org/10.1128/spectrum.01726-26",
+      "quantico": false
+     },
+     "relevancia": 48,
+     "orcidVistoEm": "2026-12-20T15:16:02.355Z"
+    },
+    {
+     "id": "A5068855331",
+     "nome": "André Luis Souza dos Santos",
+     "orcid": "0000-0003-0821-8592",
+     "trabalhos": 10,
+     "ultimoAno": 2026,
+     "temas": [
+      "Antifungal resistance and susceptibility",
+      "Fungal Infections and Studies",
+      "Fungal and yeast genetics research"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Integrating Antifungal Susceptibility, Toxicological and ADMET Profiling Reveals Imidazolium Salts as Promising Therapeutic Candidates Against Medically Relevant Drug-Resistant Candida Species",
+      "ano": 2026,
+      "url": "https://doi.org/10.3390/jof12120930",
+      "quantico": false
+     },
+     "relevancia": 48,
+     "orcidVistoEm": "2026-12-20T15:16:02.700Z"
+    },
     {
      "id": "A5088346012",
      "nome": "Susana Frasés",
@@ -21507,172 +21552,84 @@
       "quantico": false
      },
      "relevancia": 48,
-     "orcidVistoEm": "2026-11-19T00:50:51.061Z"
-    },
-    {
-     "id": "A5068855331",
-     "nome": "André Luis Souza dos Santos",
-     "orcid": "0000-0003-0821-8592",
-     "trabalhos": 11,
-     "ultimoAno": 2026,
-     "temas": [
-      "Antifungal resistance and susceptibility",
-      "Fungal Infections and Studies",
-      "Fungal and yeast genetics research"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "1,10-Phenanthroline-5,6-dione as Workable Platform to Build Drug Candidates with Antimicrobial Action: Advances to Date",
-      "ano": 2026,
-      "url": "https://doi.org/10.3390/ddc5040052",
-      "quantico": false
-     },
-     "relevancia": 48,
-     "orcidVistoEm": "2026-11-19T00:50:51.373Z"
-    },
-    {
-     "id": "A5032600704",
-     "nome": "Leonardo Nimrichter",
-     "orcid": "0000-0001-9281-6856",
-     "trabalhos": 9,
-     "ultimoAno": 2026,
-     "temas": [
-      "Antifungal resistance and susceptibility",
-      "Extracellular vesicles in disease",
-      "Fungal Infections and Studies"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Extracellular vesicles released by Candida albicans yeast cells impact candidiasis lethality in insect and murine models",
-      "ano": 2026,
-      "url": "https://doi.org/10.1128/msphere.00233-26",
-      "quantico": false
-     },
-     "relevancia": 45,
-     "orcidVistoEm": "2026-11-19T00:50:51.710Z"
+     "orcidVistoEm": "2026-12-20T15:16:03.053Z"
     },
     {
      "id": "A5091702477",
-     "nome": "Marta H. Branquinha",
+     "nome": "Marta Helena Branquinha",
      "orcid": "0000-0002-9752-8148",
-     "trabalhos": 9,
+     "trabalhos": 8,
      "ultimoAno": 2026,
      "temas": [
       "Antifungal resistance and susceptibility",
       "Fungal and yeast genetics research",
-      "Fungal Plant Pathogen Control"
+      "Antimicrobial agents and applications"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "1,10-Phenanthroline-5,6-dione as Workable Platform to Build Drug Candidates with Antimicrobial Action: Advances to Date",
+      "titulo": "Integrating Antifungal Susceptibility, Toxicological and ADMET Profiling Reveals Imidazolium Salts as Promising Therapeutic Candidates Against Medically Relevant Drug-Resistant Candida Species",
       "ano": 2026,
-      "url": "https://doi.org/10.3390/ddc5040052",
+      "url": "https://doi.org/10.3390/jof12120930",
       "quantico": false
      },
-     "relevancia": 45,
-     "orcidVistoEm": "2026-11-19T00:50:52.066Z"
+     "relevancia": 42,
+     "orcidVistoEm": "2026-12-20T15:16:03.396Z"
     },
     {
      "id": "A5005930546",
-     "nome": "Allan Jefferson Guimaraes",
+     "nome": "Allan J. Guimarães",
      "orcid": "0000-0002-2856-9667",
      "trabalhos": 7,
      "ultimoAno": 2026,
      "temas": [
       "Antifungal resistance and susceptibility",
-      "Fungal Infections and Studies",
+      "Synthesis and Characterization of Heterocyclic Compounds",
       "Yeasts and Rust Fungi Studies"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Eco-phenotypic characterization of Candida palmioleophila from poultry litter and marine environments: implications for One Health",
+      "titulo": "Activity of triazolic acylhydrazones against the emerging multidrug-resistant fungus Candidozyma auris (Candida auris)",
       "ano": 2026,
-      "url": "https://doi.org/10.1007/s00203-026-05260-3",
+      "url": "https://doi.org/10.1186/s12866-026-05765-3",
       "quantico": false
      },
      "relevancia": 39,
-     "orcidVistoEm": "2026-11-19T00:50:52.446Z"
+     "orcidVistoEm": "2026-12-20T15:16:03.744Z"
+    },
+    {
+     "id": "A5044224749",
+     "nome": "Lucimar Ferreira Kneipp",
+     "orcid": "0000-0002-3507-4689",
+     "trabalhos": 4,
+     "ultimoAno": 2026,
+     "temas": [
+      "Antifungal resistance and susceptibility",
+      "Fungal Infections and Studies",
+      "Metal complexes synthesis and properties"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "1,10-Phenanthroline-5,6-dione as Workable Platform to Build Drug Candidates with Antimicrobial Action: Advances to Date",
+      "ano": 2026,
+      "url": "https://doi.org/10.3390/ddc5040052",
+      "quantico": false
+     },
+     "relevancia": 30,
+     "orcidVistoEm": "2026-12-20T15:16:04.083Z"
     },
     {
      "id": "A5045287507",
      "nome": "Carlos Adam Conte‐Júnior",
      "orcid": "0000-0001-6133-5080",
-     "trabalhos": 5,
+     "trabalhos": 3,
      "ultimoAno": 2026,
      "temas": [
       "Nanocomposite Films for Food Packaging",
       "Postharvest Quality and Shelf Life Management",
       "Agriculture Sustainability and Environmental Impact"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "From structural biopolymers to bioactive compounds: Watermelon by-products as integrated resources for food packaging",
-      "ano": 2026,
-      "url": "https://doi.org/10.1016/j.tifs.2026.106234",
-      "quantico": false
-     },
-     "relevancia": 33,
-     "orcidVistoEm": "2026-11-19T00:50:52.810Z"
-    },
-    {
-     "id": "A5006981037",
-     "nome": "Ana Acácia S. Pinheiro",
-     "orcid": "0000-0002-3894-1645",
-     "trabalhos": 4,
-     "ultimoAno": 2026,
-     "temas": [
-      "Acute Kidney Injury Research",
-      "Chronic Kidney Disease and Diabetes",
-      "Renin-Angiotensin System Studies"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Antiproteinuric effect of dapagliflozin attenuates tubule-interstitial injury development in subclinical acute kidney injury animal model",
-      "ano": 2026,
-      "url": "https://doi.org/10.3389/fphar.2026.1899334",
-      "quantico": false
-     },
-     "relevancia": 30,
-     "orcidVistoEm": "2026-11-19T00:50:53.171Z"
-    },
-    {
-     "id": "A5036426194",
-     "nome": "Celso Caruso‐Neves",
-     "orcid": "0000-0002-2415-7753",
-     "trabalhos": 4,
-     "ultimoAno": 2026,
-     "temas": [
-      "Acute Kidney Injury Research",
-      "Chronic Kidney Disease and Diabetes",
-      "Renin-Angiotensin System Studies"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Antiproteinuric effect of dapagliflozin attenuates tubule-interstitial injury development in subclinical acute kidney injury animal model",
-      "ano": 2026,
-      "url": "https://doi.org/10.3389/fphar.2026.1899334",
-      "quantico": false
-     },
-     "relevancia": 30,
-     "orcidVistoEm": "2026-11-19T00:50:53.552Z"
-    },
-    {
-     "id": "A5049764449",
-     "nome": "Anna Paula Azevedo de Carvalho",
-     "orcid": "0000-0001-9258-5947",
-     "trabalhos": 3,
-     "ultimoAno": 2026,
-     "temas": [
-      "Insect Pest Control Strategies",
-      "Nanocomposite Films for Food Packaging",
-      "Postharvest Quality and Shelf Life Management"
      ],
      "quantico": false,
      "afim": false,
@@ -21727,22 +21684,43 @@
      "relevancia": 27
     },
     {
-     "id": "A5044224749",
-     "nome": "Lucimar Ferreira Kneipp",
-     "orcid": "0000-0002-3507-4689",
+     "id": "A5006981037",
+     "nome": "Ana Acácia S. Pinheiro",
+     "orcid": "0000-0002-3894-1645",
      "trabalhos": 3,
      "ultimoAno": 2026,
      "temas": [
-      "Antifungal resistance and susceptibility",
-      "Fungal Infections and Studies",
-      "Metal complexes synthesis and properties"
+      "Acute Kidney Injury Research",
+      "Chronic Kidney Disease and Diabetes",
+      "Renin-Angiotensin System Studies"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "1,10-Phenanthroline-5,6-dione as Workable Platform to Build Drug Candidates with Antimicrobial Action: Advances to Date",
+      "titulo": "Antiproteinuric effect of dapagliflozin attenuates tubule-interstitial injury development in subclinical acute kidney injury animal model",
       "ano": 2026,
-      "url": "https://doi.org/10.3390/ddc5040052",
+      "url": "https://doi.org/10.3389/fphar.2026.1899334",
+      "quantico": false
+     },
+     "relevancia": 27
+    },
+    {
+     "id": "A5036426194",
+     "nome": "Celso Caruso‐Neves",
+     "orcid": "0000-0002-2415-7753",
+     "trabalhos": 3,
+     "ultimoAno": 2026,
+     "temas": [
+      "Acute Kidney Injury Research",
+      "Chronic Kidney Disease and Diabetes",
+      "Renin-Angiotensin System Studies"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Antiproteinuric effect of dapagliflozin attenuates tubule-interstitial injury development in subclinical acute kidney injury animal model",
+      "ano": 2026,
+      "url": "https://doi.org/10.3389/fphar.2026.1899334",
       "quantico": false
      },
      "relevancia": 27
@@ -21775,8 +21753,8 @@
      "trabalhos": 3,
      "ultimoAno": 2026,
      "temas": [
-      "Redox biology and oxidative stress",
       "Fungal and yeast genetics research",
+      "Redox biology and oxidative stress",
       "Genetics, Aging, and Longevity in Model Organisms"
      ],
      "quantico": false,
@@ -21809,6 +21787,27 @@
       "quantico": false
      },
      "relevancia": 27
+    },
+    {
+     "id": "A5066905856",
+     "nome": "Juliana Rizzo",
+     "orcid": "0000-0001-5538-6471",
+     "trabalhos": 2,
+     "ultimoAno": 2026,
+     "temas": [
+      "Fungal Infections and Studies",
+      "Extracellular vesicles in disease",
+      "Antifungal resistance and susceptibility"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Calcium Signaling and Glycerol-3-Phosphate Metabolism Coordinate Extracellular Vesicle Biogenesis in Cryptococcus neoformans",
+      "ano": 2026,
+      "url": "https://doi.org/10.64898/2026.11.25.769125",
+      "quantico": false
+     },
+     "relevancia": 24
     }
    ]
   },
@@ -21819,7 +21818,7 @@
     "tipo": "other",
     "trabalhos": 120
    },
-   "buscadoEm": "2026-11-19T00:50:54.287Z",
+   "buscadoEm": "2026-12-20T15:16:04.384Z",
    "pessoas": [
     {
      "id": "A5077458645",
@@ -21841,7 +21840,7 @@
       "quantico": false
      },
      "relevancia": 48,
-     "orcidVistoEm": "2026-11-19T00:50:59.578Z"
+     "orcidVistoEm": "2026-12-20T15:16:05.199Z"
     },
     {
      "id": "A5014118652",
@@ -21863,26 +21862,6 @@
       "quantico": false
      },
      "relevancia": 29
-    },
-    {
-     "id": "A5038633824",
-     "nome": "Iasmin Daniele de Araújo",
-     "orcid": "0000-0001-9206-4463",
-     "trabalhos": 3,
-     "ultimoAno": 2026,
-     "temas": [
-      "COVID-19 and Mental Health",
-      "Long-Term Effects of COVID-19"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Prevalence and factors associated with anxiety and depression after COVID-19",
-      "ano": 2026,
-      "url": "https://doi.org/10.1590/1518-8345.8173.4915",
-      "quantico": false
-     },
-     "relevancia": 27
     },
     {
      "id": "A5052050769",
@@ -21948,7 +21927,7 @@
     {
      "id": "A5155204483",
      "nome": "Pollyana Calado de freitas",
-     "orcid": "",
+     "orcid": "0000-0002-3794-3075",
      "trabalhos": 1,
      "ultimoAno": 2026,
      "temas": [
@@ -21986,6 +21965,46 @@
      "relevancia": 21
     },
     {
+     "id": "A5090711157",
+     "nome": "Wheverton Ricardo Correia do Nascimento",
+     "orcid": "0000-0003-0434-4831",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "Parasites and Host Interactions",
+      "Mollusks and Parasites Studies"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "IMUNOMODULADORA DA SANGUINARINA SOBRE AS CITOCINAS IL-6, TNF-α E IFN-γ NA ESQUISTOSSOMOSE MANSONI EXPERIMENTAL",
+      "ano": 2026,
+      "url": "https://doi.org/10.29327/9786527222835.1356811",
+      "quantico": false
+     },
+     "relevancia": 21
+    },
+    {
+     "id": "A5038633824",
+     "nome": "Iasmin Daniele de Araújo",
+     "orcid": "0000-0001-9206-4463",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "COVID-19 and Mental Health",
+      "Long-Term Effects of COVID-19"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Prevalence and factors associated with anxiety and depression after COVID-19",
+      "ano": 2026,
+      "url": "https://doi.org/10.1590/1518-8345.8173.4914",
+      "quantico": false
+     },
+     "relevancia": 21
+    },
+    {
      "id": "A5019915228",
      "nome": "G. M. de Oliveira",
      "orcid": "0000-0002-2051-0193",
@@ -22007,127 +22026,104 @@
      "relevancia": 18
     },
     {
-     "id": "A5119009342",
-     "nome": "Fúlvia Nicolly de Oliveira Bezerra",
-     "orcid": "0009-0005-0442-9730",
+     "id": "A5054577260",
+     "nome": "Diego de Lima Coêlho",
+     "orcid": "0000-0003-4436-7165",
      "trabalhos": 1,
      "ultimoAno": 2025,
      "temas": [
-      "Voice and Speech Disorders",
-      "Transcranial Magnetic Stimulation Studies"
+      "Agricultural Productivity and Crop Improvement",
+      "Pasture and Agricultural Systems"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Transcranial Direct Current Stimulation Combined With Straw Phonation in Water Technique in Subjects With and Without Vocal Symptoms: Exploratory Study",
+      "titulo": "ASPECTOS MORFOLÓGICOS DE CULTIVARES DE PALMA FORRAGEIRA SOB ESTRATÉGIAS HÍDRICAS",
       "ano": 2025,
-      "url": "https://doi.org/10.1016/j.jvoice.2025.06.030",
+      "url": "https://doi.org/10.15809/irriga.2025v30p126-136",
       "quantico": false
      },
      "relevancia": 17
     },
     {
-     "id": "A5025536850",
-     "nome": "Helen Jamil Khoury",
-     "orcid": "0000-0001-7257-0959",
+     "id": "A5077255286",
+     "nome": "Esau Bermudez",
+     "orcid": "0000-0003-4724-0610",
      "trabalhos": 1,
      "ultimoAno": 2025,
      "temas": [
-      "Advanced Radiotherapy Techniques",
-      "Radiation Dose and Imaging"
+      "IoT Networks and Protocols",
+      "Satellite Communication Systems"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Novel adaptation of the BeOSL whole-body dosimeter for the measurement of the ICRU 95 quantity Hp",
+      "titulo": "Packet Delivery Performance in Satellite-Assisted LoRaWAN Networks Using Computational Geometry",
       "ano": 2025,
-      "url": "https://doi.org/10.1016/j.apradiso.2025.111839",
+      "url": "https://doi.org/10.1109/smc58881.2025.11343221",
       "quantico": false
      },
      "relevancia": 17
     },
     {
-     "id": "A5073630128",
-     "nome": "Luiz Henrique César Vasconcelos",
-     "orcid": "0000-0003-0161-4891",
+     "id": "A5124075863",
+     "nome": "Johanna Castellanos",
+     "orcid": "",
      "trabalhos": 1,
      "ultimoAno": 2025,
      "temas": [
-      "Hibiscus Plant Research Studies",
-      "Asthma and respiratory diseases"
+      "IoT Networks and Protocols",
+      "Satellite Communication Systems"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Protective effects of Hibiscus sabdariffa L. on body composition and airway reactivity in obese asthmatic rats",
+      "titulo": "Packet Delivery Performance in Satellite-Assisted LoRaWAN Networks Using Computational Geometry",
       "ano": 2025,
-      "url": "https://doi.org/10.1016/j.jff.2025.106757",
+      "url": "https://doi.org/10.1109/smc58881.2025.11343221",
       "quantico": false
      },
      "relevancia": 17
     },
     {
-     "id": "A5050872902",
-     "nome": "Mércia Virgínia Ferreira dos Santos",
-     "orcid": "0000-0002-7374-0910",
-     "trabalhos": 2,
-     "ultimoAno": 2024,
+     "id": "A5011821071",
+     "nome": "Jamilson Ramalho Dantas",
+     "orcid": "0000-0001-9009-7659",
+     "trabalhos": 1,
+     "ultimoAno": 2025,
      "temas": [
-      "Agroforestry and silvopastoral systems",
-      "Agronomic Practices and Intercropping Systems",
-      "Growth and nutrition in plants"
+      "IoT Networks and Protocols",
+      "Satellite Communication Systems"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Dendrometry, production, and nutritional value of Mimosa caesalpiniifolia (Leguminosae) under monocrop and silvopastoral system1",
-      "ano": 2024,
-      "url": "https://doi.org/10.1007/s10457-024-01059-7",
+      "titulo": "Packet Delivery Performance in Satellite-Assisted LoRaWAN Networks Using Computational Geometry",
+      "ano": 2025,
+      "url": "https://doi.org/10.1109/smc58881.2025.11343221",
       "quantico": false
      },
-     "relevancia": 16
+     "relevancia": 17
     },
     {
-     "id": "A5037724628",
-     "nome": "Steyce Neves Barbosa",
-     "orcid": "0000-0002-1806-4358",
-     "trabalhos": 2,
-     "ultimoAno": 2024,
+     "id": "A5108010650",
+     "nome": "Paulo Romero Martins Maciel",
+     "orcid": "0000-0003-4021-9069",
+     "trabalhos": 1,
+     "ultimoAno": 2025,
      "temas": [
-      "Food Safety and Hygiene",
-      "Milk Quality and Mastitis in Dairy Cows",
-      "Climate change impacts on agriculture"
+      "IoT Networks and Protocols",
+      "Satellite Communication Systems"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "QUALIDADE MICROBIOLÓGICA DE QUEIJO DE COALHO E LEITE CRU COMERCIALIZADOS NO VALE DO SÃO FRANCISCO",
-      "ano": 2024,
-      "url": "https://doi.org/10.37885/240917747",
+      "titulo": "Packet Delivery Performance in Satellite-Assisted LoRaWAN Networks Using Computational Geometry",
+      "ano": 2025,
+      "url": "https://doi.org/10.1109/smc58881.2025.11343221",
       "quantico": false
      },
-     "relevancia": 16
-    },
-    {
-     "id": "A5058850732",
-     "nome": "W. P. S. Diniz",
-     "orcid": "0000-0002-5596-5534",
-     "trabalhos": 3,
-     "ultimoAno": 2023,
-     "temas": [
-      "Ruminant Nutrition and Digestive Physiology",
-      "Phytochemicals and Antioxidant Activities",
-      "Agricultural Productivity and Crop Improvement"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Condensed Tannins and Total Phenols in Stylosanthes Spp.",
-      "ano": 2023,
-      "url": "https://doi.org/10.52202/071171-0334",
-      "quantico": false
-     },
-     "relevancia": 15
+     "relevancia": 17
     }
    ]
   },
@@ -22138,8 +22134,48 @@
     "tipo": "government",
     "trabalhos": 375
    },
-   "buscadoEm": "2026-11-19T00:51:00.255Z",
+   "buscadoEm": "2026-12-20T15:16:05.500Z",
    "pessoas": [
+    {
+     "id": "A5035607917",
+     "nome": "Lauro de Jesus Mascarenhas",
+     "orcid": "",
+     "trabalhos": 2,
+     "ultimoAno": 2019,
+     "temas": [
+      "Quantum Computing Algorithms and Architecture",
+      "Quantum Information and Cryptography"
+     ],
+     "quantico": true,
+     "afim": true,
+     "destaque": {
+      "titulo": "EFEITOS DA DESCOERÊNCIA NA DINÂMICA DE ÍONS APRISIONADOS INTERAGINDO COM UM CAMPO, ALÉM DO LIMITE DE LAMB-DICK, E SUAS APLICAÇÕES EM COMPUTAÇÃO QUÂNTICA.",
+      "ano": 2019,
+      "url": "https://doi.org/10.13102/semic.v0i23.6630",
+      "quantico": true
+     },
+     "relevancia": 58
+    },
+    {
+     "id": "A5099294583",
+     "nome": "Leonardo Assis de Almeida",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "Artificial Intelligence in Education",
+      "Artificial Intelligence in Healthcare and Education"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "EDUCAÇÃO EM RITMO DE MARÉ: A Inteligência Artificial no Sul Global sob o Olhar Soteropolitano",
+      "ano": 2026,
+      "url": "https://doi.org/10.69647/jw48mt19",
+      "quantico": false
+     },
+     "relevancia": 21
+    },
     {
      "id": "A5022719807",
      "nome": "Luciana Oliveira Lago",
@@ -22147,7 +22183,7 @@
      "trabalhos": 1,
      "ultimoAno": 2026,
      "temas": [
-      "Innovations in Educational Methods",
+      "Literacy, Media, and Education",
       "Linguistics and Education Research"
      ],
      "quantico": false,
@@ -22188,8 +22224,7 @@
      "ultimoAno": 2025,
      "temas": [
       "Health Systems, Economic Evaluations, Quality of Life",
-      "Delphi Technique in Research",
-      "Science, Technology, and Education in Latin America"
+      "Delphi Technique in Research"
      ],
      "quantico": false,
      "afim": false,
@@ -22200,27 +22235,6 @@
       "quantico": false
      },
      "relevancia": 20
-    },
-    {
-     "id": "A5014219256",
-     "nome": "Marimeire Morais da Conceição",
-     "orcid": "0000-0002-5370-0209",
-     "trabalhos": 3,
-     "ultimoAno": 2024,
-     "temas": [
-      "Child Abuse and Trauma",
-      "Sexual Assault and Victimization Studies",
-      "Occupational Health and Burnout"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Sentimentos expressos por profissionais no atendimento a vítimas de violência sexual infantojuvenil",
-      "ano": 2024,
-      "url": "https://doi.org/10.1590/1518-8345.7157.4252",
-      "quantico": false
-     },
-     "relevancia": 19
     },
     {
      "id": "A5014152651",
@@ -22263,6 +22277,66 @@
      "relevancia": 17
     },
     {
+     "id": "A5032905859",
+     "nome": "Adrielle Alves Borges",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2025,
+     "temas": [
+      "Oral health in cancer treatment",
+      "Oral Health Pathology and Treatment"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "MUCOSITE ORAL E XEROSTOMIA EM PACIENTES SUBMETIDOS À RADIOTERAPIA EM REGIÃO DE CABEÇA E PESCOÇO",
+      "ano": 2025,
+      "url": "https://doi.org/10.13102/semic.vi26.12138",
+      "quantico": false
+     },
+     "relevancia": 17
+    },
+    {
+     "id": "A5119359824",
+     "nome": "Carlos André Pereira Tinin",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2025,
+     "temas": [
+      "Software Engineering Research",
+      "Software Engineering Techniques and Practices"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "INVESTIGANDO O IMPACTO DA SUBJETIVIDADE NA DETECÇÃO DE ANOMALIAS DE CÓDIGO COM BASE EM ESTUDOS EXPERIMENTAIS",
+      "ano": 2025,
+      "url": "https://doi.org/10.13102/semic.vi24.12018",
+      "quantico": false
+     },
+     "relevancia": 17
+    },
+    {
+     "id": "A5033301249",
+     "nome": "Lousana de Jesus Santana",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2025,
+     "temas": [
+      "Critical and Liberation Pedagogy",
+      "Education Pedagogy and Practices"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "FROM THE STAGE TO THE COURTYARD: THE XUXA EFFECT, THE MEDIA IMAGINARY AND THE REINVENTION OF TEACHING BETWEEN SHOW AND LISTENING",
+      "ano": 2025,
+      "url": "https://doi.org/10.51249/gei.v6i03.2561",
+      "quantico": false
+     },
+     "relevancia": 17
+    },
+    {
      "id": "A5029989771",
      "nome": "Claudiane de Oliveira Carvalho",
      "orcid": "0000-0002-5000-1074",
@@ -22283,24 +22357,45 @@
      "relevancia": 17
     },
     {
-     "id": "A5002646087",
-     "nome": "Vinícius Pereira de Santana",
+     "id": "A5090869531",
+     "nome": "Daniel Fernandes Campos",
      "orcid": "",
      "trabalhos": 1,
      "ultimoAno": 2022,
      "temas": [
-      "Salmonella and Campylobacter epidemiology",
-      "Bacterial Identification and Susceptibility Testing"
+      "Risk and Portfolio Optimization",
+      "Metaheuristic Optimization Algorithms Research"
      ],
      "quantico": false,
      "afim": true,
      "destaque": {
-      "titulo": "USO DE MACHINE LEARNING NA IDENTIFICAÇÃO E CLASSIFICAÇÃO DE SALMONELLA SPP.",
+      "titulo": "Aplicação de Algoritmos Genéticos de Otimização para a minimização de risco em um Portfólio de Negociações Automatizadas",
       "ano": 2022,
-      "url": "https://doi.org/10.13102/semic.vi25.8656",
+      "url": "https://doi.org/10.13102/semic.vi25.8948",
       "quantico": false
      },
      "relevancia": 17
+    },
+    {
+     "id": "A5061233575",
+     "nome": "Eduarda Oliveira Moreira",
+     "orcid": "0009-0007-7507-1347",
+     "trabalhos": 2,
+     "ultimoAno": 2024,
+     "temas": [
+      "Linguistic Variation and Morphology",
+      "Phonetics and Phonology Research",
+      "Digital Humanities and Scholarship"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "A VARIAÇÃO SONORA REFLETIDA NA ESCRITA: ESTUDO COMPARATIVO DO ROTACISMO EM CORPORA DE PERÍODOS DIVERSOS",
+      "ano": 2024,
+      "url": "https://doi.org/10.13102/semic.vi27.11012",
+      "quantico": false
+     },
+     "relevancia": 16
     },
     {
      "id": "A5098188743",
@@ -22341,106 +22436,6 @@
       "quantico": false
      },
      "relevancia": 13
-    },
-    {
-     "id": "A5076319432",
-     "nome": "Maruzia de Almeida Dultra",
-     "orcid": "0000-0002-0835-3703",
-     "trabalhos": 1,
-     "ultimoAno": 2024,
-     "temas": [
-      "Cinema History and Criticism",
-      "Autobiographical and Biographical Writing"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "filme Elena como cinebiografema a partir de áudio-cartas e vídeo-diários da personagem-título",
-      "ano": 2024,
-      "url": "https://doi.org/10.60001/ae.n47.8",
-      "quantico": false
-     },
-     "relevancia": 13
-    },
-    {
-     "id": "A5099172129",
-     "nome": "Beatriz Ferreira Conceição",
-     "orcid": "",
-     "trabalhos": 1,
-     "ultimoAno": 2024,
-     "temas": [
-      "Plant Taxonomy and Phylogenetics",
-      "Botany and Plant Ecology Studies"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Flora da Bahia: Poaceae – Trichanthecium (Panicoideae)",
-      "ano": 2024,
-      "url": "https://doi.org/10.13102/semic.vi27.10609",
-      "quantico": false
-     },
-     "relevancia": 13
-    },
-    {
-     "id": "A5085552425",
-     "nome": "Matheus Oliveira de Melo",
-     "orcid": "",
-     "trabalhos": 1,
-     "ultimoAno": 2024,
-     "temas": [
-      "Parasite Biology and Host Interactions",
-      "Toxoplasma gondii Research Studies"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "ELEVADA FREQUÊNCIA DE PARASITOS DA FAMÍLIA SARCOCISTIDAE EM QUIRÓPTEROS DE DIFERENTES BIOMAS NA BAHIA",
-      "ano": 2024,
-      "url": "https://doi.org/10.13102/semic.vi27.10640",
-      "quantico": false
-     },
-     "relevancia": 13
-    },
-    {
-     "id": "A5083615050",
-     "nome": "Déborah de Oliveira Souza",
-     "orcid": "",
-     "trabalhos": 1,
-     "ultimoAno": 2024,
-     "temas": [
-      "Ethics and bioethics in healthcare",
-      "Family and Patient Care in Intensive Care Units"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "OS PRINCÍPIOS DA BIOÉTICA NO ACOLHIMENTO AOS FAMILIARES DE INDIVÍDUOS HOSPITALIZADOS SOB A ÓTICA DOS ENFERMEIROS",
-      "ano": 2024,
-      "url": "https://doi.org/10.13102/semic.vi27.10704",
-      "quantico": false
-     },
-     "relevancia": 13
-    },
-    {
-     "id": "A5065411894",
-     "nome": "Luan Henrique Oliveira Macêdo",
-     "orcid": "",
-     "trabalhos": 1,
-     "ultimoAno": 2024,
-     "temas": [
-      "COVID-19 Clinical Research Studies",
-      "SARS-CoV-2 and COVID-19 Research"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "INVESTIGAÇÃO DE IL-17F NA COVID-19",
-      "ano": 2024,
-      "url": "https://doi.org/10.13102/semic.vi27.10741",
-      "quantico": false
-     },
-     "relevancia": 13
     }
    ]
   },
@@ -22451,17 +22446,17 @@
     "tipo": "government",
     "trabalhos": 291
    },
-   "buscadoEm": "2026-11-19T00:51:05.755Z",
+   "buscadoEm": "2026-12-20T15:16:06.151Z",
    "pessoas": [
     {
      "id": "A5081952253",
      "nome": "Pedro Filho Noronha Souza",
      "orcid": "0000-0003-2524-4434",
-     "trabalhos": 18,
+     "trabalhos": 19,
      "ultimoAno": 2026,
      "temas": [
-      "Antimicrobial Peptides and Activities",
       "Antifungal resistance and susceptibility",
+      "Antimicrobial Peptides and Activities",
       "Fungal Infections and Studies"
      ],
      "quantico": false,
@@ -22473,29 +22468,7 @@
       "quantico": false
      },
      "relevancia": 48,
-     "orcidVistoEm": "2026-11-19T00:51:27.583Z"
-    },
-    {
-     "id": "A5057136155",
-     "nome": "Paulo Rogério Faustino Matos",
-     "orcid": "0000-0002-3566-5251",
-     "trabalhos": 5,
-     "ultimoAno": 2026,
-     "temas": [
-      "Monetary Policy and Economic Impact",
-      "Economic theories and models",
-      "Financial Literacy, Pension, Retirement Analysis"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Modeling Household Default and Debt Bounds",
-      "ano": 2026,
-      "url": "https://doi.org/10.2139/ssrn.7348778",
-      "quantico": false
-     },
-     "relevancia": 33,
-     "orcidVistoEm": "2026-11-19T00:51:27.943Z"
+     "orcidVistoEm": "2026-12-20T15:16:08.153Z"
     },
     {
      "id": "A5001185822",
@@ -22540,22 +22513,22 @@
      "relevancia": 27
     },
     {
-     "id": "A5130936254",
-     "nome": "Karleandro Pereira do Nascimento",
-     "orcid": "0000-0003-2621-6566",
+     "id": "A5057136155",
+     "nome": "Paulo Rogério Faustino Matos",
+     "orcid": "0000-0002-3566-5251",
      "trabalhos": 3,
      "ultimoAno": 2026,
      "temas": [
-      "Mechanical Circulatory Support Devices",
-      "Congenital Heart Disease Studies",
-      "Respiratory Support and Mechanisms"
+      "Monetary Policy and Economic Impact",
+      "Economic theories and models",
+      "Banking stability, regulation, efficiency"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Perfil clínico-epidemiológico de pacientes pediátricos em oxigenação por membrana extracorpórea: experiência de um centro",
+      "titulo": "Modeling Household Default and Debt Bounds",
       "ano": 2026,
-      "url": "https://doi.org/10.1590/1518-8345.7999.4781",
+      "url": "https://doi.org/10.2139/ssrn.7404380",
       "quantico": false
      },
      "relevancia": 27
@@ -22580,49 +22553,7 @@
       "quantico": false
      },
      "relevancia": 24,
-     "orcidVistoEm": "2026-11-19T00:51:28.291Z"
-    },
-    {
-     "id": "A5100607199",
-     "nome": "Raúl Cruz",
-     "orcid": "0000-0001-9909-9941",
-     "trabalhos": 3,
-     "ultimoAno": 2025,
-     "temas": [
-      "Crustacean biology and ecology",
-      "Marine and fisheries research",
-      "Marine Biology and Ecology Research"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Effect of Environmental Variability on Lobster Stocks (Panulirus) in Waters off Brazil and Cuba",
-      "ano": 2025,
-      "url": "https://doi.org/10.3390/d17080572",
-      "quantico": false
-     },
-     "relevancia": 23
-    },
-    {
-     "id": "A5084732696",
-     "nome": "Marina T. Torres",
-     "orcid": "",
-     "trabalhos": 3,
-     "ultimoAno": 2025,
-     "temas": [
-      "Crustacean biology and ecology",
-      "Marine and fisheries research",
-      "Marine Biology and Ecology Research"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Effect of Environmental Variability on Lobster Stocks (Panulirus) in Waters off Brazil and Cuba",
-      "ano": 2025,
-      "url": "https://doi.org/10.3390/d17080572",
-      "quantico": false
-     },
-     "relevancia": 23
+     "orcidVistoEm": "2026-12-20T15:16:08.506Z"
     },
     {
      "id": "A5066587649",
@@ -22646,8 +22577,48 @@
      "relevancia": 22
     },
     {
+     "id": "A5053320952",
+     "nome": "R. N. Costa Filho",
+     "orcid": "0000-0002-4654-8691",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "Quantum and electron transport phenomena",
+      "Semiconductor Quantum Structures and Devices"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "trilayer-2deg-referee-package-v1.0.0-2026-12-11.zip",
+      "ano": 2026,
+      "url": "https://doi.org/10.5281/zenodo.25098156",
+      "quantico": false
+     },
+     "relevancia": 21
+    },
+    {
+     "id": "A5018331760",
+     "nome": "Alyssandra Viana Fonseca",
+     "orcid": "0000-0002-2132-072X",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "Artificial Intelligence in Education",
+      "Linguistics and Education Research"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "O USO CRÍTICO DO CHATGPT NA PRODUÇÃO DE TEXTOS ARGUMENTATIVOS: RELATO DE EXPERIÊNCIA DE UM MINICURSO EM CONTEXTO UNIVERSITÁRIO",
+      "ano": 2026,
+      "url": "https://doi.org/10.5902/2675995097658",
+      "quantico": false
+     },
+     "relevancia": 21
+    },
+    {
      "id": "A5009633849",
-     "nome": "THEREZA MARIA MAGALHÃES MOREIRA",
+     "nome": "Thereza Maria Magalhães Moreira",
      "orcid": "0000-0003-1424-0649",
      "trabalhos": 1,
      "ultimoAno": 2026,
@@ -22764,6 +22735,26 @@
       "quantico": false
      },
      "relevancia": 21
+    },
+    {
+     "id": "A5059899684",
+     "nome": "Tatiana Alves de Paula",
+     "orcid": "0009-0003-8107-3091",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "Political Economy and Marxism",
+      "Economic and Social Issues"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Modelagem dinâmica do capital sistêmico: um enfoque interdisciplinar sobre colapso, desigualdade e sofrimento social em um planeta finito",
+      "ano": 2026,
+      "url": "https://doi.org/10.52641/cadcajv11i1.1822",
+      "quantico": false
+     },
+     "relevancia": 21
     }
    ]
   },
@@ -22774,8 +22765,48 @@
     "tipo": "government",
     "trabalhos": 18
    },
-   "buscadoEm": "2026-11-19T00:51:28.956Z",
+   "buscadoEm": "2026-12-20T15:16:08.807Z",
    "pessoas": [
+    {
+     "id": "A5011088837",
+     "nome": "Jean Carlos Dantas de Oliveira",
+     "orcid": "0000-0002-6665-7393",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "Primate Behavior and Ecology",
+      "Plant and animal studies"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Interações Tróficas do Sagui-de-Tufo-Branco (Callithrix jacchus) com a flora em um fragmento urbano no semiárido potiguar: implicações para manejo e conservação",
+      "ano": 2026,
+      "url": "https://doi.org/10.34024/2k35an37",
+      "quantico": false
+     },
+     "relevancia": 21
+    },
+    {
+     "id": "A5126528509",
+     "nome": "Jean Carlos Dantas de Oliveira",
+     "orcid": "0000-0002-6665-7393",
+     "trabalhos": 1,
+     "ultimoAno": 2025,
+     "temas": [
+      "Health, Nursing, Elderly Care",
+      "Health and Medical Education"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "A educação em saúde na atenção primária e o papel do assistente social",
+      "ano": 2025,
+      "url": "https://doi.org/10.34019/1980-8518.2025.v25.48434",
+      "quantico": false
+     },
+     "relevancia": 17
+    },
     {
      "id": "A5120455642",
      "nome": "Leandro Nazareno Basílio Júnior",
@@ -22795,6 +22826,27 @@
       "quantico": false
      },
      "relevancia": 17
+    },
+    {
+     "id": "A5014025801",
+     "nome": "Ana Angélica Rêgo de Queiroz",
+     "orcid": "0000-0003-1807-8191",
+     "trabalhos": 3,
+     "ultimoAno": 2023,
+     "temas": [
+      "Health, Nursing, Elderly Care",
+      "Chronic Disease Management Strategies",
+      "Psychiatric care and mental health services"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Perfil clínico e sociodemográfico de usuários com doenças crônicas na atenção primária à saúde",
+      "ano": 2023,
+      "url": "https://doi.org/10.6018/eglobal.512211",
+      "quantico": false
+     },
+     "relevancia": 15
     },
     {
      "id": "A5078318168",
@@ -22817,14 +22869,34 @@
      "relevancia": 13
     },
     {
+     "id": "A5088030910",
+     "nome": "Francisca Patrícia Barreto de Carvalho",
+     "orcid": "0000-0003-1539-4412",
+     "trabalhos": 1,
+     "ultimoAno": 2024,
+     "temas": [
+      "School Health and Nursing Education",
+      "Health Education and Validation"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "A educação em saúde com adolescentes nas perspectivas dos profissionais de enfermagem",
+      "ano": 2024,
+      "url": "https://doi.org/10.55905/revconv.17n.1-230",
+      "quantico": false
+     },
+     "relevancia": 13
+    },
+    {
      "id": "A5111221881",
      "nome": "Arthur César Barbosa Nunes",
-     "orcid": "",
+     "orcid": "0009-0001-6527-7778",
      "trabalhos": 1,
      "ultimoAno": 2024,
      "temas": [
       "Local Government Finance and Decentralization",
-      "Economic Growth and Fiscal Policies"
+      "Regional Public Finance and Local Taxation"
      ],
      "quantico": false,
      "afim": false,
@@ -22835,27 +22907,6 @@
       "quantico": false
      },
      "relevancia": 13
-    },
-    {
-     "id": "A5014025801",
-     "nome": "Ana Angélica Rêgo de Queiroz",
-     "orcid": "0000-0003-1807-8191",
-     "trabalhos": 2,
-     "ultimoAno": 2023,
-     "temas": [
-      "Health, Nursing, Elderly Care",
-      "Chronic Disease Management Strategies",
-      "Tuberculosis Research and Epidemiology"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Perfil clínico e sociodemográfico de usuários com doenças crônicas na atenção primária à saúde",
-      "ano": 2023,
-      "url": "https://doi.org/10.6018/eglobal.512211",
-      "quantico": false
-     },
-     "relevancia": 12
     },
     {
      "id": "A5075041639",
@@ -22962,12 +23013,12 @@
   },
   "ref-brazil-quantum": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T00:51:51.050Z",
+   "buscadoEm": "2026-12-20T15:16:09.528Z",
    "pessoas": []
   },
   "ref-quanby": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T00:51:51.351Z",
+   "buscadoEm": "2026-12-20T15:16:09.775Z",
    "pessoas": []
   },
   "ref-mendelics": {
@@ -22977,13 +23028,34 @@
     "tipo": "facility",
     "trabalhos": 151
    },
-   "buscadoEm": "2026-11-19T00:51:51.625Z",
+   "buscadoEm": "2026-12-20T15:16:09.775Z",
    "pessoas": [
+    {
+     "id": "A5138101167",
+     "nome": "David Schlesinger",
+     "orcid": "",
+     "trabalhos": 14,
+     "ultimoAno": 2026,
+     "temas": [
+      "Genomics and Rare Diseases",
+      "Genetic Associations and Epidemiology",
+      "BRCA gene mutations in cancer"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Clinical and Genetic Characterization of an Autosomal Dominant Tubulointerstitial Kidney Disease Brazilian Cohort",
+      "ano": 2026,
+      "url": "https://doi.org/10.1681/asn.2026pr8mwp06",
+      "quantico": false
+     },
+     "relevancia": 48
+    },
     {
      "id": "A5108713413",
      "nome": "João Paulo Kitajima",
      "orcid": "0009-0009-1711-8949",
-     "trabalhos": 31,
+     "trabalhos": 29,
      "ultimoAno": 2026,
      "temas": [
       "Genomics and Rare Diseases",
@@ -22999,18 +23071,18 @@
       "quantico": false
      },
      "relevancia": 48,
-     "orcidVistoEm": "2026-11-19T00:51:56.810Z"
+     "orcidVistoEm": "2026-12-20T15:16:11.769Z"
     },
     {
      "id": "A5062321658",
      "nome": "Fernando Kok",
      "orcid": "0000-0002-7577-9122",
-     "trabalhos": 50,
+     "trabalhos": 51,
      "ultimoAno": 2026,
      "temas": [
       "Genomics and Rare Diseases",
-      "Hereditary Neurological Disorders",
-      "Metabolism and Genetic Disorders"
+      "Genetics and Neurodevelopmental Disorders",
+      "Hereditary Neurological Disorders"
      ],
      "quantico": false,
      "afim": false,
@@ -23022,7 +23094,7 @@
      },
      "relevancia": 48,
      "cargo": "",
-     "orcidVistoEm": "2026-11-19T00:51:57.161Z"
+     "orcidVistoEm": "2026-12-20T15:16:12.129Z"
     },
     {
      "id": "A5080093541",
@@ -23033,7 +23105,7 @@
      "temas": [
       "Genetics and Neurodevelopmental Disorders",
       "Genomics and Rare Diseases",
-      "Fetal and Pediatric Neurological Disorders"
+      "Neurogenesis and neuroplasticity mechanisms"
      ],
      "quantico": false,
      "afim": false,
@@ -23044,7 +23116,7 @@
       "quantico": false
      },
      "relevancia": 48,
-     "orcidVistoEm": "2026-11-19T00:51:57.499Z"
+     "orcidVistoEm": "2026-12-20T15:16:12.472Z"
     },
     {
      "id": "A5075050548",
@@ -23067,7 +23139,7 @@
      },
      "relevancia": 41,
      "cargo": "Bioinformatician, R&D",
-     "orcidVistoEm": "2026-11-19T00:51:57.829Z"
+     "orcidVistoEm": "2026-12-20T15:16:12.830Z"
     },
     {
      "id": "A5001619429",
@@ -23083,13 +23155,13 @@
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Hematopoietic Stem Cell Transplantation in an International Cohort of Colony Stimulating Factor‐1 Receptor ( CSF1R) ‐Related Disorder",
+      "titulo": "Hematopoietic Stem Cell Transplantation in an International Cohort of Colony Stimulating Factor‐1 Receptor (CSF1R)‐Related Disorder",
       "ano": 2025,
       "url": "https://doi.org/10.1002/mds.30282",
       "quantico": false
      },
      "relevancia": 35,
-     "orcidVistoEm": "2026-11-19T00:51:58.152Z"
+     "orcidVistoEm": "2026-12-20T15:16:13.168Z"
     },
     {
      "id": "A5052213809",
@@ -23111,28 +23183,7 @@
       "quantico": false
      },
      "relevancia": 35,
-     "orcidVistoEm": "2026-11-19T00:51:58.511Z"
-    },
-    {
-     "id": "A5138101167",
-     "nome": "David Schlesinger",
-     "orcid": "",
-     "trabalhos": 5,
-     "ultimoAno": 2026,
-     "temas": [
-      "Genomics and Rare Diseases",
-      "Genetic and Kidney Cyst Diseases",
-      "Renal Diseases and Glomerulopathies"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Clinical and Genetic Characterization of an Autosomal Dominant Tubulointerstitial Kidney Disease Brazilian Cohort",
-      "ano": 2026,
-      "url": "https://doi.org/10.1681/asn.2026pr8mwp06",
-      "quantico": false
-     },
-     "relevancia": 33
+     "orcidVistoEm": "2026-12-20T15:16:13.519Z"
     },
     {
      "id": "A5011087154",
@@ -23154,7 +23205,7 @@
       "quantico": false
      },
      "relevancia": 33,
-     "orcidVistoEm": "2026-11-19T00:51:58.885Z"
+     "orcidVistoEm": "2026-12-20T15:16:13.877Z"
     },
     {
      "id": "A5009880421",
@@ -23176,7 +23227,7 @@
       "quantico": false
      },
      "relevancia": 30,
-     "orcidVistoEm": "2026-11-19T00:51:59.236Z"
+     "orcidVistoEm": "2026-12-20T15:16:14.216Z"
     },
     {
      "id": "A5106720918",
@@ -23198,27 +23249,6 @@
       "quantico": false
      },
      "relevancia": 29
-    },
-    {
-     "id": "A5114423009",
-     "nome": "Danilo Vilela Viana",
-     "orcid": "",
-     "trabalhos": 3,
-     "ultimoAno": 2026,
-     "temas": [
-      "Genetic factors in colorectal cancer",
-      "BRCA gene mutations in cancer",
-      "Gastric Cancer Management and Outcomes"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Germline whole-exome sequencing identifies CTNND1 as a candidate gene for hereditary gastric cancer in a large Brazilian cohort",
-      "ano": 2026,
-      "url": "https://doi.org/10.1007/s10120-026-01780-5",
-      "quantico": false
-     },
-     "relevancia": 27
     },
     {
      "id": "A5049540315",
@@ -23245,12 +23275,12 @@
      "id": "A5026126429",
      "nome": "Larissa Sampaio de Athayde",
      "orcid": "0000-0002-8364-4965",
-     "trabalhos": 3,
+     "trabalhos": 4,
      "ultimoAno": 2025,
      "temas": [
-      "Drug Transport and Resistance Mechanisms",
-      "Pediatric Hepatobiliary Diseases and Treatments",
-      "Barrier Structure and Function Studies"
+      "Genetics and Neurodevelopmental Disorders",
+      "Genomics and Rare Diseases",
+      "Drug Transport and Resistance Mechanisms"
      ],
      "quantico": false,
      "afim": false,
@@ -23260,7 +23290,28 @@
       "url": "https://doi.org/10.1097/hc9.0000000000000851",
       "quantico": false
      },
-     "relevancia": 23
+     "relevancia": 26
+    },
+    {
+     "id": "A5114423009",
+     "nome": "Danilo Vilela Viana",
+     "orcid": "",
+     "trabalhos": 2,
+     "ultimoAno": 2026,
+     "temas": [
+      "Genetic factors in colorectal cancer",
+      "Gastric Cancer Management and Outcomes",
+      "BRCA gene mutations in cancer"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Germline whole-exome sequencing identifies CTNND1 as a candidate gene for hereditary gastric cancer in a large Brazilian cohort",
+      "ano": 2026,
+      "url": "https://doi.org/10.1007/s10120-026-01780-5",
+      "quantico": false
+     },
+     "relevancia": 24
     },
     {
      "id": "A5160318144",
@@ -23306,52 +23357,52 @@
   },
   "ref-nintx": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T00:51:59.808Z",
+   "buscadoEm": "2026-12-20T15:16:14.766Z",
    "pessoas": []
   },
   "ref-delfos": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T00:52:00.062Z",
+   "buscadoEm": "2026-12-20T15:16:14.988Z",
    "pessoas": []
   },
   "ref-visiona-tecnologia-espacial": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T00:52:00.338Z",
+   "buscadoEm": "2026-12-20T15:16:15.209Z",
    "pessoas": []
   },
   "ref-tempest-security-intelligence": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T00:52:00.586Z",
+   "buscadoEm": "2026-12-20T15:16:15.470Z",
    "pessoas": []
   },
   "ref-kunumi": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T00:52:00.847Z",
+   "buscadoEm": "2026-12-20T15:16:15.750Z",
    "pessoas": []
   },
   "ref-neuralmind": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T00:52:01.206Z",
+   "buscadoEm": "2026-12-20T15:16:16.038Z",
    "pessoas": []
   },
   "ref-maritaca-ai": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:17:51.905Z",
+   "buscadoEm": "2026-12-20T15:16:16.290Z",
    "pessoas": []
   },
   "ref-nutes-uepb": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:17:52.074Z",
+   "buscadoEm": "2026-12-20T15:16:16.519Z",
    "pessoas": []
   },
   "ref-insa-instituto-nacional-do-semiarido": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:17:52.338Z",
+   "buscadoEm": "2026-12-20T15:16:16.797Z",
    "pessoas": []
   },
   "ref-phoebus": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:17:52.505Z",
+   "buscadoEm": "2026-12-20T15:16:17.024Z",
    "pessoas": []
   },
   "ref-hospital-universitario-lauro-wanderley-u": {
@@ -23361,13 +23412,13 @@
     "tipo": "healthcare",
     "trabalhos": 836
    },
-   "buscadoEm": "2026-11-19T18:17:52.694Z",
+   "buscadoEm": "2026-12-20T15:16:17.024Z",
    "pessoas": [
     {
      "id": "A5071489324",
      "nome": "Ana Karla Guedes de Melo",
      "orcid": "0000-0002-4809-9965",
-     "trabalhos": 12,
+     "trabalhos": 10,
      "ultimoAno": 2026,
      "temas": [
       "SARS-CoV-2 and COVID-19 Research",
@@ -23383,18 +23434,39 @@
       "quantico": false
      },
      "relevancia": 48,
-     "orcidVistoEm": "2026-11-19T18:17:53.272Z"
+     "orcidVistoEm": "2026-12-20T15:16:17.974Z"
+    },
+    {
+     "id": "A5104325761",
+     "nome": "Viviane Cristina Vieira da Silva",
+     "orcid": "",
+     "trabalhos": 9,
+     "ultimoAno": 2026,
+     "temas": [
+      "Interprofessional Education and Collaboration",
+      "Interdisciplinary Research and Collaboration",
+      "Gender, Health, and Social Inequality"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "TECNOLOGIAS DIGITAIS EM SAÚDE NAS UNIDADES DE TERAPIA INTENSIVA: INOVAÇÕES ASSISTENCIAIS, GESTÃO HOSPITALAR E QUALIDADE DO CUIDADO",
+      "ano": 2026,
+      "url": "https://doi.org/10.54899/dcs.v23i101.222",
+      "quantico": false
+     },
+     "relevancia": 45
     },
     {
      "id": "A5075979268",
      "nome": "Alessandra de Sousa Braz",
      "orcid": "0000-0002-7515-3947",
-     "trabalhos": 10,
+     "trabalhos": 8,
      "ultimoAno": 2026,
      "temas": [
       "Fibromyalgia and Chronic Fatigue Syndrome Research",
-      "Pain Mechanisms and Treatments",
-      "Spondyloarthritis Studies and Treatments"
+      "Peripheral Neuropathies and Disorders",
+      "Drug-Induced Hepatotoxicity and Protection"
      ],
      "quantico": false,
      "afim": false,
@@ -23404,57 +23476,14 @@
       "url": "https://doi.org/10.1007/s00198-026-07988-6",
       "quantico": false
      },
-     "relevancia": 48,
-     "orcidVistoEm": "2026-11-19T18:17:53.543Z"
-    },
-    {
-     "id": "A5104325761",
-     "nome": "Viviane Cristina Vieira da Silva",
-     "orcid": "",
-     "trabalhos": 8,
-     "ultimoAno": 2026,
-     "temas": [
-      "Interprofessional Education and Collaboration",
-      "Gender, Health, and Social Inequality",
-      "Health, Nursing, Elderly Care"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "INTERDISCIPLINARITY IN HEALTH AND COMPREHENSIVE CARE: CHALLENGES AND POTENTIAL OF INTERPROFESSIONAL COLLABORATION",
-      "ano": 2026,
-      "url": "https://doi.org/10.51249/hs.v6i04.3154",
-      "quantico": false
-     },
-     "relevancia": 42
-    },
-    {
-     "id": "A5041048492",
-     "nome": "Fabyan Esberard de Lima Beltrão",
-     "orcid": "0000-0001-9713-2584",
-     "trabalhos": 8,
-     "ultimoAno": 2026,
-     "temas": [
-      "COVID-19 Clinical Research Studies",
-      "Thyroid Disorders and Treatments",
-      "Thyroid and Parathyroid Surgery"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "PI3K gene variants are associated with elevated IL-6 levels and COVID-19 severe outcomes in a multicenter study",
-      "ano": 2026,
-      "url": "https://doi.org/10.1038/s41598-026-57773-y",
-      "quantico": false
-     },
      "relevancia": 42,
-     "orcidVistoEm": "2026-11-19T18:17:53.813Z"
+     "orcidVistoEm": "2026-12-20T15:16:18.320Z"
     },
     {
      "id": "A5013271934",
      "nome": "Murillo Frazão",
      "orcid": "0000-0001-7611-9241",
-     "trabalhos": 5,
+     "trabalhos": 8,
      "ultimoAno": 2026,
      "temas": [
       "Stroke Rehabilitation and Recovery",
@@ -23464,13 +23493,35 @@
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Technological Innovations and Future Perspectives in FES-Cycling",
+      "titulo": "Physiological Bases of FES-Cycling Therapy: Metabolic, Cardiovascular, and Ventilatory Responses",
       "ano": 2026,
-      "url": "https://doi.org/10.1007/978-3-032-23937-2_10",
+      "url": "https://doi.org/10.1007/978-3-032-23937-2_4",
       "quantico": false
      },
-     "relevancia": 33,
-     "orcidVistoEm": "2026-11-19T18:17:54.099Z"
+     "relevancia": 42,
+     "orcidVistoEm": "2026-12-20T15:16:18.681Z"
+    },
+    {
+     "id": "A5041048492",
+     "nome": "Fabyan Esberard de Lima Beltrão",
+     "orcid": "0000-0001-9713-2584",
+     "trabalhos": 6,
+     "ultimoAno": 2026,
+     "temas": [
+      "COVID-19 Clinical Research Studies",
+      "Thyroid Disorders and Treatments",
+      "SARS-CoV-2 and COVID-19 Research"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "PI3K gene variants are associated with elevated IL-6 levels and COVID-19 severe outcomes in a multicenter study",
+      "ano": 2026,
+      "url": "https://doi.org/10.1038/s41598-026-57773-y",
+      "quantico": false
+     },
+     "relevancia": 36,
+     "orcidVistoEm": "2026-12-20T15:16:19.021Z"
     },
     {
      "id": "A5101976529",
@@ -23492,7 +23543,7 @@
       "quantico": false
      },
      "relevancia": 33,
-     "orcidVistoEm": "2026-11-19T18:17:54.367Z"
+     "orcidVistoEm": "2026-12-20T15:16:19.363Z"
     },
     {
      "id": "A5111267643",
@@ -23514,25 +23565,67 @@
      },
      "relevancia": 29,
      "cargo": "Enfermeira, Unidade de Gestão da Qualidade e Segurança do Paciente",
-     "orcidVistoEm": "2026-11-19T18:17:54.645Z"
+     "orcidVistoEm": "2026-12-20T15:16:19.719Z"
     },
     {
-     "id": "A5104224680",
-     "nome": "Maria Roberta Melo Pereira Soares",
-     "orcid": "0000-0002-3507-2456",
+     "id": "A5067502730",
+     "nome": "Rosa Helena Wanderley Lacerda",
+     "orcid": "0000-0003-0011-6487",
      "trabalhos": 3,
      "ultimoAno": 2026,
      "temas": [
-      "Bone health and osteoporosis research",
-      "Nutrition and Health in Aging",
-      "Drug-Induced Hepatotoxicity and Protection"
+      "Cleft Lip and Palate Research",
+      "Orthodontics and Dentofacial Orthopedics",
+      "Dental Radiography and Imaging"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Management of osteoporosis in older men: a systematic review of randomized trials of pharmacological and non-pharmacological strategies",
+      "titulo": "GoslonAI: sistema inteligente de apoio ao diagnóstico ortodôntico em anomalias craniofaciais",
       "ano": 2026,
-      "url": "https://doi.org/10.1007/s11657-026-01709-6",
+      "url": "https://doi.org/10.59681/2175-4411.v18.iespecial.2026.1848",
+      "quantico": false
+     },
+     "relevancia": 27
+    },
+    {
+     "id": "A5072724293",
+     "nome": "Francisco Rasiah Ladchumananandasivam",
+     "orcid": "0000-0002-4718-4674",
+     "trabalhos": 3,
+     "ultimoAno": 2026,
+     "temas": [
+      "Bone health and treatments",
+      "Parathyroid Disorders and Treatments",
+      "Parasites and Host Interactions"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Acute Management of Hypercalcemia of Malignancy in Adults: A Narrative Review",
+      "ano": 2026,
+      "url": "https://doi.org/10.1055/s-0046-1829868",
+      "quantico": false
+     },
+     "relevancia": 27
+    },
+    {
+     "id": "A5058091299",
+     "nome": "Adriana Meira Tiburtino Nepomuceno",
+     "orcid": "0000-0002-0814-1575",
+     "trabalhos": 3,
+     "ultimoAno": 2026,
+     "temas": [
+      "Health Education and Validation",
+      "scientometrics and bibliometrics research",
+      "Nursing education and management"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Bibliometric overview of studies on missed nursing care / Panorama bibliométrico dos estudos sobre cuidados perdidos em enfermagem",
+      "ano": 2026,
+      "url": "https://doi.org/10.9789/2175-5361.rpcfo.v16.13435",
       "quantico": false
      },
      "relevancia": 27
@@ -23553,27 +23646,6 @@
       "titulo": "INCIDENCE OF CERVICAL CANCER IN THE STATE OF PARAÍBA IN 2023 AND ITS CORRELATION WITH CYTOPATHOLOGICAL EXAMINATION",
       "ano": 2026,
       "url": "https://doi.org/10.56238/sevened2026.020-014",
-      "quantico": false
-     },
-     "relevancia": 27
-    },
-    {
-     "id": "A5058091299",
-     "nome": "Adriana Meira Tiburtino Nepomuceno",
-     "orcid": "0000-0002-0814-1575",
-     "trabalhos": 3,
-     "ultimoAno": 2026,
-     "temas": [
-      "Health Education and Validation",
-      "Mobile Health and mHealth Applications",
-      "Innovations in Medical Education"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Validity Evidence of an Educational Video on Cardiac Catheterization for Older Adults",
-      "ano": 2026,
-      "url": "https://doi.org/10.1097/cin.0000000000001483",
       "quantico": false
      },
      "relevancia": 27
@@ -23600,84 +23672,62 @@
      "relevancia": 27
     },
     {
-     "id": "A5069016050",
-     "nome": "Valéria Bezerra da Silva",
-     "orcid": "",
+     "id": "A5081170570",
+     "nome": "Karina Carvalho Donis",
+     "orcid": "0000-0003-3028-3163",
      "trabalhos": 2,
      "ultimoAno": 2026,
      "temas": [
-      "SARS-CoV-2 and COVID-19 Research",
-      "Spondyloarthritis Studies and Treatments",
-      "Systemic Lupus Erythematosus Research"
+      "Genomics and Rare Diseases",
+      "Connective tissue disorders research"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Immunogenicity, Safety, and Clinical Outcomes Following Homologous and Heterologous SARS-CoV-2 Vaccination Regimens in Patients with Axial Spondyloarthritis and Psoriatic Arthritis: A Prospective Observational Study from the SAFER Cohort",
+      "titulo": "Correction to: Rare diseases in Brazil: a nationwide analysis of the diagnostic odyssey",
       "ano": 2026,
-      "url": "https://doi.org/10.3390/vaccines14100913",
+      "url": "https://doi.org/10.1007/s12687-026-00976-7",
       "quantico": false
      },
      "relevancia": 24
     },
     {
-     "id": "A5067502730",
-     "nome": "Rosa Helena Wanderley Lacerda",
-     "orcid": "0000-0003-0011-6487",
+     "id": "A5016119069",
+     "nome": "Rayana Elias Maia",
+     "orcid": "0000-0002-8574-0168",
      "trabalhos": 2,
      "ultimoAno": 2026,
      "temas": [
-      "Cleft Lip and Palate Research",
-      "Orthodontics and Dentofacial Orthopedics"
+      "Genomics and Rare Diseases",
+      "Connective tissue disorders research"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Three-Dimensional (3d) Morphological Evaluation of the Maxillary Arch and Its Relationship With Craniofacial Characteristics in Patients With Cleft Lip and Palate",
+      "titulo": "Correction to: Rare diseases in Brazil: a nationwide analysis of the diagnostic odyssey",
       "ano": 2026,
-      "url": "https://doi.org/10.21203/rs.3.rs-11098017/v1",
+      "url": "https://doi.org/10.1007/s12687-026-00976-7",
       "quantico": false
      },
      "relevancia": 24
     },
     {
-     "id": "A5116581589",
-     "nome": "Thais Bezerra Vasconcelos de Castro",
-     "orcid": "0000-0002-1120-301X",
+     "id": "A5130329517",
+     "nome": "Rafael Mourato Inácio da Silva",
+     "orcid": "0000-0001-9906-0190",
      "trabalhos": 2,
      "ultimoAno": 2026,
      "temas": [
-      "Reproductive Health and Contraception",
-      "Ectopic Pregnancy Diagnosis and Management",
-      "Maternal and fetal healthcare"
+      "Teleoperation and Haptic Systems",
+      "Telemedicine and Telehealth Implementation",
+      "Bariatric Surgery and Outcomes"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "O Papel da Ultrassonografia em Pacientes com Gestação Ectópica Rota: Uma Revisão Integrativa da Literatura",
+      "titulo": "REMOTE ROBOTIC HYSTERECTOMY IN GYNECOLOGIC SURGERY AND ONCOLOGY: TECHNOLOGICAL FOUNDATIONS, EDUCATIONAL IMPLICATIONS, AND ETHICAL–REGULATORY CHALLENGES",
       "ano": 2026,
-      "url": "https://doi.org/10.14295/idonline.v20i83.4488",
-      "quantico": false
-     },
-     "relevancia": 24
-    },
-    {
-     "id": "A5074279904",
-     "nome": "Alex Tiburtino Meira",
-     "orcid": "0000-0002-6685-7491",
-     "trabalhos": 2,
-     "ultimoAno": 2026,
-     "temas": [
-      "Neurology and Historical Studies",
-      "History of Science and Medicine",
-      "Health Education and Validation"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Willis and Sydenham: intersections and contrasts in early modern England",
-      "ano": 2026,
-      "url": "https://doi.org/10.1055/s-0046-1827164",
+      "url": "https://doi.org/10.1016/j.ijgc.2026.105711",
       "quantico": false
      },
      "relevancia": 24
@@ -23686,17 +23736,17 @@
   },
   "ref-sebrae-paraiba": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:17:55.138Z",
+   "buscadoEm": "2026-12-20T15:16:20.280Z",
    "pessoas": []
   },
   "ref-ipt-instituto-de-pesquisas-tecnologicas": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:17:55.425Z",
+   "buscadoEm": "2026-12-20T15:16:20.539Z",
    "pessoas": []
   },
   "ref-int-instituto-nacional-de-tecnologia": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:17:55.610Z",
+   "buscadoEm": "2026-12-20T15:16:20.814Z",
    "pessoas": []
   },
   "ref-inatel": {
@@ -23706,18 +23756,18 @@
     "tipo": "facility",
     "trabalhos": 1600
    },
-   "buscadoEm": "2026-11-19T18:17:55.786Z",
+   "buscadoEm": "2026-12-20T15:16:20.814Z",
    "pessoas": [
     {
      "id": "A5052917187",
      "nome": "Luciano Leonel Mendes",
      "orcid": "0000-0002-1996-7292",
-     "trabalhos": 12,
+     "trabalhos": 11,
      "ultimoAno": 2026,
      "temas": [
       "Metamaterials and Metasurfaces Applications",
-      "Optical Wireless Communication Technologies",
-      "Plasmonic and Surface Plasmon Research"
+      "Plasmonic and Surface Plasmon Research",
+      "Antenna Design and Analysis"
      ],
      "quantico": true,
      "afim": true,
@@ -23729,7 +23779,7 @@
      },
      "relevancia": 100,
      "cargo": "Professor",
-     "orcidVistoEm": "2026-11-19T18:17:56.562Z"
+     "orcidVistoEm": "2026-12-20T15:16:21.632Z"
     },
     {
      "id": "A5005147354",
@@ -23739,7 +23789,7 @@
      "ultimoAno": 2026,
      "temas": [
       "Wireless Communication Security Techniques",
-      "Advanced Authentication Protocols Security",
+      "Quantum Information and Cryptography",
       "Smart Agriculture and AI"
      ],
      "quantico": true,
@@ -23751,7 +23801,7 @@
       "quantico": true
      },
      "relevancia": 79,
-     "orcidVistoEm": "2026-11-19T18:17:56.839Z"
+     "orcidVistoEm": "2026-12-20T15:16:21.994Z"
     },
     {
      "id": "A5162716294",
@@ -23761,7 +23811,7 @@
      "ultimoAno": 2026,
      "temas": [
       "Wireless Communication Security Techniques",
-      "Advanced Authentication Protocols Security"
+      "Quantum Information and Cryptography"
      ],
      "quantico": true,
      "afim": true,
@@ -23781,7 +23831,7 @@
      "ultimoAno": 2026,
      "temas": [
       "Wireless Communication Security Techniques",
-      "Advanced Authentication Protocols Security"
+      "Quantum Information and Cryptography"
      ],
      "quantico": true,
      "afim": true,
@@ -23801,7 +23851,7 @@
      "ultimoAno": 2026,
      "temas": [
       "Wireless Communication Security Techniques",
-      "Advanced Authentication Protocols Security"
+      "Quantum Information and Cryptography"
      ],
      "quantico": true,
      "afim": true,
@@ -23812,51 +23862,29 @@
       "quantico": true
      },
      "relevancia": 73,
-     "orcidVistoEm": "2026-11-19T18:17:57.107Z"
+     "orcidVistoEm": "2026-12-20T15:16:22.336Z"
     },
     {
      "id": "A5017715993",
      "nome": "Felipe A. P. de Figueiredo",
      "orcid": "0000-0002-2167-7286",
-     "trabalhos": 17,
+     "trabalhos": 14,
      "ultimoAno": 2026,
      "temas": [
-      "Advanced Neural Network Applications",
-      "Advanced Wireless Communication Techniques",
-      "IoT Networks and Protocols"
-     ],
-     "quantico": false,
-     "afim": true,
-     "destaque": {
-      "titulo": "A Multicamera Classroom Dataset for Deep Learning-Based Student Action Recognition and Engagement Analysis",
-      "ano": 2026,
-      "url": "https://doi.org/10.3390/s26206608",
-      "quantico": false
-     },
-     "relevancia": 60,
-     "orcidVistoEm": "2026-11-19T18:17:57.384Z"
-    },
-    {
-     "id": "A5028331826",
-     "nome": "Samuel  Baraldi Mafra",
-     "orcid": "0000-0002-5238-1795",
-     "trabalhos": 10,
-     "ultimoAno": 2026,
-     "temas": [
+      "MIMO-OFDM Transmission and Space-Time Coding",
       "IoT Networks and Protocols",
-      "Energy Efficient Wireless Sensor Networks",
-      "Smart Agriculture and AI"
+      "Metamaterials and Metasurfaces Applications"
      ],
      "quantico": false,
      "afim": true,
      "destaque": {
-      "titulo": "Anatomy-Quality-Patient Reliability auditing for fundus-based glaucoma screening under external domain shift",
+      "titulo": "Blind Channel and Noise-Variance Estimation for MIMO Thermal Noise Modulation Systems via Generalized Expectation-Maximization",
       "ano": 2026,
-      "url": "https://doi.org/10.1016/j.icte.2026.09.004",
+      "url": "https://doi.org/10.48550/arxiv.2611.29758",
       "quantico": false
      },
      "relevancia": 60,
-     "orcidVistoEm": "2026-11-19T18:17:57.666Z"
+     "orcidVistoEm": "2026-12-20T15:16:22.690Z"
     },
     {
      "id": "A5076776322",
@@ -23878,7 +23906,29 @@
       "quantico": true
      },
      "relevancia": 58,
-     "orcidVistoEm": "2026-11-19T18:17:57.951Z"
+     "orcidVistoEm": "2026-12-20T15:16:23.051Z"
+    },
+    {
+     "id": "A5076789338",
+     "nome": "José Marcos Câmara Brito",
+     "orcid": "0000-0003-3455-8363",
+     "trabalhos": 6,
+     "ultimoAno": 2026,
+     "temas": [
+      "Cognitive Radio Networks and Spectrum Sensing",
+      "Software-Defined Networks and 5G",
+      "Human Pose and Action Recognition"
+     ],
+     "quantico": false,
+     "afim": true,
+     "destaque": {
+      "titulo": "A Multicamera Classroom Dataset for Deep Learning-Based Student Action Recognition and Engagement Analysis",
+      "ano": 2026,
+      "url": "https://doi.org/10.3390/s26206608",
+      "quantico": false
+     },
+     "relevancia": 48,
+     "orcidVistoEm": "2026-12-20T15:16:23.404Z"
     },
     {
      "id": "A5030757656",
@@ -23900,29 +23950,7 @@
       "quantico": false
      },
      "relevancia": 48,
-     "orcidVistoEm": "2026-11-19T18:17:58.235Z"
-    },
-    {
-     "id": "A5076789338",
-     "nome": "José Marcos Câmara Brito",
-     "orcid": "0000-0003-3455-8363",
-     "trabalhos": 5,
-     "ultimoAno": 2026,
-     "temas": [
-      "Cognitive Radio Networks and Spectrum Sensing",
-      "Human Pose and Action Recognition",
-      "Online Learning and Analytics"
-     ],
-     "quantico": false,
-     "afim": true,
-     "destaque": {
-      "titulo": "A Multicamera Classroom Dataset for Deep Learning-Based Student Action Recognition and Engagement Analysis",
-      "ano": 2026,
-      "url": "https://doi.org/10.3390/s26206608",
-      "quantico": false
-     },
-     "relevancia": 45,
-     "orcidVistoEm": "2026-11-19T18:17:58.522Z"
+     "orcidVistoEm": "2026-12-20T15:16:23.761Z"
     },
     {
      "id": "A5049652381",
@@ -23965,29 +23993,7 @@
       "quantico": false
      },
      "relevancia": 45,
-     "orcidVistoEm": "2026-11-19T18:17:58.800Z"
-    },
-    {
-     "id": "A5033410650",
-     "nome": "Arismar Cerqueira S.",
-     "orcid": "0000-0002-5659-4165",
-     "trabalhos": 8,
-     "ultimoAno": 2026,
-     "temas": [
-      "Advanced Photonic Communication Systems",
-      "Optical Wireless Communication Technologies",
-      "Antenna Design and Analysis"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Wideband Layered Dielectric Resonator Antenna for Millimeter-wave Applications",
-      "ano": 2026,
-      "url": "https://doi.org/10.23919/eumc69230.2026.11748241",
-      "quantico": false
-     },
-     "relevancia": 42,
-     "orcidVistoEm": "2026-11-19T18:17:59.077Z"
+     "orcidVistoEm": "2026-12-20T15:16:24.110Z"
     },
     {
      "id": "A5045244595",
@@ -23998,24 +24004,46 @@
      "temas": [
       "Plasmonic and Surface Plasmon Research",
       "Metamaterials and Metasurfaces Applications",
+      "Gold and Silver Nanoparticles Synthesis and Applications"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Quantum, Magnetoplasmonic, and Chiral Plasmonic Biosensing: Engineering Resonance for Next‐Generation Point‐of‐Care Diagnostics",
+      "ano": 2026,
+      "url": "https://doi.org/10.1002/adsr.70202",
+      "quantico": false
+     },
+     "relevancia": 42,
+     "orcidVistoEm": "2026-12-20T15:16:24.462Z"
+    },
+    {
+     "id": "A5033410650",
+     "nome": "Arismar Cerqueira S.",
+     "orcid": "0000-0002-5659-4165",
+     "trabalhos": 7,
+     "ultimoAno": 2026,
+     "temas": [
+      "Optical Wireless Communication Technologies",
+      "Advanced Photonic Communication Systems",
       "Antenna Design and Analysis"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Ultrahigh-figure-of-merit refractive-index sensing with grating-coupled magneto-optical hyperbolic metamaterials",
+      "titulo": "Wideband Layered Dielectric Resonator Antenna for Millimeter-wave Applications",
       "ano": 2026,
-      "url": "https://doi.org/10.1039/d6na00441e",
+      "url": "https://doi.org/10.23919/eumc69230.2026.11748241",
       "quantico": false
      },
-     "relevancia": 42,
-     "orcidVistoEm": "2026-11-19T18:17:59.360Z"
+     "relevancia": 39,
+     "orcidVistoEm": "2026-12-20T15:16:24.813Z"
     },
     {
      "id": "A5088603171",
      "nome": "Francisco Portelinha",
      "orcid": "0000-0001-5520-5802",
-     "trabalhos": 4,
+     "trabalhos": 3,
      "ultimoAno": 2026,
      "temas": [
       "Remote Sensing and LiDAR Applications",
@@ -24030,19 +24058,41 @@
       "url": "https://doi.org/10.1109/sas70013.2026.11744178",
       "quantico": false
      },
-     "relevancia": 42,
-     "orcidVistoEm": "2026-11-19T18:17:59.630Z"
+     "relevancia": 39,
+     "orcidVistoEm": "2026-12-20T15:16:25.158Z"
+    },
+    {
+     "id": "A5078796181",
+     "nome": "Muhammad Nauman Irshad",
+     "orcid": "0000-0003-1782-4658",
+     "trabalhos": 2,
+     "ultimoAno": 2026,
+     "temas": [
+      "Vehicle Routing Optimization Methods",
+      "Urban and Freight Transport Logistics",
+      "UAV Applications and Optimization"
+     ],
+     "quantico": false,
+     "afim": true,
+     "destaque": {
+      "titulo": "A Benchmark Dataset of Simultaneous Pickup-Delivery Instances for Demand-controlled and Emission-aware Routing",
+      "ano": 2026,
+      "url": "https://doi.org/10.1038/s41597-026-08343-4",
+      "quantico": false
+     },
+     "relevancia": 36,
+     "orcidVistoEm": "2026-12-20T15:16:25.497Z"
     }
    ]
   },
   "ref-fundacao-certi": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:00.148Z",
+   "buscadoEm": "2026-12-20T15:16:26.056Z",
    "pessoas": []
   },
   "ref-coppe-ufrj": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:00.364Z",
+   "buscadoEm": "2026-12-20T15:16:26.323Z",
    "pessoas": []
   },
   "ref-ufrgs": {
@@ -24052,18 +24102,18 @@
     "tipo": "education",
     "trabalhos": 172508
    },
-   "buscadoEm": "2026-11-19T18:18:00.667Z",
+   "buscadoEm": "2026-12-20T15:16:26.323Z",
    "pessoas": [
     {
      "id": "A5068932401",
      "nome": "Carlos F. Lardizabal",
      "orcid": "0000-0003-2979-3297",
-     "trabalhos": 8,
+     "trabalhos": 4,
      "ultimoAno": 2026,
      "temas": [
+      "Quantum Information and Cryptography",
       "Quantum Mechanics and Applications",
-      "Mathematical Dynamics and Fractals",
-      "Quantum Information and Cryptography"
+      "Advanced Operator Algebra Research"
      ],
      "quantico": true,
      "afim": true,
@@ -24073,8 +24123,51 @@
       "url": "https://doi.org/10.1088/1751-8121/ae6747",
       "quantico": true
      },
-     "relevancia": 94,
-     "orcidVistoEm": "2026-11-19T18:18:01.264Z"
+     "relevancia": 82,
+     "orcidVistoEm": "2026-12-20T15:16:27.251Z"
+    },
+    {
+     "id": "A5038442932",
+     "nome": "David Möckli",
+     "orcid": "0000-0002-4528-9755",
+     "trabalhos": 2,
+     "ultimoAno": 2026,
+     "temas": [
+      "Quantum Mechanics and Applications",
+      "Quantum Information and Cryptography"
+     ],
+     "quantico": true,
+     "afim": true,
+     "destaque": {
+      "titulo": "Local Accounts of the GHZ Experiment",
+      "ano": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2612.14892",
+      "quantico": true
+     },
+     "relevancia": 76,
+     "orcidVistoEm": "2026-12-20T15:16:27.612Z"
+    },
+    {
+     "id": "A5086717490",
+     "nome": "Marcus Ritt",
+     "orcid": "0000-0001-7894-1634",
+     "trabalhos": 2,
+     "ultimoAno": 2026,
+     "temas": [
+      "Quantum Computing Algorithms and Architecture",
+      "Complexity and Algorithms in Graphs",
+      "Vehicle Routing Optimization Methods"
+     ],
+     "quantico": true,
+     "afim": true,
+     "destaque": {
+      "titulo": "Sparse Walsh-Pauli Correlation Encoding for MaxCut: A Quantum-Inspired Formulation with Quantum-Hardware Validation",
+      "ano": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2609.08907",
+      "quantico": true
+     },
+     "relevancia": 76,
+     "orcidVistoEm": "2026-12-20T15:16:27.975Z"
     },
     {
      "id": "A5026743753",
@@ -24096,7 +24189,7 @@
       "quantico": true
      },
      "relevancia": 76,
-     "orcidVistoEm": "2026-11-19T18:18:01.540Z"
+     "orcidVistoEm": "2026-12-20T15:16:28.339Z"
     },
     {
      "id": "A5046167370",
@@ -24118,7 +24211,27 @@
       "quantico": true
      },
      "relevancia": 76,
-     "orcidVistoEm": "2026-11-19T18:18:01.816Z"
+     "orcidVistoEm": "2026-12-20T15:16:28.694Z"
+    },
+    {
+     "id": "A5135050010",
+     "nome": "Mateus Pletsch",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "Quantum Mechanics and Applications",
+      "Quantum Information and Cryptography"
+     ],
+     "quantico": true,
+     "afim": true,
+     "destaque": {
+      "titulo": "Local Accounts of the GHZ Experiment",
+      "ano": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2612.14892",
+      "quantico": true
+     },
+     "relevancia": 73
     },
     {
      "id": "A5161482804",
@@ -24142,7 +24255,7 @@
     },
     {
      "id": "A5063749335",
-     "nome": "Eder J. Scheid",
+     "nome": "Eder John Scheid",
      "orcid": "0000-0002-7989-5286",
      "trabalhos": 1,
      "ultimoAno": 2026,
@@ -24159,12 +24272,12 @@
       "quantico": true
      },
      "relevancia": 73,
-     "orcidVistoEm": "2026-11-19T18:18:02.096Z"
+     "orcidVistoEm": "2026-12-20T15:16:29.049Z"
     },
     {
-     "id": "A5119592355",
-     "nome": "Jeferson Campos Nobre",
-     "orcid": "",
+     "id": "A5072415351",
+     "nome": "Jéferson Campos Nobre",
+     "orcid": "0000-0002-6275-6503",
      "trabalhos": 1,
      "ultimoAno": 2026,
      "temas": [
@@ -24179,27 +24292,8 @@
       "url": "https://doi.org/10.5753/compbr.2026.57.9310",
       "quantico": true
      },
-     "relevancia": 73
-    },
-    {
-     "id": "A5159123602",
-     "nome": "Marcus Ritt",
-     "orcid": "",
-     "trabalhos": 1,
-     "ultimoAno": 2026,
-     "temas": [
-      "Quantum Computing Algorithms and Architecture",
-      "Complexity and Algorithms in Graphs"
-     ],
-     "quantico": true,
-     "afim": true,
-     "destaque": {
-      "titulo": "Sparse Walsh-Pauli Correlation Encoding for MaxCut: A Quantum-Inspired Formulation with Quantum-Hardware Validation",
-      "ano": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2609.08907",
-      "quantico": true
-     },
-     "relevancia": 73
+     "relevancia": 73,
+     "orcidVistoEm": "2026-12-20T15:16:29.403Z"
     },
     {
      "id": "A5024813896",
@@ -24221,7 +24315,7 @@
       "quantico": true
      },
      "relevancia": 72,
-     "orcidVistoEm": "2026-11-19T18:18:02.372Z"
+     "orcidVistoEm": "2026-12-20T15:16:29.750Z"
     },
     {
      "id": "A5107635952",
@@ -24242,7 +24336,7 @@
       "quantico": true
      },
      "relevancia": 69,
-     "orcidVistoEm": "2026-11-19T18:18:02.652Z"
+     "orcidVistoEm": "2026-12-20T15:16:30.107Z"
     },
     {
      "id": "A5117244609",
@@ -24265,48 +24359,44 @@
      "relevancia": 69
     },
     {
-     "id": "A5064210321",
-     "nome": "Alexandre Baraviera",
-     "orcid": "0000-0003-0893-6746",
-     "trabalhos": 4,
-     "ultimoAno": 2011,
+     "id": "A5126067104",
+     "nome": "Pedro Henrique Casarotto Rigon",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2025,
      "temas": [
-      "Mathematical Dynamics and Fractals",
-      "Quantum Mechanics and Applications",
-      "Game Theory and Applications"
+      "Cryptography and Data Security",
+      "Cryptography and Residue Arithmetic"
      ],
      "quantico": true,
      "afim": true,
      "destaque": {
-      "titulo": "A Dynamical Point of View of Quantum Information: Discrete Wigner Measures",
-      "ano": 2011,
-      "url": "https://doi.org/10.1007/978-3-642-14788-3_13",
+      "titulo": "Comprehensive performance evaluation of post-quantum cryptography in the QUIC protocol",
+      "ano": 2025,
+      "url": "https://openalex.org/W7128985727",
       "quantico": true
      },
-     "relevancia": 64,
-     "orcidVistoEm": "2026-11-19T18:18:02.922Z"
+     "relevancia": 69
     },
     {
-     "id": "A5062442811",
-     "nome": "Artur Oscar Lopes",
-     "orcid": "0000-0003-2040-4603",
-     "trabalhos": 4,
-     "ultimoAno": 2011,
+     "id": "A5150451813",
+     "nome": "Aline Hommerding Amorim",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2024,
      "temas": [
-      "Mathematical Dynamics and Fractals",
-      "Quantum Mechanics and Applications",
-      "Game Theory and Applications"
+      "Cryptography and Data Security",
+      "Cryptography and Residue Arithmetic"
      ],
      "quantico": true,
      "afim": true,
      "destaque": {
-      "titulo": "A Dynamical Point of View of Quantum Information: Discrete Wigner Measures",
-      "ano": 2011,
-      "url": "https://doi.org/10.1007/978-3-642-14788-3_13",
+      "titulo": "Benchmark de criptografia pós-quântica em jogos",
+      "ano": 2024,
+      "url": "https://openalex.org/W7211290358",
       "quantico": true
      },
-     "relevancia": 64,
-     "orcidVistoEm": "2026-11-19T18:18:03.200Z"
+     "relevancia": 65
     },
     {
      "id": "A5089318077",
@@ -24328,47 +24418,7 @@
       "quantico": true
      },
      "relevancia": 63,
-     "orcidVistoEm": "2026-11-19T18:18:03.481Z"
-    },
-    {
-     "id": "A5158658378",
-     "nome": "JOSÉ DANILO DA SILVA SANTOS",
-     "orcid": "",
-     "trabalhos": 1,
-     "ultimoAno": 2026,
-     "temas": [
-      "Quantum Computing Algorithms and Architecture",
-      "Science and Education Research"
-     ],
-     "quantico": true,
-     "afim": false,
-     "destaque": {
-      "titulo": "Manna Quantum Festival no Interior Alagoano: uma experiência extensionista em Computação Quântica e Educação 5.0",
-      "ano": 2026,
-      "url": "https://doi.org/10.5753/wie.2026.28343",
-      "quantico": true
-     },
-     "relevancia": 61
-    },
-    {
-     "id": "A5026863741",
-     "nome": "Eduarda Fonseca da Nova Cruz",
-     "orcid": "",
-     "trabalhos": 1,
-     "ultimoAno": 2023,
-     "temas": [
-      "Quantum Mechanics and Applications",
-      "Quantum Information and Cryptography"
-     ],
-     "quantico": true,
-     "afim": true,
-     "destaque": {
-      "titulo": "Quantum Theories with Local Information Flow",
-      "ano": 2023,
-      "url": "https://doi.org/10.1007/s13538-023-01386-7",
-      "quantico": true
-     },
-     "relevancia": 61
+     "orcidVistoEm": "2026-12-20T15:16:30.463Z"
     }
    ]
   },
@@ -24379,84 +24429,84 @@
     "tipo": "education",
     "trabalhos": 72822
    },
-   "buscadoEm": "2026-11-19T18:18:04.016Z",
+   "buscadoEm": "2026-12-20T15:16:30.764Z",
    "pessoas": [
     {
      "id": "A5062350535",
      "nome": "Celso J. Villas-Bôas",
      "orcid": "0000-0001-5622-786X",
-     "trabalhos": 14,
+     "trabalhos": 16,
      "ultimoAno": 2026,
      "temas": [
-      "Quantum Information and Cryptography",
       "Quantum Computing Algorithms and Architecture",
-      "Quantum optics and atomic interactions"
+      "Quantum Information and Cryptography",
+      "Neural Networks and Applications"
      ],
      "quantico": true,
      "afim": true,
      "destaque": {
-      "titulo": "Quantum phase estimation for nondestructive monitoring and Wigner tomography of bosonic fields",
+      "titulo": "Selecting clinical features with measurement-guided quantum feedback",
       "ano": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2608.20787",
+      "url": "https://doi.org/10.48550/arxiv.2611.40146",
       "quantico": true
      },
      "relevancia": 100,
-     "orcidVistoEm": "2026-11-19T18:18:04.508Z"
-    },
-    {
-     "id": "A5022452183",
-     "nome": "L. K. Castelano",
-     "orcid": "0000-0002-4746-3657",
-     "trabalhos": 7,
-     "ultimoAno": 2026,
-     "temas": [
-      "Quantum Computing Algorithms and Architecture",
-      "Quantum Information and Cryptography",
-      "Quantum many-body systems"
-     ],
-     "quantico": true,
-     "afim": true,
-     "destaque": {
-      "titulo": "Performance of Krotov, PRONTO and PINN for optimal control of quantum gates",
-      "ano": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2607.23276",
-      "quantico": true
-     },
-     "relevancia": 91,
-     "orcidVistoEm": "2026-11-19T18:18:04.783Z"
+     "orcidVistoEm": "2026-12-20T15:16:31.576Z"
     },
     {
      "id": "A5040352946",
      "nome": "Tiago de Souza Farias",
      "orcid": "0000-0002-6697-9333",
-     "trabalhos": 6,
+     "trabalhos": 8,
      "ultimoAno": 2026,
      "temas": [
       "Quantum Computing Algorithms and Architecture",
-      "Quantum many-body systems",
-      "Neural Networks and Applications"
+      "Neural Networks and Applications",
+      "Quantum Information and Cryptography"
      ],
      "quantico": true,
      "afim": true,
      "destaque": {
-      "titulo": "Programming Quantum Circuit Parameters with Large Language Models",
+      "titulo": "Generative Ising Models on a Quantum Annealer",
       "ano": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2611.17246",
+      "url": "https://doi.org/10.48550/arxiv.2611.37899",
       "quantico": true
      },
-     "relevancia": 88,
-     "orcidVistoEm": "2026-11-19T18:18:05.064Z"
+     "relevancia": 94,
+     "orcidVistoEm": "2026-12-20T15:16:31.934Z"
+    },
+    {
+     "id": "A5101957139",
+     "nome": "Pedro Rosário",
+     "orcid": "0000-0002-7628-7373",
+     "trabalhos": 5,
+     "ultimoAno": 2027,
+     "temas": [
+      "Quantum Information and Cryptography",
+      "Quantum Mechanics and Applications",
+      "Quantum many-body systems"
+     ],
+     "quantico": true,
+     "afim": true,
+     "destaque": {
+      "titulo": "Detecting multilevel entanglement from light-based entanglement witnesses",
+      "ano": 2026,
+      "url": "https://doi.org/10.1103/m4bn-6d48",
+      "quantico": true
+     },
+     "relevancia": 89,
+     "orcidVistoEm": "2026-12-20T15:16:32.278Z"
     },
     {
      "id": "A5114136678",
      "nome": "Gubio Gomes de Lima",
      "orcid": "0000-0002-4551-3251",
-     "trabalhos": 5,
+     "trabalhos": 6,
      "ultimoAno": 2026,
      "temas": [
       "Quantum Computing Algorithms and Architecture",
-      "Quantum Information and Cryptography",
-      "Neural Networks and Applications"
+      "Neural Networks and Applications",
+      "Quantum Information and Cryptography"
      ],
      "quantico": true,
      "afim": true,
@@ -24466,14 +24516,14 @@
       "url": "https://doi.org/10.48550/arxiv.2611.14023",
       "quantico": true
      },
-     "relevancia": 85,
-     "orcidVistoEm": "2026-11-19T18:18:05.345Z"
+     "relevancia": 88,
+     "orcidVistoEm": "2026-12-20T15:16:32.649Z"
     },
     {
      "id": "A5073493846",
      "nome": "Ciro Micheletti Diniz",
      "orcid": "0000-0002-7602-0468",
-     "trabalhos": 5,
+     "trabalhos": 6,
      "ultimoAno": 2026,
      "temas": [
       "Quantum Information and Cryptography",
@@ -24488,35 +24538,79 @@
       "url": "https://doi.org/10.48550/arxiv.2608.20787",
       "quantico": true
      },
-     "relevancia": 85,
-     "orcidVistoEm": "2026-11-19T18:18:05.611Z"
+     "relevancia": 88,
+     "orcidVistoEm": "2026-12-20T15:16:33.001Z"
+    },
+    {
+     "id": "A5022452183",
+     "nome": "L. K. Castelano",
+     "orcid": "0000-0002-4746-3657",
+     "trabalhos": 6,
+     "ultimoAno": 2026,
+     "temas": [
+      "Quantum Computing Algorithms and Architecture",
+      "Quantum Information and Cryptography",
+      "Quantum many-body systems"
+     ],
+     "quantico": true,
+     "afim": true,
+     "destaque": {
+      "titulo": "Minimal-energy optimal control of tunable two-qubit gates in superconducting platforms using continuous dynamical decoupling",
+      "ano": 2026,
+      "url": "https://doi.org/10.1103/x847-zclc",
+      "quantico": true
+     },
+     "relevancia": 88,
+     "orcidVistoEm": "2026-12-20T15:16:33.357Z"
+    },
+    {
+     "id": "A5120282896",
+     "nome": "Matheus da Silva Fonseca",
+     "orcid": "0000-0003-3036-350X",
+     "trabalhos": 4,
+     "ultimoAno": 2026,
+     "temas": [
+      "Quantum Computing Algorithms and Architecture",
+      "Quantum many-body systems",
+      "Quantum Information and Cryptography"
+     ],
+     "quantico": true,
+     "afim": true,
+     "destaque": {
+      "titulo": "Programming Quantum Circuit Parameters with Large Language Models",
+      "ano": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2611.17246",
+      "quantico": true
+     },
+     "relevancia": 82,
+     "orcidVistoEm": "2026-12-20T15:16:33.718Z"
+    },
+    {
+     "id": "A5004587880",
+     "nome": "Valter Vieira de Camargo",
+     "orcid": "0000-0002-6439-4649",
+     "trabalhos": 4,
+     "ultimoAno": 2026,
+     "temas": [
+      "Quantum Computing Algorithms and Architecture",
+      "Model-Driven Software Engineering Techniques",
+      "Scientific Computing and Data Management"
+     ],
+     "quantico": true,
+     "afim": true,
+     "destaque": {
+      "titulo": "NxM-Version Programming for Quantum Software: High-Level Components across Frameworks and Engines",
+      "ano": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2609.33255",
+      "quantico": true
+     },
+     "relevancia": 82,
+     "orcidVistoEm": "2026-12-20T15:16:34.073Z"
     },
     {
      "id": "A5022276636",
      "nome": "Gustavo Rigolin",
      "orcid": "0000-0001-8133-7788",
-     "trabalhos": 5,
-     "ultimoAno": 2026,
-     "temas": [
-      "Quantum Information and Cryptography",
-      "Quantum many-body systems",
-      "Quantum Mechanics and Applications"
-     ],
-     "quantico": true,
-     "afim": true,
-     "destaque": {
-      "titulo": "Teleportation-based quantum state tomography",
-      "ano": 2026,
-      "url": "https://doi.org/10.1103/hxc6-jdwv",
-      "quantico": true
-     },
-     "relevancia": 85,
-     "orcidVistoEm": "2026-11-19T18:18:05.898Z"
-    },
-    {
-     "id": "A5101957139",
-     "nome": "Pedro Rosário",
-     "orcid": "0000-0002-7628-7373",
      "trabalhos": 4,
      "ultimoAno": 2026,
      "temas": [
@@ -24527,35 +24621,13 @@
      "quantico": true,
      "afim": true,
      "destaque": {
-      "titulo": "Detecting multilevel entanglement from light-based entanglement witnesses",
+      "titulo": "Teleportation-based quantum state tomography",
       "ano": 2026,
-      "url": "https://doi.org/10.1103/m4bn-6d48",
+      "url": "https://doi.org/10.1103/hxc6-jdwv",
       "quantico": true
      },
      "relevancia": 82,
-     "orcidVistoEm": "2026-11-19T18:18:06.162Z"
-    },
-    {
-     "id": "A5076160033",
-     "nome": "Romain Bachelard",
-     "orcid": "0000-0002-6026-509X",
-     "trabalhos": 4,
-     "ultimoAno": 2026,
-     "temas": [
-      "Quantum Information and Cryptography",
-      "Quantum optics and atomic interactions",
-      "Quantum Mechanics and Applications"
-     ],
-     "quantico": true,
-     "afim": true,
-     "destaque": {
-      "titulo": "Detecting multilevel entanglement from light-based entanglement witnesses",
-      "ano": 2026,
-      "url": "https://doi.org/10.1103/m4bn-6d48",
-      "quantico": true
-     },
-     "relevancia": 82,
-     "orcidVistoEm": "2026-11-19T18:18:06.443Z"
+     "orcidVistoEm": "2026-12-20T15:16:34.426Z"
     },
     {
      "id": "A5066086407",
@@ -24577,73 +24649,72 @@
       "quantico": true
      },
      "relevancia": 82,
-     "orcidVistoEm": "2026-11-19T18:18:06.725Z"
+     "orcidVistoEm": "2026-12-20T15:16:34.785Z"
     },
     {
-     "id": "A5057097924",
-     "nome": "Marcio Daldin Teodoro",
-     "orcid": "0000-0002-3557-5555",
-     "trabalhos": 3,
-     "ultimoAno": 2026,
-     "temas": [
-      "2D Materials and Applications",
-      "Semiconductor Quantum Structures and Devices",
-      "Quantum Information and Cryptography"
-     ],
-     "quantico": true,
-     "afim": true,
-     "destaque": {
-      "titulo": "Implementation of a Fiber-Based Quantum Key Distribution (QKD) Testbed Using Attenuated Laser Pulses",
-      "ano": 2025,
-      "url": "https://doi.org/10.1109/sbfotoniopc66433.2025.11218470",
-      "quantico": true
-     },
-     "relevancia": 79,
-     "cargo": "",
-     "orcidVistoEm": "2026-11-19T18:18:07.001Z"
-    },
-    {
-     "id": "A5018794405",
-     "nome": "Luiz O. R. Solak",
-     "orcid": "0000-0002-4760-3357",
-     "trabalhos": 3,
-     "ultimoAno": 2026,
-     "temas": [
-      "Quantum Information and Cryptography",
-      "Quantum optics and atomic interactions",
-      "Quantum Computing Algorithms and Architecture"
-     ],
-     "quantico": true,
-     "afim": true,
-     "destaque": {
-      "titulo": "Building block for universal continuous variables computation in superconducting devices",
-      "ano": 2026,
-      "url": "https://doi.org/10.1088/2058-9565/ae9187",
-      "quantico": true
-     },
-     "relevancia": 79,
-     "orcidVistoEm": "2026-11-19T18:18:07.266Z"
-    },
-    {
-     "id": "A5022415203",
-     "nome": "Emanuel F. de Lima",
-     "orcid": "0000-0003-0354-9181",
+     "id": "A5061529636",
+     "nome": "Gabriel P. L. M. Fernandes",
+     "orcid": "0000-0001-6687-3128",
      "trabalhos": 3,
      "ultimoAno": 2026,
      "temas": [
       "Quantum Computing Algorithms and Architecture",
+      "Neural Networks and Applications",
+      "VLSI and FPGA Design Techniques"
+     ],
+     "quantico": true,
+     "afim": true,
+     "destaque": {
+      "titulo": "Generative Ising Models on a Quantum Annealer",
+      "ano": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2611.37899",
+      "quantico": true
+     },
+     "relevancia": 79,
+     "orcidVistoEm": "2026-12-20T15:16:35.130Z"
+    },
+    {
+     "id": "A5076160033",
+     "nome": "Romain Bachelard",
+     "orcid": "0000-0002-6026-509X",
+     "trabalhos": 3,
+     "ultimoAno": 2026,
+     "temas": [
+      "Quantum Information and Cryptography",
+      "Quantum Mechanics and Applications",
+      "Graphene research and applications"
+     ],
+     "quantico": true,
+     "afim": true,
+     "destaque": {
+      "titulo": "Detecting multilevel entanglement from light-based entanglement witnesses",
+      "ano": 2026,
+      "url": "https://doi.org/10.1103/m4bn-6d48",
+      "quantico": true
+     },
+     "relevancia": 79,
+     "orcidVistoEm": "2026-12-20T15:16:35.489Z"
+    },
+    {
+     "id": "A5114730520",
+     "nome": "Amanda G. Valério",
+     "orcid": "",
+     "trabalhos": 4,
+     "ultimoAno": 2025,
+     "temas": [
+      "Quantum Computing Algorithms and Architecture",
+      "Advanced Manufacturing and Logistics Optimization",
       "Quantum Information and Cryptography"
      ],
      "quantico": true,
      "afim": true,
      "destaque": {
-      "titulo": "Performance of Krotov, PRONTO and PINN for optimal control of quantum gates",
-      "ano": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2607.23276",
+      "titulo": "Continuous-variable quantum computing on a trapped ion: neural network applications",
+      "ano": 2025,
+      "url": "https://doi.org/10.1088/1402-4896/ae2164",
       "quantico": true
      },
-     "relevancia": 79,
-     "orcidVistoEm": "2026-11-19T18:18:07.547Z"
+     "relevancia": 78
     },
     {
      "id": "A5014230231",
@@ -24665,50 +24736,28 @@
       "quantico": true
      },
      "relevancia": 78,
-     "orcidVistoEm": "2026-11-19T18:18:07.825Z"
+     "orcidVistoEm": "2026-12-20T15:16:35.854Z"
     },
     {
-     "id": "A5103045458",
-     "nome": "Lucas R. S. Santos",
-     "orcid": "0000-0001-9700-884X",
+     "id": "A5165838440",
+     "nome": "Pedro M. Prado",
+     "orcid": "",
      "trabalhos": 2,
      "ultimoAno": 2026,
      "temas": [
-      "Quantum Information and Cryptography",
-      "Quantum Mechanics and Applications",
-      "Quantum Computing Algorithms and Architecture"
-     ],
-     "quantico": true,
-     "afim": true,
-     "destaque": {
-      "titulo": "Quantum phase estimation for nondestructive monitoring and Wigner tomography of bosonic fields",
-      "ano": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2608.20787",
-      "quantico": true
-     },
-     "relevancia": 76,
-     "orcidVistoEm": "2026-11-19T18:18:08.093Z"
-    },
-    {
-     "id": "A5114730520",
-     "nome": "Amanda G. Valério",
-     "orcid": "",
-     "trabalhos": 3,
-     "ultimoAno": 2025,
-     "temas": [
       "Quantum Computing Algorithms and Architecture",
-      "Quantum Information and Cryptography",
-      "VLSI and FPGA Design Techniques"
+      "Neural Networks and Reservoir Computing",
+      "Metaheuristic Optimization Algorithms Research"
      ],
      "quantico": true,
      "afim": true,
      "destaque": {
-      "titulo": "Continuous-variable quantum computing on a trapped ion: neural network applications",
-      "ano": 2025,
-      "url": "https://doi.org/10.1088/1402-4896/ae2164",
+      "titulo": "Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation",
+      "ano": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2612.15362",
       "quantico": true
      },
-     "relevancia": 75
+     "relevancia": 76
     }
    ]
   },
@@ -24719,13 +24768,13 @@
     "tipo": "education",
     "trabalhos": 26120
    },
-   "buscadoEm": "2026-11-19T18:18:08.624Z",
+   "buscadoEm": "2026-12-20T15:16:36.155Z",
    "pessoas": [
     {
      "id": "A5042449790",
      "nome": "Carlos H. S. Vieira",
      "orcid": "0000-0001-7809-6215",
-     "trabalhos": 6,
+     "trabalhos": 4,
      "ultimoAno": 2026,
      "temas": [
       "Quantum Information and Cryptography",
@@ -24740,8 +24789,8 @@
       "url": "https://doi.org/10.48550/arxiv.2609.05248",
       "quantico": true
      },
-     "relevancia": 88,
-     "orcidVistoEm": "2026-11-19T18:18:09.191Z"
+     "relevancia": 82,
+     "orcidVistoEm": "2026-12-20T15:16:37.272Z"
     },
     {
      "id": "A5052772005",
@@ -24763,7 +24812,7 @@
       "quantico": true
      },
      "relevancia": 81,
-     "orcidVistoEm": "2026-11-19T18:18:09.468Z"
+     "orcidVistoEm": "2026-12-20T15:16:37.636Z"
     },
     {
      "id": "A5067821904",
@@ -24774,7 +24823,7 @@
      "temas": [
       "Quantum Information and Cryptography",
       "Quantum optics and atomic interactions",
-      "Quantum Mechanics and Applications"
+      "Mechanical and Optical Resonators"
      ],
      "quantico": true,
      "afim": true,
@@ -24785,18 +24834,18 @@
       "quantico": true
      },
      "relevancia": 79,
-     "orcidVistoEm": "2026-11-19T18:18:09.741Z"
+     "orcidVistoEm": "2026-12-20T15:16:37.994Z"
     },
     {
      "id": "A5023423317",
-     "nome": "V. S. Shchesnovich",
+     "nome": "Valery S. Shchesnovich",
      "orcid": "0000-0002-6294-4993",
      "trabalhos": 3,
      "ultimoAno": 2026,
      "temas": [
       "Quantum Information and Cryptography",
-      "Quantum Computing Algorithms and Architecture",
-      "Quantum optics and atomic interactions"
+      "Quantum optics and atomic interactions",
+      "Quantum Mechanics and Applications"
      ],
      "quantico": true,
      "afim": true,
@@ -24807,7 +24856,7 @@
       "quantico": true
      },
      "relevancia": 79,
-     "orcidVistoEm": "2026-11-19T18:18:10.019Z"
+     "orcidVistoEm": "2026-12-20T15:16:38.349Z"
     },
     {
      "id": "A5070741687",
@@ -24830,7 +24879,28 @@
      },
      "relevancia": 78,
      "cargo": "Professor do Magistério Superior",
-     "orcidVistoEm": "2026-11-19T18:18:10.296Z"
+     "orcidVistoEm": "2026-12-20T15:16:38.713Z"
+    },
+    {
+     "id": "A5063964417",
+     "nome": "H. M. Florez",
+     "orcid": "0000-0001-5847-1890",
+     "trabalhos": 2,
+     "ultimoAno": 2026,
+     "temas": [
+      "Quantum Information and Cryptography",
+      "Quantum optics and atomic interactions"
+     ],
+     "quantico": true,
+     "afim": true,
+     "destaque": {
+      "titulo": "Uncovering Hidden Entanglement in Twin Beams",
+      "ano": 2026,
+      "url": "https://doi.org/10.1103/1rdk-5zzk",
+      "quantico": true
+     },
+     "relevancia": 76,
+     "orcidVistoEm": "2026-12-20T15:16:39.069Z"
     },
     {
      "id": "A5072745237",
@@ -24851,7 +24921,7 @@
       "quantico": true
      },
      "relevancia": 76,
-     "orcidVistoEm": "2026-11-19T18:18:10.572Z"
+     "orcidVistoEm": "2026-12-20T15:16:39.426Z"
     },
     {
      "id": "A5041197456",
@@ -24873,7 +24943,29 @@
       "quantico": true
      },
      "relevancia": 76,
-     "orcidVistoEm": "2026-11-19T18:18:10.852Z"
+     "orcidVistoEm": "2026-12-20T15:16:39.777Z"
+    },
+    {
+     "id": "A5051701597",
+     "nome": "M. E. O. Bezerra",
+     "orcid": "0000-0003-1550-2575",
+     "trabalhos": 2,
+     "ultimoAno": 2026,
+     "temas": [
+      "Quantum Information and Cryptography",
+      "Quantum optics and atomic interactions",
+      "Quantum Mechanics and Applications"
+     ],
+     "quantico": true,
+     "afim": true,
+     "destaque": {
+      "titulo": "A generating-function approach to the interference of squeezed states with partial distinguishability",
+      "ano": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2602.00071",
+      "quantico": true
+     },
+     "relevancia": 76,
+     "orcidVistoEm": "2026-12-20T15:16:40.130Z"
     },
     {
      "id": "A5157238642",
@@ -24896,27 +24988,6 @@
      "relevancia": 73
     },
     {
-     "id": "A5063964417",
-     "nome": "H. M. Florez",
-     "orcid": "0000-0001-5847-1890",
-     "trabalhos": 1,
-     "ultimoAno": 2026,
-     "temas": [
-      "Quantum Information and Cryptography",
-      "Quantum optics and atomic interactions"
-     ],
-     "quantico": true,
-     "afim": true,
-     "destaque": {
-      "titulo": "Uncovering Hidden Entanglement in Twin Beams",
-      "ano": 2026,
-      "url": "https://doi.org/10.1103/1rdk-5zzk",
-      "quantico": true
-     },
-     "relevancia": 73,
-     "orcidVistoEm": "2026-11-19T18:18:11.133Z"
-    },
-    {
      "id": "A5058982389",
      "nome": "Ogobuchi Daniel Okey",
      "orcid": "0000-0003-0686-2763",
@@ -24935,7 +25006,7 @@
       "quantico": true
      },
      "relevancia": 73,
-     "orcidVistoEm": "2026-11-19T18:18:11.409Z"
+     "orcidVistoEm": "2026-12-20T15:16:40.494Z"
     },
     {
      "id": "A5110283080",
@@ -24956,7 +25027,7 @@
       "quantico": true
      },
      "relevancia": 69,
-     "orcidVistoEm": "2026-11-19T18:18:11.679Z"
+     "orcidVistoEm": "2026-12-20T15:16:40.838Z"
     },
     {
      "id": "A5002927899",
@@ -24997,28 +25068,7 @@
       "quantico": true
      },
      "relevancia": 68,
-     "orcidVistoEm": "2026-11-19T18:18:11.947Z"
-    },
-    {
-     "id": "A5040648003",
-     "nome": "André G. S. Landulfo",
-     "orcid": "0000-0002-3717-4966",
-     "trabalhos": 2,
-     "ultimoAno": 2024,
-     "temas": [
-      "Quantum Information and Cryptography",
-      "Black Holes and Theoretical Physics"
-     ],
-     "quantico": true,
-     "afim": true,
-     "destaque": {
-      "titulo": "Relativistic quantum broadcast channel",
-      "ano": 2024,
-      "url": "https://doi.org/10.1103/physrevd.109.065020",
-      "quantico": true
-     },
-     "relevancia": 68,
-     "orcidVistoEm": "2026-11-19T18:18:12.212Z"
+     "orcidVistoEm": "2026-12-20T15:16:41.181Z"
     },
     {
      "id": "A5040992504",
@@ -25039,7 +25089,7 @@
       "quantico": true
      },
      "relevancia": 65,
-     "orcidVistoEm": "2026-11-19T18:18:12.484Z"
+     "orcidVistoEm": "2026-12-20T15:16:41.520Z"
     }
    ]
   },
@@ -25050,50 +25100,128 @@
     "tipo": "company",
     "trabalhos": 28
    },
-   "buscadoEm": "2026-11-19T18:18:13.120Z",
+   "buscadoEm": "2026-12-20T15:16:41.820Z",
    "pessoas": [
     {
-     "id": "A5003805293",
-     "nome": "Sílvio Romero de Lemos Meira",
-     "orcid": "0000-0002-4319-6918",
-     "trabalhos": 4,
+     "id": "A5086828941",
+     "nome": "Pierre Lucena Raboni",
+     "orcid": "",
+     "trabalhos": 2,
      "ultimoAno": 2026,
      "temas": [
-      "Artificial Intelligence Applications",
-      "Ethics and Social Impacts of AI",
-      "Organizational Management and Leadership"
+      "Entrepreneurship Studies and Influences",
+      "University-Industry-Government Innovation Models",
+      "Innovative Approaches in Technology and Social Development"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "The Role of AI in Research -In Particular, in Computer Science",
+      "titulo": "Educação, Comunidades e Mentoria como Base do Desenvolvimento Empreendedor em Goiás: um relato sobre o Hub Goiás",
       "ano": 2026,
-      "url": "https://doi.org/10.2139/ssrn.7683963",
+      "url": "https://openalex.org/W7250314073",
       "quantico": false
      },
-     "relevancia": 30,
-     "orcidVistoEm": "2026-11-19T18:18:13.442Z"
+     "relevancia": 24
     },
     {
-     "id": "A5116485972",
-     "nome": "Silvio Meira",
+     "id": "A5168080149",
+     "nome": "Karolline Lira Brasileiro",
      "orcid": "",
-     "trabalhos": 4,
-     "ultimoAno": 2025,
+     "trabalhos": 1,
+     "ultimoAno": 2026,
      "temas": [
-      "Scientific Research and Philosophical Inquiry",
-      "Diverse Interdisciplinary Research Studies",
-      "Digital Platforms and Economics"
+      "Entrepreneurship Studies and Influences",
+      "Regional Economic Development and Innovation"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Informaticity: Towards a Comprehensive Framework for Information Systems",
-      "ano": 2025,
-      "url": "https://doi.org/10.2139/ssrn.5079487",
+      "titulo": "Escalabilidade de programas de empreendedorismo inovador e desenvolvimento de negócios em políticas públicas de CT&I",
+      "ano": 2026,
+      "url": "https://openalex.org/W7250281471",
       "quantico": false
      },
-     "relevancia": 26
+     "relevancia": 21
+    },
+    {
+     "id": "A5168172300",
+     "nome": "Stefanie Zacarin Pereira",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "Entrepreneurship Studies and Influences",
+      "University-Industry-Government Innovation Models"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Educação, Comunidades e Mentoria como Base do Desenvolvimento Empreendedor em Goiás: um relato sobre o Hub Goiás",
+      "ano": 2026,
+      "url": "https://openalex.org/W7250314073",
+      "quantico": false
+     },
+     "relevancia": 21
+    },
+    {
+     "id": "A5168032543",
+     "nome": "Suellen Kalita Vieira Bastos",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "Entrepreneurship Studies and Influences",
+      "University-Industry-Government Innovation Models"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Educação, Comunidades e Mentoria como Base do Desenvolvimento Empreendedor em Goiás: um relato sobre o Hub Goiás",
+      "ano": 2026,
+      "url": "https://openalex.org/W7250314073",
+      "quantico": false
+     },
+     "relevancia": 21
+    },
+    {
+     "id": "A5080368016",
+     "nome": "Karolline F. Siqueira",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "Innovative Approaches in Technology and Social Development",
+      "E-Government and Public Services"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Inovação aberta no setor público: Da Estratégia de Fomento à Consolidação de CPSI no Programa GovTech Goiás",
+      "ano": 2026,
+      "url": "https://openalex.org/W7250324265",
+      "quantico": false
+     },
+     "relevancia": 21
+    },
+    {
+     "id": "A5147624707",
+     "nome": "Arthur Henrique Tavares de Lyra Costa",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "Speech and dialogue systems",
+      "Speech Recognition and Synthesis"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Integração de Agentes de Inteligência Artificial com Sistema de Voz Convencional via VoIP e Asterisk",
+      "ano": 2026,
+      "url": "https://doi.org/10.5753/wperformance.2026.21812",
+      "quantico": false
+     },
+     "relevancia": 21
     },
     {
      "id": "A5120049550",
@@ -25199,27 +25327,6 @@
      "relevancia": 17
     },
     {
-     "id": "A5110165399",
-     "nome": "Sílvio R. L. Meira",
-     "orcid": "",
-     "trabalhos": 2,
-     "ultimoAno": 2024,
-     "temas": [
-      "Business Strategies and Innovation",
-      "Innovation and Knowledge Management",
-      "Management and Organizational Practices"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "I 3 : Innovation Irrationality = Impact",
-      "ano": 2024,
-      "url": "https://doi.org/10.2139/ssrn.4890826",
-      "quantico": false
-     },
-     "relevancia": 16
-    },
-    {
      "id": "A5116497379",
      "nome": "Lúcio Ribeiro",
      "orcid": "",
@@ -25227,7 +25334,7 @@
      "ultimoAno": 2021,
      "temas": [
       "Multi-Criteria Decision Making",
-      "Optimization and Mathematical Programming"
+      "Decision Support System Applications"
      ],
      "quantico": false,
      "afim": true,
@@ -25280,34 +25387,15 @@
      "relevancia": 9
     },
     {
-     "id": "A5087060141",
-     "nome": "José Alexandre Ferreira Filho",
-     "orcid": "",
-     "trabalhos": 2,
-     "ultimoAno": 2022,
-     "temas": [
-      "University-Industry-Government Innovation Models",
-      "Regional Development and Innovation"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Políticas públicas, gênese e evolução institucional: o caso do porto digital",
-      "ano": 2022,
-      "url": "https://doi.org/10.55034/smrv3n2-013",
-      "quantico": false
-     },
-     "relevancia": 8
-    },
-    {
      "id": "A5038417146",
      "nome": "Helda Oliveira Barros",
      "orcid": "0000-0003-2337-493X",
-     "trabalhos": 1,
+     "trabalhos": 2,
      "ultimoAno": 2022,
      "temas": [
       "Innovative Approaches in Technology and Social Development",
-      "Business Strategies and Innovation"
+      "Corporate Strategy and Business Model Case Studies",
+      "Design Education and Practice"
      ],
      "quantico": false,
      "afim": false,
@@ -25317,118 +25405,78 @@
       "url": "https://doi.org/10.29147/datjournal.v7i2.622",
       "quantico": false
      },
-     "relevancia": 5
-    },
-    {
-     "id": "A5075139403",
-     "nome": "Davi da Silva Carvalho",
-     "orcid": "",
-     "trabalhos": 1,
-     "ultimoAno": 2022,
-     "temas": [
-      "University-Industry-Government Innovation Models",
-      "Regional Development and Innovation"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Políticas públicas, gênese e evolução institucional: o caso do porto digital",
-      "ano": 2022,
-      "url": "https://doi.org/10.55034/smrv3n2-013",
-      "quantico": false
-     },
-     "relevancia": 5
-    },
-    {
-     "id": "A5074838913",
-     "nome": "Juliano Leal Almeida Peixoto",
-     "orcid": "",
-     "trabalhos": 1,
-     "ultimoAno": 2022,
-     "temas": [
-      "University-Industry-Government Innovation Models",
-      "Regional Development and Innovation"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Fatores Determinantes da Evolução Institucional e Tecnológica do Porto Digital",
-      "ano": 2022,
-      "url": "https://doi.org/10.55034/smrv3n2-014",
-      "quantico": false
-     },
-     "relevancia": 5
+     "relevancia": 8
     }
    ]
   },
   "ref-accenture-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:13.943Z",
+   "buscadoEm": "2026-12-20T15:16:42.612Z",
    "pessoas": []
   },
   "ref-deloitte-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:14.119Z",
+   "buscadoEm": "2026-12-20T15:16:42.846Z",
    "pessoas": []
   },
   "ref-ey-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:14.310Z",
+   "buscadoEm": "2026-12-20T15:16:43.089Z",
    "pessoas": []
   },
   "ref-pwc-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:14.553Z",
+   "buscadoEm": "2026-12-20T15:16:43.351Z",
    "pessoas": []
   },
   "ref-kpmg-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:14.760Z",
+   "buscadoEm": "2026-12-20T15:16:43.600Z",
    "pessoas": []
   },
   "ref-iqm-quantum-computers": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:15.134Z",
+   "buscadoEm": "2026-12-20T15:16:43.825Z",
    "pessoas": []
   },
   "ref-pasqal": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:15.315Z",
+   "buscadoEm": "2026-12-20T15:16:44.074Z",
    "pessoas": []
   },
   "ref-quantinuum": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:15.600Z",
+   "buscadoEm": "2026-12-20T15:16:44.295Z",
    "pessoas": []
   },
   "ref-ionq": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:15.830Z",
+   "buscadoEm": "2026-12-20T15:16:44.539Z",
    "pessoas": []
   },
   "ref-d-wave": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:16.078Z",
+   "buscadoEm": "2026-12-20T15:16:44.787Z",
    "pessoas": []
   },
   "ref-rigetti-computing": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:16.271Z",
+   "buscadoEm": "2026-12-20T15:16:45.043Z",
    "pessoas": []
   },
   "ref-xanadu": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:16.457Z",
+   "buscadoEm": "2026-12-20T15:16:45.360Z",
    "pessoas": []
   },
   "ref-q-ctrl": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:16.631Z",
+   "buscadoEm": "2026-12-20T15:16:45.594Z",
    "pessoas": []
   },
   "ref-classiq": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:16.810Z",
+   "buscadoEm": "2026-12-20T15:16:45.830Z",
    "pessoas": []
   },
   "ref-multiverse-computing": {
@@ -34230,7 +34278,7 @@
    "pessoas": []
   }
  },
- "atualizadoEm": "2026-12-19T15:01:01.553Z",
+ "atualizadoEm": "2026-12-20T15:16:45.830Z",
  "fonte": "OpenAlex (produção científica e técnica) e ORCID (dados tornados públicos pelos próprios pesquisadores)",
  "versao": 3
 }

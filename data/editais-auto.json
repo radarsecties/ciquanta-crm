@@ -1,7 +1,17 @@
 {
- "atualizadoEm": "2026-12-19T14:59:55.215Z",
+ "atualizadoEm": "2026-12-20T15:15:56.365Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
+  {
+   "id": "ed-e60d6adaafae",
+   "titulo": "Finep lança edital de R$ 50 milhões para reciclagem",
+   "orgao": "Amazonas1",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZllncG9lS3dlbnZ3UlpudEQ1Qndaemx3clVEZ0FMX3pkcHRlQXh6TGw5UWUteTZmbFZRMks1alNoWUk1V082cC1HNlVzQW55UWhDRWxUdWc1TGtTSjdMTjBIT205bk1yVDYwdmw2YWYxMmI4bHVYdFdwNXNaZGtYSm13?oc=5",
+   "publicado": "2026-12-19T14:50:00.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-20T15:15:46.443Z"
+  },
   {
    "id": "ed-636e6f9d0aad",
    "titulo": "Finep lança edital de R$ 50 milhões para cooperativas de reciclagem",
@@ -301,6 +311,16 @@
    "prazo": "",
    "fonte": "Google Notícias",
    "coletadoEm": "2026-12-12T02:29:21.033Z"
+  },
+  {
+   "id": "ed-f22a0c14fc4b",
+   "titulo": "FAPESP e Cern abrem chamada de até R$ 7,5 milhões para pesquisas no maior laboratório de física do mundo",
+   "orgao": "Engenharia é",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YZE5wRDNGWktxSWNldXNMTzdZRUpDZmwwSmNTMDdvRkkxZ05yT2NvVGRxR0haZEpBYWhjdVRwSTBlLTI3V1hTc01iTjg4VXBLLXZTS0xQbXQ4dUpzWDg5LXZfUGJKTFJqd21CRVg3Zkw?oc=5",
+   "publicado": "2026-11-28T08:00:00.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-20T15:15:50.149Z"
   },
   {
    "id": "ed-326457d0316f",
