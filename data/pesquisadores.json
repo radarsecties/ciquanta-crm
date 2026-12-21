@@ -25481,67 +25481,67 @@
   },
   "ref-multiverse-computing": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:16.985Z",
+   "buscadoEm": "2026-12-21T18:58:54.041Z",
    "pessoas": []
   },
   "ref-terra-quantum": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:17.168Z",
+   "buscadoEm": "2026-12-21T18:58:54.326Z",
    "pessoas": []
   },
   "ref-sandboxaq": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:17.394Z",
+   "buscadoEm": "2026-12-21T18:58:54.589Z",
    "pessoas": []
   },
   "ref-qc-ware": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:17.928Z",
+   "buscadoEm": "2026-12-21T18:58:55.392Z",
    "pessoas": []
   },
   "ref-origin-quantum": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:18.487Z",
+   "buscadoEm": "2026-12-21T18:58:55.668Z",
    "pessoas": []
   },
   "ref-quantumctek": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:18.726Z",
+   "buscadoEm": "2026-12-21T18:58:55.940Z",
    "pessoas": []
   },
   "ref-oxford-quantum-circuits": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:18.905Z",
+   "buscadoEm": "2026-12-21T18:58:56.217Z",
    "pessoas": []
   },
   "ref-alice-bob": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:19.107Z",
+   "buscadoEm": "2026-12-21T18:58:56.477Z",
    "pessoas": []
   },
   "ref-quantum-machines": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:25.881Z",
+   "buscadoEm": "2026-12-21T18:58:56.744Z",
    "pessoas": []
   },
   "ref-bluefors": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:26.081Z",
+   "buscadoEm": "2026-12-21T18:58:57.032Z",
    "pessoas": []
   },
   "ref-zurich-instruments": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:26.304Z",
+   "buscadoEm": "2026-12-21T18:58:57.306Z",
    "pessoas": []
   },
   "ref-keysight-technologies": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:26.485Z",
+   "buscadoEm": "2026-12-21T18:58:57.576Z",
    "pessoas": []
   },
   "ref-id-quantique": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:26.773Z",
+   "buscadoEm": "2026-12-21T18:58:57.858Z",
    "pessoas": []
   },
   "ref-porto": {
@@ -25551,50 +25551,128 @@
     "tipo": "company",
     "trabalhos": 28
    },
-   "buscadoEm": "2026-11-19T18:18:27.015Z",
+   "buscadoEm": "2026-12-21T18:58:57.858Z",
    "pessoas": [
     {
-     "id": "A5003805293",
-     "nome": "Sílvio Romero de Lemos Meira",
-     "orcid": "0000-0002-4319-6918",
-     "trabalhos": 4,
+     "id": "A5086828941",
+     "nome": "Pierre Lucena Raboni",
+     "orcid": "",
+     "trabalhos": 2,
      "ultimoAno": 2026,
      "temas": [
-      "Artificial Intelligence Applications",
-      "Ethics and Social Impacts of AI",
-      "Organizational Management and Leadership"
+      "Entrepreneurship Studies and Influences",
+      "University-Industry-Government Innovation Models",
+      "Innovative Approaches in Technology and Social Development"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "The Role of AI in Research -In Particular, in Computer Science",
+      "titulo": "Educação, Comunidades e Mentoria como Base do Desenvolvimento Empreendedor em Goiás: um relato sobre o Hub Goiás",
       "ano": 2026,
-      "url": "https://doi.org/10.2139/ssrn.7683963",
+      "url": "https://openalex.org/W7250314073",
       "quantico": false
      },
-     "relevancia": 30,
-     "orcidVistoEm": "2026-11-19T18:18:27.399Z"
+     "relevancia": 24
     },
     {
-     "id": "A5116485972",
-     "nome": "Silvio Meira",
+     "id": "A5168080149",
+     "nome": "Karolline Lira Brasileiro",
      "orcid": "",
-     "trabalhos": 4,
-     "ultimoAno": 2025,
+     "trabalhos": 1,
+     "ultimoAno": 2026,
      "temas": [
-      "Scientific Research and Philosophical Inquiry",
-      "Diverse Interdisciplinary Research Studies",
-      "Digital Platforms and Economics"
+      "Entrepreneurship Studies and Influences",
+      "Regional Economic Development and Innovation"
      ],
      "quantico": false,
      "afim": false,
      "destaque": {
-      "titulo": "Informaticity: Towards a Comprehensive Framework for Information Systems",
-      "ano": 2025,
-      "url": "https://doi.org/10.2139/ssrn.5079487",
+      "titulo": "Escalabilidade de programas de empreendedorismo inovador e desenvolvimento de negócios em políticas públicas de CT&I",
+      "ano": 2026,
+      "url": "https://openalex.org/W7250281471",
       "quantico": false
      },
-     "relevancia": 26
+     "relevancia": 21
+    },
+    {
+     "id": "A5168172300",
+     "nome": "Stefanie Zacarin Pereira",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "Entrepreneurship Studies and Influences",
+      "University-Industry-Government Innovation Models"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Educação, Comunidades e Mentoria como Base do Desenvolvimento Empreendedor em Goiás: um relato sobre o Hub Goiás",
+      "ano": 2026,
+      "url": "https://openalex.org/W7250314073",
+      "quantico": false
+     },
+     "relevancia": 21
+    },
+    {
+     "id": "A5168032543",
+     "nome": "Suellen Kalita Vieira Bastos",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "Entrepreneurship Studies and Influences",
+      "University-Industry-Government Innovation Models"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Educação, Comunidades e Mentoria como Base do Desenvolvimento Empreendedor em Goiás: um relato sobre o Hub Goiás",
+      "ano": 2026,
+      "url": "https://openalex.org/W7250314073",
+      "quantico": false
+     },
+     "relevancia": 21
+    },
+    {
+     "id": "A5080368016",
+     "nome": "Karolline F. Siqueira",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "Innovative Approaches in Technology and Social Development",
+      "E-Government and Public Services"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Inovação aberta no setor público: Da Estratégia de Fomento à Consolidação de CPSI no Programa GovTech Goiás",
+      "ano": 2026,
+      "url": "https://openalex.org/W7250324265",
+      "quantico": false
+     },
+     "relevancia": 21
+    },
+    {
+     "id": "A5147624707",
+     "nome": "Arthur Henrique Tavares de Lyra Costa",
+     "orcid": "",
+     "trabalhos": 1,
+     "ultimoAno": 2026,
+     "temas": [
+      "Speech and dialogue systems",
+      "Speech Recognition and Synthesis"
+     ],
+     "quantico": false,
+     "afim": false,
+     "destaque": {
+      "titulo": "Integração de Agentes de Inteligência Artificial com Sistema de Voz Convencional via VoIP e Asterisk",
+      "ano": 2026,
+      "url": "https://doi.org/10.5753/wperformance.2026.21812",
+      "quantico": false
+     },
+     "relevancia": 21
     },
     {
      "id": "A5120049550",
@@ -25700,27 +25778,6 @@
      "relevancia": 17
     },
     {
-     "id": "A5110165399",
-     "nome": "Sílvio R. L. Meira",
-     "orcid": "",
-     "trabalhos": 2,
-     "ultimoAno": 2024,
-     "temas": [
-      "Business Strategies and Innovation",
-      "Innovation and Knowledge Management",
-      "Management and Organizational Practices"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "I 3 : Innovation Irrationality = Impact",
-      "ano": 2024,
-      "url": "https://doi.org/10.2139/ssrn.4890826",
-      "quantico": false
-     },
-     "relevancia": 16
-    },
-    {
      "id": "A5116497379",
      "nome": "Lúcio Ribeiro",
      "orcid": "",
@@ -25728,7 +25785,7 @@
      "ultimoAno": 2021,
      "temas": [
       "Multi-Criteria Decision Making",
-      "Optimization and Mathematical Programming"
+      "Decision Support System Applications"
      ],
      "quantico": false,
      "afim": true,
@@ -25781,34 +25838,15 @@
      "relevancia": 9
     },
     {
-     "id": "A5087060141",
-     "nome": "José Alexandre Ferreira Filho",
-     "orcid": "",
-     "trabalhos": 2,
-     "ultimoAno": 2022,
-     "temas": [
-      "University-Industry-Government Innovation Models",
-      "Regional Development and Innovation"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Políticas públicas, gênese e evolução institucional: o caso do porto digital",
-      "ano": 2022,
-      "url": "https://doi.org/10.55034/smrv3n2-013",
-      "quantico": false
-     },
-     "relevancia": 8
-    },
-    {
      "id": "A5038417146",
      "nome": "Helda Oliveira Barros",
      "orcid": "0000-0003-2337-493X",
-     "trabalhos": 1,
+     "trabalhos": 2,
      "ultimoAno": 2022,
      "temas": [
       "Innovative Approaches in Technology and Social Development",
-      "Business Strategies and Innovation"
+      "Corporate Strategy and Business Model Case Studies",
+      "Design Education and Practice"
      ],
      "quantico": false,
      "afim": false,
@@ -25818,98 +25856,58 @@
       "url": "https://doi.org/10.29147/datjournal.v7i2.622",
       "quantico": false
      },
-     "relevancia": 5
-    },
-    {
-     "id": "A5075139403",
-     "nome": "Davi da Silva Carvalho",
-     "orcid": "",
-     "trabalhos": 1,
-     "ultimoAno": 2022,
-     "temas": [
-      "University-Industry-Government Innovation Models",
-      "Regional Development and Innovation"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Políticas públicas, gênese e evolução institucional: o caso do porto digital",
-      "ano": 2022,
-      "url": "https://doi.org/10.55034/smrv3n2-013",
-      "quantico": false
-     },
-     "relevancia": 5
-    },
-    {
-     "id": "A5074838913",
-     "nome": "Juliano Leal Almeida Peixoto",
-     "orcid": "",
-     "trabalhos": 1,
-     "ultimoAno": 2022,
-     "temas": [
-      "University-Industry-Government Innovation Models",
-      "Regional Development and Innovation"
-     ],
-     "quantico": false,
-     "afim": false,
-     "destaque": {
-      "titulo": "Fatores Determinantes da Evolução Institucional e Tecnológica do Porto Digital",
-      "ano": 2022,
-      "url": "https://doi.org/10.55034/smrv3n2-014",
-      "quantico": false
-     },
-     "relevancia": 5
+     "relevancia": 8
     }
    ]
   },
   "ref-bb-seguridade": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:27.909Z",
+   "buscadoEm": "2026-12-21T18:58:58.665Z",
    "pessoas": []
   },
   "ref-bradesco-seguros": {
    "instituicao": null,
-   "buscadoEm": "2026-11-19T18:18:28.079Z",
+   "buscadoEm": "2026-12-21T18:58:58.917Z",
    "pessoas": []
   },
   "ref-caixa-seguridade": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:05.913Z",
+   "buscadoEm": "2026-12-21T18:58:59.182Z",
    "pessoas": []
   },
   "ref-irb-re": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:06.169Z",
+   "buscadoEm": "2026-12-21T18:58:59.440Z",
    "pessoas": []
   },
   "ref-brasilprev": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:06.442Z",
+   "buscadoEm": "2026-12-21T18:58:59.731Z",
    "pessoas": []
   },
   "ref-mapfre-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:06.712Z",
+   "buscadoEm": "2026-12-21T18:58:59.978Z",
    "pessoas": []
   },
   "ref-tokio-marine-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:06.968Z",
+   "buscadoEm": "2026-12-21T18:59:00.254Z",
    "pessoas": []
   },
   "ref-marfrig": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:07.238Z",
+   "buscadoEm": "2026-12-21T18:59:00.540Z",
    "pessoas": []
   },
   "ref-minerva-foods": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:07.502Z",
+   "buscadoEm": "2026-12-21T18:59:00.864Z",
    "pessoas": []
   },
   "ref-coamo": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:07.781Z",
+   "buscadoEm": "2026-12-21T18:59:01.136Z",
    "pessoas": []
   },
   "ref-cooxupe": {
@@ -25919,7 +25917,7 @@
     "tipo": "other",
     "trabalhos": 17
    },
-   "buscadoEm": "2026-11-20T00:56:08.032Z",
+   "buscadoEm": "2026-12-21T18:59:01.136Z",
    "pessoas": [
     {
      "id": "A5112075875",
@@ -25940,7 +25938,7 @@
       "quantico": false
      },
      "relevancia": 29,
-     "orcidVistoEm": "2026-11-20T00:56:08.772Z"
+     "orcidVistoEm": "2026-12-21T18:59:01.721Z"
     },
     {
      "id": "A5052273218",
@@ -26087,32 +26085,32 @@
   },
   "ref-sao-martinho": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:09.376Z",
+   "buscadoEm": "2026-12-21T18:59:02.285Z",
    "pessoas": []
   },
   "ref-climatempo": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:09.752Z",
+   "buscadoEm": "2026-12-21T18:59:02.566Z",
    "pessoas": []
   },
   "ref-ambipar": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:10.060Z",
+   "buscadoEm": "2026-12-21T18:59:02.820Z",
    "pessoas": []
   },
   "ref-re-green": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:10.316Z",
+   "buscadoEm": "2026-12-21T18:59:03.099Z",
    "pessoas": []
   },
   "ref-mombak": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:10.574Z",
+   "buscadoEm": "2026-12-21T18:59:03.368Z",
    "pessoas": []
   },
   "ref-moss": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:10.825Z",
+   "buscadoEm": "2026-12-21T18:59:03.629Z",
    "pessoas": []
   },
   "ref-light": {
@@ -26122,7 +26120,7 @@
     "tipo": "company",
     "trabalhos": 1
    },
-   "buscadoEm": "2026-11-20T00:56:11.129Z",
+   "buscadoEm": "2026-12-21T18:59:03.629Z",
    "pessoas": [
     {
      "id": "A5046433140",
@@ -26148,67 +26146,67 @@
   },
   "ref-casa-dos-ventos": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:11.758Z",
+   "buscadoEm": "2026-12-21T18:59:04.313Z",
    "pessoas": []
   },
   "ref-vibra-energia": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:12.027Z",
+   "buscadoEm": "2026-12-21T18:59:04.567Z",
    "pessoas": []
   },
   "ref-anglo-american-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:12.300Z",
+   "buscadoEm": "2026-12-21T18:59:04.834Z",
    "pessoas": []
   },
   "ref-nexa-resources": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:12.689Z",
+   "buscadoEm": "2026-12-21T18:59:05.100Z",
    "pessoas": []
   },
   "ref-alcoa-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:12.982Z",
+   "buscadoEm": "2026-12-21T18:59:05.379Z",
    "pessoas": []
   },
   "ref-oxiteno-indorama": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:13.234Z",
+   "buscadoEm": "2026-12-21T18:59:05.648Z",
    "pessoas": []
   },
   "ref-tupy": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:13.498Z",
+   "buscadoEm": "2026-12-21T18:59:05.907Z",
    "pessoas": []
   },
   "ref-abb-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:13.936Z",
+   "buscadoEm": "2026-12-21T18:59:06.169Z",
    "pessoas": []
   },
   "ref-schneider-electric-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:14.192Z",
+   "buscadoEm": "2026-12-21T18:59:06.445Z",
    "pessoas": []
   },
   "ref-romi": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:14.495Z",
+   "buscadoEm": "2026-12-21T18:59:06.702Z",
    "pessoas": []
   },
   "ref-whirlpool-brasil": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:14.768Z",
+   "buscadoEm": "2026-12-21T18:59:06.978Z",
    "pessoas": []
   },
   "ref-alpargatas": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:15.024Z",
+   "buscadoEm": "2026-12-21T18:59:07.245Z",
    "pessoas": []
   },
   "ref-chipus-microelectronics": {
    "instituicao": null,
-   "buscadoEm": "2026-11-20T00:56:15.281Z",
+   "buscadoEm": "2026-12-21T18:59:07.522Z",
    "pessoas": []
   },
   "ref-multi": {
@@ -34278,7 +34276,7 @@
    "pessoas": []
   }
  },
- "atualizadoEm": "2026-12-20T15:16:45.830Z",
+ "atualizadoEm": "2026-12-21T18:59:07.522Z",
  "fonte": "OpenAlex (produção científica e técnica) e ORCID (dados tornados públicos pelos próprios pesquisadores)",
  "versao": 3
 }

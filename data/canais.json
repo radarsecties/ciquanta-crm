@@ -872,14 +872,12 @@
    "buscaWebEm": "2026-12-10T07:55:48.093Z"
   },
   "ref-re-green": {
-   "verificadoEm": "2026-12-18T15:46:34.985Z",
+   "verificadoEm": "2026-12-21T18:58:28.410Z",
    "versao": 2,
-   "status": "erro",
-   "erro": "fetch failed",
+   "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "",
-   "buscaWebEm": "2026-12-18T22:27:44.090Z"
+   "linkedin": ""
   },
   "ref-inpe": {
    "verificadoEm": "2026-11-17T18:35:27.356Z",
@@ -891,14 +889,13 @@
    "buscaWebEm": "2026-11-19T18:18:28.787Z"
   },
   "ref-moss": {
-   "verificadoEm": "2026-12-18T15:46:27.650Z",
+   "verificadoEm": "2026-12-21T18:58:24.253Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": "",
-   "buscaWebEm": "2026-12-18T22:27:44.160Z"
+   "linkedin": ""
   },
   "ref-cemaden": {
    "verificadoEm": "2026-11-17T18:35:29.870Z",
@@ -1063,14 +1060,14 @@
    "linkedin": "https://br.linkedin.com/company/energisa"
   },
   "ref-equatorial": {
-   "verificadoEm": "2026-12-18T15:46:29.761Z",
+   "verificadoEm": "2026-12-21T18:58:24.790Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-18T15:48:27.606Z"
+   "buscaWebEm": "2026-12-21T18:59:07.920Z"
   },
   "ref-energisa-paraiba": {
    "verificadoEm": "2026-11-17T18:35:52.921Z",
@@ -1191,14 +1188,14 @@
    "buscaWebEm": "2026-11-26T01:57:38.295Z"
   },
   "ref-auren-energia": {
-   "verificadoEm": "2026-12-18T15:46:27.306Z",
+   "verificadoEm": "2026-12-21T18:58:24.151Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-18T15:48:28.003Z"
+   "buscaWebEm": "2026-12-21T18:59:08.313Z"
   },
   "ref-casa-dos-ventos": {
    "verificadoEm": "2026-11-17T18:36:17.669Z",
@@ -1210,14 +1207,14 @@
    "buscaWebEm": "2026-12-11T09:27:30.878Z"
   },
   "ref-petrobras": {
-   "verificadoEm": "2026-12-18T15:46:29.378Z",
+   "verificadoEm": "2026-12-21T18:58:24.828Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-18T15:48:27.527Z"
+   "buscaWebEm": "2026-12-21T18:59:07.846Z"
   },
   "ref-isa-energia-brasil": {
    "verificadoEm": "2026-11-17T18:36:20.599Z",
@@ -1262,24 +1259,24 @@
    "buscaWebEm": "2026-11-20T00:56:21.057Z"
   },
   "ref-taesa": {
-   "verificadoEm": "2026-12-18T15:46:54.965Z",
+   "verificadoEm": "2026-12-21T18:58:49.956Z",
    "versao": 2,
    "status": "erro",
    "erro": "fetch failed",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-18T15:48:27.926Z"
+   "buscaWebEm": "2026-12-21T18:59:08.229Z"
   },
   "ref-prio": {
-   "verificadoEm": "2026-12-18T15:46:27.337Z",
+   "verificadoEm": "2026-12-21T18:58:24.201Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-18T15:48:28.079Z"
+   "buscaWebEm": "2026-12-21T18:59:08.390Z"
   },
   "ref-totalenergies-brasil": {
    "verificadoEm": "2026-11-17T18:36:35.772Z",
@@ -1291,14 +1288,14 @@
    "buscaWebEm": "2026-11-20T00:56:21.150Z"
   },
   "ref-acelen": {
-   "verificadoEm": "2026-12-18T15:46:27.464Z",
+   "verificadoEm": "2026-12-21T18:58:24.210Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-18T15:48:28.155Z"
+   "buscaWebEm": "2026-12-21T18:59:08.472Z"
   },
   "ref-repsol-sinopec-brasil": {
    "verificadoEm": "2026-11-17T18:36:38.460Z",
@@ -1319,14 +1316,14 @@
    "buscaWebEm": "2026-11-26T19:00:38.139Z"
   },
   "ref-ibp-instituto-brasileiro-de-petroleo-e-g": {
-   "verificadoEm": "2026-12-18T15:46:27.670Z",
+   "verificadoEm": "2026-12-21T18:58:24.394Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-18T15:48:28.231Z"
+   "buscaWebEm": "2026-12-21T18:59:08.555Z"
   },
   "ref-edp-brasil": {
    "verificadoEm": "2026-11-17T18:36:45.779Z",
@@ -1353,14 +1350,14 @@
    "buscaWebEm": "2026-11-26T19:00:37.773Z"
   },
   "ref-gerdau": {
-   "verificadoEm": "2026-12-18T15:46:28.805Z",
+   "verificadoEm": "2026-12-21T18:58:24.825Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-18T22:27:43.485Z"
+   "buscaWebEm": "2026-12-21T18:59:08.640Z"
   },
   "ref-vibra-energia": {
    "verificadoEm": "2026-11-17T18:36:50.249Z",
@@ -1396,14 +1393,13 @@
    "buscaWebEm": "2026-11-20T00:56:21.334Z"
   },
   "ref-nexa-resources": {
-   "verificadoEm": "2026-12-18T15:46:27.183Z",
+   "verificadoEm": "2026-12-21T18:58:24.165Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": "",
-   "buscaWebEm": "2026-12-18T22:27:44.229Z"
+   "linkedin": ""
   },
   "ref-vale": {
    "verificadoEm": "2026-11-17T18:36:54.167Z",
@@ -1536,14 +1532,14 @@
    "buscaWebEm": "2026-11-20T17:49:54.168Z"
   },
   "ref-weg": {
-   "verificadoEm": "2026-12-18T15:46:27.716Z",
+   "verificadoEm": "2026-12-21T18:58:24.321Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-18T15:48:27.683Z"
+   "buscaWebEm": "2026-12-21T18:59:07.999Z"
   },
   "ref-usiminas": {
    "verificadoEm": "2026-11-17T18:37:11.058Z",
@@ -1573,24 +1569,22 @@
    "buscaWebEm": "2026-11-27T01:56:50.554Z"
   },
   "ref-ambev": {
-   "verificadoEm": "2026-12-18T15:46:28.122Z",
+   "verificadoEm": "2026-12-21T18:58:24.410Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": "",
-   "buscaWebEm": "2026-12-18T22:27:43.570Z"
+   "linkedin": ""
   },
   "ref-alpargatas": {
-   "verificadoEm": "2026-12-18T15:46:27.890Z",
+   "verificadoEm": "2026-12-21T18:58:24.369Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": "",
-   "buscaWebEm": "2026-12-18T22:27:44.291Z"
+   "linkedin": ""
   },
   "ref-siemens-brasil": {
    "verificadoEm": "2026-11-17T18:37:18.186Z",
@@ -1803,14 +1797,13 @@
    "buscaWebEm": "2026-11-20T17:49:54.511Z"
   },
   "ref-movida": {
-   "verificadoEm": "2026-12-18T15:46:28.815Z",
+   "verificadoEm": "2026-12-21T18:58:24.459Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": "",
-   "buscaWebEm": "2026-12-20T15:16:46.078Z"
+   "linkedin": ""
   },
   "ref-motorola-mobility": {
    "verificadoEm": "2026-11-18T01:20:02.900Z",
@@ -1850,14 +1843,13 @@
    "linkedin": "https://www.linkedin.com/company/rumologistica"
   },
   "ref-azul-linhas-aereas": {
-   "verificadoEm": "2026-12-18T15:46:29.362Z",
+   "verificadoEm": "2026-12-21T18:58:24.609Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": "",
-   "buscaWebEm": "2026-12-18T22:27:43.642Z"
+   "linkedin": ""
   },
   "ref-latam-brasil": {
    "verificadoEm": "2026-11-18T01:20:08.627Z",
@@ -2026,14 +2018,13 @@
    "buscaWebEm": "2026-11-28T01:41:49.923Z"
   },
   "ref-marcopolo": {
-   "verificadoEm": "2026-12-18T15:46:28.299Z",
+   "verificadoEm": "2026-12-21T18:58:24.434Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": "",
-   "buscaWebEm": "2026-12-20T15:16:46.182Z"
+   "linkedin": ""
   },
   "ref-bosch-brasil": {
    "verificadoEm": "2026-11-18T01:20:24.014Z",
@@ -2045,14 +2036,13 @@
    "buscaWebEm": "2026-11-28T17:33:34.847Z"
   },
   "ref-magazine-luiza": {
-   "verificadoEm": "2026-12-18T15:46:29.557Z",
+   "verificadoEm": "2026-12-21T18:58:24.610Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": "",
-   "buscaWebEm": "2026-12-18T22:27:43.707Z"
+   "linkedin": ""
   },
   "ref-volkswagen-do-brasil": {
    "verificadoEm": "2026-11-18T01:20:24.512Z",
@@ -2064,14 +2054,13 @@
    "buscaWebEm": "2026-11-20T17:49:54.634Z"
   },
   "ref-ifood": {
-   "verificadoEm": "2026-12-18T15:46:27.687Z",
+   "verificadoEm": "2026-12-21T18:58:24.274Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": "",
-   "buscaWebEm": "2026-12-18T22:27:43.776Z"
+   "linkedin": ""
   },
   "ref-porto-de-suape": {
    "verificadoEm": "2026-11-18T01:20:25.496Z",
@@ -2083,14 +2072,13 @@
    "buscaWebEm": "2026-12-12T09:57:10.047Z"
   },
   "ref-ita-instituto-tecnologico-de-aeronautica": {
-   "verificadoEm": "2026-12-18T15:46:29.909Z",
+   "verificadoEm": "2026-12-21T18:58:24.840Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": "",
-   "buscaWebEm": "2026-12-18T22:27:43.835Z"
+   "linkedin": ""
   },
   "ref-embraer": {
    "verificadoEm": "2026-11-18T01:20:29.311Z",
@@ -2120,14 +2108,14 @@
    "buscaWebEm": "2026-11-20T17:49:54.763Z"
   },
   "ref-vivo-telefonica-brasil": {
-   "verificadoEm": "2026-12-18T15:46:31.052Z",
+   "verificadoEm": "2026-12-21T18:58:25.565Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-18T15:48:27.761Z"
+   "buscaWebEm": "2026-12-21T18:59:08.074Z"
   },
   "ref-loggi": {
    "verificadoEm": "2026-11-18T01:20:36.509Z",
@@ -2178,14 +2166,13 @@
    "buscaWebEm": "2026-11-28T17:33:35.398Z"
   },
   "ref-ericsson-brasil": {
-   "verificadoEm": "2026-12-18T15:46:30.388Z",
+   "verificadoEm": "2026-12-21T18:58:24.931Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": "",
-   "buscaWebEm": "2026-12-18T22:27:43.906Z"
+   "linkedin": ""
   },
   "ref-tim-brasil": {
    "verificadoEm": "2026-11-18T01:20:44.570Z",
@@ -2206,14 +2193,13 @@
    "buscaWebEm": "2026-11-21T00:17:06.338Z"
   },
   "ref-intelbras": {
-   "verificadoEm": "2026-12-18T15:46:28.914Z",
+   "verificadoEm": "2026-12-21T18:58:24.480Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": "",
-   "buscaWebEm": "2026-12-18T22:27:44.020Z"
+   "linkedin": ""
   },
   "ref-nokia-brasil": {
    "verificadoEm": "2026-11-18T01:20:51.043Z",
@@ -2652,14 +2638,14 @@
    "linkedin": ""
   },
   "ref-ufpe": {
-   "verificadoEm": "2026-12-18T15:46:54.965Z",
+   "verificadoEm": "2026-12-21T18:58:49.956Z",
    "versao": 2,
    "status": "erro",
    "erro": "fetch failed",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-18T15:48:27.450Z"
+   "buscaWebEm": "2026-12-21T18:59:07.753Z"
   },
   "ref-usp": {
    "verificadoEm": "2026-11-18T01:21:54.865Z",
@@ -2671,14 +2657,14 @@
    "buscaWebEm": "2026-11-21T16:50:19.736Z"
   },
   "ref-ufcg": {
-   "verificadoEm": "2026-12-18T15:46:54.965Z",
+   "verificadoEm": "2026-12-21T18:58:49.956Z",
    "versao": 2,
    "status": "erro",
    "erro": "fetch failed",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-18T15:48:27.837Z"
+   "buscaWebEm": "2026-12-21T18:59:08.150Z"
   },
   "ref-eviden-atos": {
    "emails": [],
@@ -4447,5 +4433,5 @@
    "buscaWebEm": "2026-12-20T15:16:47.042Z"
   }
  },
- "atualizadoEm": "2026-12-20T15:16:47.123Z"
+ "atualizadoEm": "2026-12-21T18:59:08.717Z"
 }

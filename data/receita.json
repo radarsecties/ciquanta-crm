@@ -872,13 +872,13 @@
    "cnae": "2910701",
    "cnaeDesc": "Fabricação de automóveis, camionetas e utilitários",
    "porte": "DEMAIS",
-   "natureza": "Sociedade Empresária Limitada",
+   "natureza": "Sociedade Empresaria Limitada",
    "municipio": "SOROCABA",
    "uf": "SP",
    "capital": 6709980000,
    "abertura": "2008-11-19",
    "email": "",
-   "atualizadoEm": "2026-11-21T16:48:09.530Z"
+   "atualizadoEm": "2026-12-21T18:58:52.299Z"
   },
   "ref-ime-instituto-militar-de-engenharia": {
    "cnpj": "00394452000103",
@@ -897,5 +897,5 @@
    "atualizadoEm": "2026-12-18T15:47:12.026Z"
   }
  },
- "atualizadoEm": "2026-12-20T15:15:58.092Z"
+ "atualizadoEm": "2026-12-21T18:58:53.599Z"
 }

@@ -1,21 +1,21 @@
 {
- "coletadoEm": "2026-12-20T15:15:23.368Z",
+ "coletadoEm": "2026-12-21T18:57:44.197Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-20T12:15",
-  "total": 215,
-  "pessoas": 205,
+  "atualizado": "2026-12-21T15:57",
+  "total": 217,
+  "pessoas": 207,
   "instituicoes": 10,
   "ufs": 21,
   "cidades": 81,
-  "fora": 0.641860465116279,
+  "fora": 0.6359447004608295,
   "porUf": [
    {
     "uf": "PB",
-    "pessoas": 74,
+    "pessoas": 76,
     "insts": 3,
-    "total": 77
+    "total": 79
    },
    {
     "uf": "SP",
@@ -141,7 +141,7 @@
   "regioes": [
    {
     "r": "Nordeste",
-    "n": 119
+    "n": 121
    },
    {
     "r": "Sudeste",
@@ -393,11 +393,16 @@
    },
    {
     "dia": "2026-12-20",
-    "n": 2,
-    "acum": 215
+    "n": 3,
+    "acum": 216
+   },
+   {
+    "dia": "2026-12-21",
+    "n": 1,
+    "acum": 217
    }
   ],
-  "cad7": 37,
+  "cad7": 29,
   "prev": 8,
   "rec": 329,
   "img": 0.8770491803278688,
@@ -425,7 +430,7 @@
   "exp": [
    30,
    92,
-   73
+   75
   ],
   "atuantesUf": [
    {
@@ -476,22 +481,22 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 161,
+    "n": 163,
     "b": 9
    },
    {
     "r": "IA e computação quântica",
-    "n": 160,
+    "n": 162,
     "b": 9
    },
    {
     "r": "Algoritmos e software quântico",
-    "n": 134,
+    "n": 135,
     "b": 9
    },
    {
     "r": "Otimização",
-    "n": 97,
+    "n": 99,
     "b": 9
    },
    {
@@ -516,7 +521,7 @@
    },
    {
     "r": "Materiais quânticos",
-    "n": 52,
+    "n": 53,
     "b": 3
    },
    {
@@ -536,11 +541,11 @@
    },
    {
     "r": "Empreendedor(a)",
-    "n": 33
+    "n": 34
    },
    {
     "r": "Pesquisador(a)",
-    "n": 32
+    "n": 33
    },
    {
     "r": "Mestrando(a) ou doutorando(a)",
@@ -898,6 +903,15 @@
    "dia": "2026-12-20",
    "cadastros": 215,
    "pessoas": 205,
+   "instituicoes": 10,
+   "ufs": 21,
+   "previstos": 8,
+   "recebidos": 329
+  },
+  {
+   "dia": "2026-12-21",
+   "cadastros": 217,
+   "pessoas": 207,
    "instituicoes": 10,
    "ufs": 21,
    "previstos": 8,

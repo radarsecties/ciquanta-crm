@@ -1,7 +1,27 @@
 {
- "atualizadoEm": "2026-12-20T15:15:56.365Z",
+ "atualizadoEm": "2026-12-21T18:58:24.064Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
+  {
+   "id": "ed-3bee739f66e2",
+   "titulo": "Edital da Finep de R$ 50 milhões para cooperativas de catadores recebe propostas de empresas até 25 de março de 2027",
+   "orgao": "Mais Minas",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPS0pjVk95WFlRc3ZWVVcxSU1tZlZPaWFmS1E3MFBFT2FBRkVmWk5VMU1LT0NwbjE4NVJPc1JyRExhbjdlQkp4emNlaHZydGV3VVlYTlNfYlJzaklTdnN3T21JWlRjOGVOcUpSbHhIT0ptZWlqTkZlTUlCSndweV9tU04yZ0dZR2x5N3dpSEhnVXFrVHVFMWZibnFWR3JRa19mNjVjUE56MUJqTXZ6dzBxdVQwdHo1Q3A1VlIybmRQQkpvakZNWXV4WFJocFREOUdtX3kzZTRDTmpQVHhKZkFWemt2VXpsazFKRm5r?oc=5",
+   "publicado": "2026-12-20T10:46:00.000Z",
+   "prazo": "2027-03-25",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-21T18:58:14.300Z"
+  },
+  {
+   "id": "ed-dfcf4386a263",
+   "titulo": "Finep abre edital com R$ 50 milhões para apoiar cooperativas de reciclagem",
+   "orgao": "PrimeiroJornal",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZlFWUlhjSzNKeU5IX0h5cENWT2NQTUhhcHFQdTMxdUJhWlB3N1dfcUpvVnpJSUtHLXVMVEFQcTNkNkxEdnRSaWpGam51MDd1dUJpeFVmcEdYMDlTN0JpVDlLMzAxbmpSTVV5bUtjNEJuTG9OMjctNjRScHZSQktPSzdjZVRZNTAwVkhoNTFoRVlIM2YxS3NJVFRqQ01ZN3JKVm91NWRPbTI?oc=5",
+   "publicado": "2026-12-19T16:34:59.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-21T18:58:14.300Z"
+  },
   {
    "id": "ed-e60d6adaafae",
    "titulo": "Finep lança edital de R$ 50 milhões para reciclagem",
