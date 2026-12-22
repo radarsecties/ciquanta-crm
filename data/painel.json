@@ -1,15 +1,15 @@
 {
- "coletadoEm": "2026-12-22T16:45:34.098Z",
+ "coletadoEm": "2026-12-22T23:33:28.369Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-22T13:45",
-  "total": 218,
-  "pessoas": 208,
+  "atualizado": "2026-12-22T20:33",
+  "total": 219,
+  "pessoas": 209,
   "instituicoes": 10,
   "ufs": 21,
   "cidades": 82,
-  "fora": 0.6376146788990825,
+  "fora": 0.639269406392694,
   "porUf": [
    {
     "uf": "PB",
@@ -43,9 +43,9 @@
    },
    {
     "uf": "GO",
-    "pessoas": 8,
+    "pessoas": 9,
     "insts": 0,
-    "total": 8
+    "total": 9
    },
    {
     "uf": "MG",
@@ -153,7 +153,7 @@
    },
    {
     "r": "Centro-Oeste",
-    "n": 14
+    "n": 15
    },
    {
     "r": "Norte",
@@ -403,11 +403,11 @@
    },
    {
     "dia": "2026-12-22",
-    "n": 1,
-    "acum": 218
+    "n": 2,
+    "acum": 219
    }
   ],
-  "cad7": 26,
+  "cad7": 27,
   "prev": 8,
   "rec": 329,
   "img": 0.8770491803278688,
@@ -434,7 +434,7 @@
   ],
   "exp": [
    30,
-   93,
+   94,
    75
   ],
   "atuantesUf": [
@@ -486,17 +486,17 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 164,
+    "n": 165,
     "b": 9
    },
    {
     "r": "IA e computação quântica",
-    "n": 163,
+    "n": 164,
     "b": 9
    },
    {
     "r": "Algoritmos e software quântico",
-    "n": 136,
+    "n": 137,
     "b": 9
    },
    {
@@ -506,7 +506,7 @@
    },
    {
     "r": "Comunicação quântica",
-    "n": 81,
+    "n": 82,
     "b": 5
    },
    {
@@ -516,7 +516,7 @@
    },
    {
     "r": "Hardware e qubits supercondutores",
-    "n": 71,
+    "n": 72,
     "b": 3
    },
    {
@@ -538,7 +538,7 @@
   "categorias": [
    {
     "r": "Estudante de graduação",
-    "n": 57
+    "n": 58
    },
    {
     "r": "Profissional da indústria",
@@ -924,8 +924,8 @@
   },
   {
    "dia": "2026-12-22",
-   "cadastros": 218,
-   "pessoas": 208,
+   "cadastros": 219,
+   "pessoas": 209,
    "instituicoes": 10,
    "ufs": 21,
    "previstos": 8,

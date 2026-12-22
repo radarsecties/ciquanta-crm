@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-22T16:46:08.140Z",
+ "atualizadoEm": "2026-12-22T23:34:01.484Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
   {
@@ -11,6 +11,16 @@
    "prazo": "",
    "fonte": "Google Notícias",
    "coletadoEm": "2026-12-22T01:00:22.195Z"
+  },
+  {
+   "id": "ed-8f3a65ecb3c8",
+   "titulo": "Finep abre edital de R$ 50 milhões para levar tecnologia a cooperativas de reciclagem",
+   "orgao": "universo.coop",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTVFBdWN2N1RINnl3SDdvQTZiUzRJMFZpMnJrUnhSSlE0Rk54OUFUblZPaEZwaTJ3R0ZMVVRfVFVFeEtzWUU2bFNLYzdzSEw0Y1NwQzFVRDRhYVNUVDhMaENfd0FHbVJfcE1GcVBxTm9MQnpoeGJQTmZVa3hlczFtbmxBUXE4Q0EzUmx6VHpleG5Wak41RUNDdmY1dGp1Qnd2Wk5zUVBBcGNHeVRybkxPczhyQQ?oc=5",
+   "publicado": "2026-12-21T13:26:41.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-22T23:33:49.371Z"
   },
   {
    "id": "ed-3bee739f66e2",

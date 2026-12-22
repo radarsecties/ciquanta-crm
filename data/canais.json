@@ -2031,7 +2031,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-22T23:34:50.774Z"
   },
   "ref-bosch-brasil": {
    "verificadoEm": "2026-11-18T01:20:24.014Z",
@@ -4443,7 +4444,62 @@
    "emails": [],
    "status": "ok",
    "buscaWebEm": "2026-12-20T15:16:47.042Z"
+  },
+  "ref-nstech": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-22T23:34:50.870Z"
+  },
+  "ref-intelipost": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-22T23:34:50.945Z"
+  },
+  "ref-speedbird-aero": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-22T23:34:51.042Z"
+  },
+  "ref-unimed-joao-pessoa": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-22T23:34:51.119Z"
+  },
+  "ref-cagepa": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-22T23:34:51.207Z"
+  },
+  "ref-pbgas": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-22T23:34:51.282Z"
+  },
+  "ref-sao-braz": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-22T23:34:51.370Z"
+  },
+  "ref-porto-de-cabedelo": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-22T23:34:51.449Z"
+  },
+  "ref-fitec": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-22T23:34:51.528Z"
+  },
+  "ref-tecgraf-puc-rio": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-22T23:34:51.605Z"
+  },
+  "ref-ufpr": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-22T23:34:51.691Z"
   }
  },
- "atualizadoEm": "2026-12-22T16:46:34.321Z"
+ "atualizadoEm": "2026-12-22T23:34:51.770Z"
 }
