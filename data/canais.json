@@ -50,14 +50,14 @@
    "buscaWebEm": "2026-11-24T04:06:28.639Z"
   },
   "ref-banco-inter": {
-   "verificadoEm": "2026-12-19T14:59:56.660Z",
+   "verificadoEm": "2026-12-22T16:46:08.676Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 404",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-19T15:01:02.205Z"
+   "buscaWebEm": "2026-12-22T16:46:33.846Z"
   },
   "ref-banco-do-brasil": {
    "verificadoEm": "2026-11-18T18:06:38.516Z",
@@ -204,14 +204,14 @@
    "buscaWebEm": "2026-11-24T04:06:29.086Z"
   },
   "ref-caixa-economica-federal": {
-   "verificadoEm": "2026-12-19T14:59:56.139Z",
+   "verificadoEm": "2026-12-22T16:46:08.827Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-19T15:01:01.906Z"
+   "buscaWebEm": "2026-12-22T16:46:33.578Z"
   },
   "ref-bb-seguridade": {
    "verificadoEm": "2026-11-19T00:45:59.969Z",
@@ -329,14 +329,14 @@
    "buscaWebEm": "2026-12-10T00:06:08.205Z"
   },
   "ref-hospital-israelita-albert-einstein": {
-   "verificadoEm": "2026-12-19T14:59:55.984Z",
+   "verificadoEm": "2026-12-22T16:46:08.689Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-19T15:01:01.820Z"
+   "buscaWebEm": "2026-12-22T16:46:33.500Z"
   },
   "ref-caixa-seguridade": {
    "verificadoEm": "2026-11-19T00:46:17.512Z",
@@ -456,14 +456,14 @@
    "buscaWebEm": "2026-11-24T20:11:13.659Z"
   },
   "ref-eurofarma": {
-   "verificadoEm": "2026-12-19T14:59:55.441Z",
+   "verificadoEm": "2026-12-22T16:46:08.418Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-19T15:01:01.969Z"
+   "buscaWebEm": "2026-12-22T16:46:33.654Z"
   },
   "ref-bp-a-beneficencia-portuguesa-de-sao-paul": {
    "verificadoEm": "2026-11-19T00:46:36.799Z",
@@ -481,14 +481,14 @@
    "buscaWebEm": "2026-11-25T02:47:55.675Z"
   },
   "ref-ache-laboratorios": {
-   "verificadoEm": "2026-12-19T14:59:55.497Z",
+   "verificadoEm": "2026-12-22T16:46:08.422Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-19T15:01:02.041Z"
+   "buscaWebEm": "2026-12-22T16:46:33.713Z"
   },
   "ref-hypera-pharma": {
    "verificadoEm": "2026-11-19T00:46:35.818Z",
@@ -583,14 +583,14 @@
    "buscaWebEm": "2026-11-25T02:47:55.908Z"
   },
   "ref-jbs": {
-   "verificadoEm": "2026-12-19T14:59:55.606Z",
+   "verificadoEm": "2026-12-22T16:46:08.498Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-19T15:01:02.273Z"
+   "buscaWebEm": "2026-12-22T16:46:33.919Z"
   },
   "ref-blau-farmaceutica": {
    "verificadoEm": "2026-11-19T00:46:51.540Z",
@@ -659,24 +659,24 @@
    "buscaWebEm": "2026-11-25T19:16:57.029Z"
   },
   "ref-marfrig": {
-   "verificadoEm": "2026-12-19T15:00:09.140Z",
+   "verificadoEm": "2026-12-22T16:46:22.240Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 504",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-19T15:01:02.618Z"
+   "buscaWebEm": "2026-12-22T16:46:34.254Z"
   },
   "ref-syngenta-brasil": {
-   "verificadoEm": "2026-12-19T14:59:55.574Z",
+   "verificadoEm": "2026-12-22T16:46:08.561Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-19T15:01:02.101Z"
+   "buscaWebEm": "2026-12-22T16:46:33.780Z"
   },
   "ref-minerva-foods": {
    "verificadoEm": "2026-11-19T00:47:14.028Z",
@@ -774,14 +774,14 @@
    "buscaWebEm": "2026-12-10T07:55:47.889Z"
   },
   "ref-solinftec": {
-   "verificadoEm": "2026-12-19T14:59:55.304Z",
+   "verificadoEm": "2026-12-22T16:46:08.244Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-19T15:01:02.346Z"
+   "buscaWebEm": "2026-12-22T16:46:33.984Z"
   },
   "ref-john-deere-brasil": {
    "verificadoEm": "2026-11-19T00:47:20.663Z",
@@ -3075,14 +3075,14 @@
    "buscaWebEm": "2026-11-18T18:08:17.108Z"
   },
   "ref-bid-banco-interamericano-de-desenvolvime": {
-   "verificadoEm": "2026-12-19T14:59:55.262Z",
+   "verificadoEm": "2026-12-22T16:46:08.255Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-19T15:01:02.417Z"
+   "buscaWebEm": "2026-12-22T16:46:34.053Z"
   },
   "ref-suframa": {
    "verificadoEm": "2026-11-18T18:05:29.234Z",
@@ -3516,14 +3516,14 @@
    "buscaWebEm": "2026-12-08T21:23:12.713Z"
   },
   "ref-quantum-machines": {
-   "verificadoEm": "2026-12-19T14:59:55.387Z",
+   "verificadoEm": "2026-12-22T16:46:08.311Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-19T15:01:02.489Z"
+   "buscaWebEm": "2026-12-22T16:46:34.115Z"
   },
   "ref-alice-bob": {
    "verificadoEm": "2026-11-18T18:06:21.425Z",
@@ -3544,14 +3544,14 @@
    "buscaWebEm": "2026-12-09T03:56:20.146Z"
   },
   "ref-keysight-technologies": {
-   "verificadoEm": "2026-12-19T14:59:56.002Z",
+   "verificadoEm": "2026-12-22T16:46:08.790Z",
    "versao": 2,
    "status": "erro",
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-12-19T15:01:02.550Z"
+   "buscaWebEm": "2026-12-22T16:46:34.183Z"
   },
   "ref-iqm-quantum-computers": {
    "verificadoEm": "2026-11-18T18:06:24.341Z",
@@ -4445,5 +4445,5 @@
    "buscaWebEm": "2026-12-20T15:16:47.042Z"
   }
  },
- "atualizadoEm": "2026-12-22T01:01:18.433Z"
+ "atualizadoEm": "2026-12-22T16:46:34.321Z"
 }

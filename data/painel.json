@@ -1,15 +1,15 @@
 {
- "coletadoEm": "2026-12-22T01:00:00.646Z",
+ "coletadoEm": "2026-12-22T16:45:34.098Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-21T21:59",
-  "total": 217,
-  "pessoas": 207,
+  "atualizado": "2026-12-22T13:45",
+  "total": 218,
+  "pessoas": 208,
   "instituicoes": 10,
   "ufs": 21,
-  "cidades": 81,
-  "fora": 0.6359447004608295,
+  "cidades": 82,
+  "fora": 0.6376146788990825,
   "porUf": [
    {
     "uf": "PB",
@@ -37,9 +37,9 @@
    },
    {
     "uf": "RJ",
-    "pessoas": 10,
+    "pessoas": 11,
     "insts": 0,
-    "total": 10
+    "total": 11
    },
    {
     "uf": "GO",
@@ -145,7 +145,7 @@
    },
    {
     "r": "Sudeste",
-    "n": 51
+    "n": 52
    },
    {
     "r": "Sul",
@@ -400,9 +400,14 @@
     "dia": "2026-12-21",
     "n": 1,
     "acum": 217
+   },
+   {
+    "dia": "2026-12-22",
+    "n": 1,
+    "acum": 218
    }
   ],
-  "cad7": 29,
+  "cad7": 26,
   "prev": 8,
   "rec": 329,
   "img": 0.8770491803278688,
@@ -429,7 +434,7 @@
   ],
   "exp": [
    30,
-   92,
+   93,
    75
   ],
   "atuantesUf": [
@@ -481,59 +486,59 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 163,
+    "n": 164,
     "b": 9
    },
    {
     "r": "IA e computação quântica",
-    "n": 162,
+    "n": 163,
     "b": 9
    },
    {
     "r": "Algoritmos e software quântico",
-    "n": 135,
+    "n": 136,
     "b": 9
    },
    {
     "r": "Otimização",
-    "n": 99,
+    "n": 100,
     "b": 9
    },
    {
     "r": "Comunicação quântica",
-    "n": 80,
+    "n": 81,
     "b": 5
    },
    {
     "r": "Criptografia pós-quântica",
-    "n": 79,
+    "n": 80,
     "b": 4
    },
    {
     "r": "Hardware e qubits supercondutores",
-    "n": 70,
+    "n": 71,
     "b": 3
    },
    {
     "r": "Simulação de moléculas e materiais",
-    "n": 51,
+    "n": 52,
     "b": 7
    },
    {
     "r": "Materiais quânticos",
-    "n": 53,
+    "n": 54,
     "b": 3
    },
    {
     "r": "Sensores e metrologia quântica",
-    "n": 41,
+    "n": 42,
     "b": 5
    }
   ],
   "categorias": [
    {
     "r": "Estudante de graduação",
-    "n": 56
+    "n": 57
    },
    {
     "r": "Profissional da indústria",
@@ -919,8 +924,8 @@
   },
   {
    "dia": "2026-12-22",
-   "cadastros": 217,
-   "pessoas": 207,
+   "cadastros": 218,
+   "pessoas": 208,
    "instituicoes": 10,
    "ufs": 21,
    "previstos": 8,
