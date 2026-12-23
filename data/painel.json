@@ -1,21 +1,21 @@
 {
- "coletadoEm": "2026-12-22T23:33:28.369Z",
+ "coletadoEm": "2026-12-23T16:38:15.679Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-22T20:33",
-  "total": 219,
-  "pessoas": 209,
+  "atualizado": "2026-12-23T13:38",
+  "total": 220,
+  "pessoas": 210,
   "instituicoes": 10,
   "ufs": 21,
-  "cidades": 82,
-  "fora": 0.639269406392694,
+  "cidades": 83,
+  "fora": 0.6363636363636364,
   "porUf": [
    {
     "uf": "PB",
-    "pessoas": 76,
+    "pessoas": 77,
     "insts": 3,
-    "total": 79
+    "total": 80
    },
    {
     "uf": "SP",
@@ -141,7 +141,7 @@
   "regioes": [
    {
     "r": "Nordeste",
-    "n": 121
+    "n": 122
    },
    {
     "r": "Sudeste",
@@ -405,9 +405,14 @@
     "dia": "2026-12-22",
     "n": 2,
     "acum": 219
+   },
+   {
+    "dia": "2026-12-23",
+    "n": 1,
+    "acum": 220
    }
   ],
-  "cad7": 27,
+  "cad7": 19,
   "prev": 8,
   "rec": 329,
   "img": 0.8770491803278688,
@@ -435,7 +440,7 @@
   "exp": [
    30,
    94,
-   75
+   76
   ],
   "atuantesUf": [
    {
@@ -486,22 +491,22 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 165,
+    "n": 166,
     "b": 9
    },
    {
     "r": "IA e computação quântica",
-    "n": 164,
+    "n": 165,
     "b": 9
    },
    {
     "r": "Algoritmos e software quântico",
-    "n": 137,
+    "n": 138,
     "b": 9
    },
    {
     "r": "Otimização",
-    "n": 100,
+    "n": 101,
     "b": 9
    },
    {
@@ -516,7 +521,7 @@
    },
    {
     "r": "Hardware e qubits supercondutores",
-    "n": 72,
+    "n": 73,
     "b": 3
    },
    {
@@ -538,7 +543,7 @@
   "categorias": [
    {
     "r": "Estudante de graduação",
-    "n": 58
+    "n": 59
    },
    {
     "r": "Profissional da indústria",
@@ -926,6 +931,15 @@
    "dia": "2026-12-22",
    "cadastros": 219,
    "pessoas": 209,
+   "instituicoes": 10,
+   "ufs": 21,
+   "previstos": 8,
+   "recebidos": 329
+  },
+  {
+   "dia": "2026-12-23",
+   "cadastros": 220,
+   "pessoas": 210,
    "instituicoes": 10,
    "ufs": 21,
    "previstos": 8,

@@ -1,7 +1,27 @@
 {
- "atualizadoEm": "2026-12-22T23:34:01.484Z",
+ "atualizadoEm": "2026-12-23T16:38:48.853Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
+  {
+   "id": "ed-ae000ec60216",
+   "titulo": "CNPq abre edital de R$ 8,87 mi para inovação acadêmica",
+   "orgao": "Jornal Ponta Grossa",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd09GZWV0MEFZcV9xbWx1cUVmOERvZ01Gd2RGblYtSG9lb1JIZENnd3JFeEFDd3ZOQVFXTlBXdk85M01kNjJxa0ZrYm1WaHN2UFBWeEhjYnB2bHNSZ2hIZjVJTUNrNTZsbzJ2U2ZYYUlNV3JTWE1DWWdvUE5pUWZCY0VXRjZpSkNuM0VEU1Ryel84N2ZGOVVGdl9mdTJjblFBcUFMWmF1NUk?oc=5",
+   "publicado": "2026-12-23T13:51:06.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-23T16:38:39.057Z"
+  },
+  {
+   "id": "ed-1a5ca97b8114",
+   "titulo": "CPFL Energia abre edital de inovação para robotização e aterramento de redes elétricas",
+   "orgao": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVkY2Q0tZbUdnZEdVNkI2YnMzdjZINng1OVV4YkZOTU1jNU1rQW5CQnJCRzhPdGw5ZGtQSW4yeEFFMGRYLTlYTXV1YjhMSVFla2FJZTItR3hJT3BJaHFmOXBmVTZ2ZXVYWjZ4aWRxY2dpckFVRkJCSldVU3dMZ3NDSF81SmhfX1ZnRkd4LXEyX0s2aTRoQzlEZDVsZWlDczNBU00wSGE4R1doR0czaWlhc1NXLUVaVXo3?oc=5",
+   "publicado": "2026-12-23T06:45:04.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-23T16:38:37.087Z"
+  },
   {
    "id": "ed-6d736f82a2ad",
    "titulo": "MIR tem dois editais abertos para pesquisas sobre igualdade racial",
