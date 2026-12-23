@@ -1,6 +1,75 @@
 {
  "execucoes": [
   {
+   "em": "2026-12-23T23:31:44.734Z",
+   "segundos": 42,
+   "etapas": [
+    {
+     "id": "painel",
+     "nome": "Painel CIQUANTA",
+     "ok": true,
+     "ignorada": false,
+     "n": 221,
+     "segundos": 5,
+     "msg": "painel: 221 cadastros (211 pessoas, 10 instituições, 21 estados), 8 visitantes previstos, 329 já recebidos"
+    },
+    {
+     "id": "sinais",
+     "nome": "Notícias e editais",
+     "ok": true,
+     "ignorada": false,
+     "n": 119,
+     "segundos": 34,
+     "msg": "sinais: 688 lidos, 119 novos, 600 guardados (58 citam organizações) · editais: 4 novos, 79 guardados"
+    },
+    {
+     "id": "canais",
+     "nome": "Canais institucionais e CNPJ",
+     "ok": true,
+     "ignorada": false,
+     "n": 0,
+     "segundos": 0,
+     "msg": "canais: 0 sites, 0 páginas lidas (0 com canal, 0 com diretoria ou setor estratégico, 0 com CNPJ, 0 sem resposta) · base: 90 organizações com canal, 206 e-mails"
+    },
+    {
+     "id": "receita",
+     "nome": "Dados da Receita Federal",
+     "ok": true,
+     "ignorada": false,
+     "n": 0,
+     "segundos": 2,
+     "msg": "receita: 0 CNPJ atualizados, 1 sem resposta · base: 56 organizações com dados cadastrais"
+    },
+    {
+     "id": "pesquisadores",
+     "nome": "Pessoas de P&D (OpenAlex e ORCID)",
+     "ok": true,
+     "ignorada": false,
+     "n": 0,
+     "segundos": 0,
+     "msg": "pesquisadores: 0 organizações consultadas, 0 com produção identificada, 0 pessoas de P&D, 0 com e-mail profissional público, 0 falhas · base: 1498 pessoas"
+    },
+    {
+     "id": "descoberta",
+     "nome": "Descoberta com IA",
+     "ok": false,
+     "n": 0,
+     "segundos": 0,
+     "msg": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"Invalid bearer token\"},\"request_id\":\"req_011CiKXg3PodnFK18Qhep89g\"}"
+    },
+    {
+     "id": "contatos-ia",
+     "nome": "Diretorias na web com IA",
+     "ok": true,
+     "ignorada": false,
+     "n": 0,
+     "segundos": 0,
+     "msg": "contatos com IA: 4 organizações pesquisadas, 0 e-mails sugeridos, 0 confirmados na página-fonte, 0 recusados na verificação, 0 lideranças de P&D confirmadas"
+    }
+   ],
+   "integridade": "ok"
+  },
+  {
    "em": "2026-12-23T16:38:51.893Z",
    "segundos": 39,
    "etapas": [
@@ -4069,98 +4138,29 @@
     }
    ],
    "integridade": "ok"
-  },
-  {
-   "em": "2026-11-18T01:24:09.314Z",
-   "segundos": 303,
-   "etapas": [
-    {
-     "id": "painel",
-     "nome": "Painel CIQUANTA",
-     "ok": true,
-     "ignorada": false,
-     "n": 67,
-     "segundos": 5,
-     "msg": "painel: 67 cadastros (59 pessoas, 8 instituições, 12 estados), 234 visitantes previstos, 74 já recebidos"
-    },
-    {
-     "id": "sinais",
-     "nome": "Notícias e editais",
-     "ok": true,
-     "ignorada": false,
-     "n": 38,
-     "segundos": 32,
-     "msg": "sinais: 306 lidos, 38 novos, 183 guardados (49 citam organizações) · editais: 3 novos, 16 guardados"
-    },
-    {
-     "id": "canais",
-     "nome": "Canais institucionais e CNPJ",
-     "ok": true,
-     "ignorada": false,
-     "n": 70,
-     "segundos": 134,
-     "msg": "canais: 70 sites, 424 páginas lidas (22 com canal, 9 com diretoria ou setor estratégico, 19 com CNPJ, 13 sem resposta) · base: 52 organizações com canal, 118 e-mails"
-    },
-    {
-     "id": "receita",
-     "nome": "Dados da Receita Federal",
-     "ok": true,
-     "ignorada": false,
-     "n": 19,
-     "segundos": 29,
-     "msg": "receita: 19 CNPJ atualizados, 1 sem resposta · base: 44 organizações com dados cadastrais"
-    },
-    {
-     "id": "pesquisadores",
-     "nome": "Pessoas de P&D (OpenAlex e ORCID)",
-     "ok": true,
-     "ignorada": false,
-     "n": 150,
-     "segundos": 102,
-     "msg": "pesquisadores: 45 organizações consultadas, 10 com produção identificada, 150 pessoas de P&D, 4 com e-mail profissional público, 0 falhas · base: 695 pessoas"
-    },
-    {
-     "id": "descoberta",
-     "nome": "Descoberta com IA",
-     "ok": false,
-     "n": 0,
-     "segundos": 0,
-     "msg": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"Invalid bearer token\"},\"request_id\":\"req_011Ch9X8CzMTjGYARCUSHyF2\"}"
-    },
-    {
-     "id": "contatos-ia",
-     "nome": "Diretorias na web com IA",
-     "ok": true,
-     "ignorada": false,
-     "n": 0,
-     "segundos": 1,
-     "msg": "contatos com IA: 12 organizações pesquisadas, 0 e-mails sugeridos, 0 confirmados na página-fonte, 0 recusados na verificação, 0 lideranças de P&D confirmadas"
-    }
-   ],
-   "integridade": "ok"
   }
  ],
  "ultima": {
-  "em": "2026-12-23T16:38:51.893Z",
-  "segundos": 39,
+  "em": "2026-12-23T23:31:44.734Z",
+  "segundos": 42,
   "etapas": [
    {
     "id": "painel",
     "nome": "Painel CIQUANTA",
     "ok": true,
     "ignorada": false,
-    "n": 220,
-    "segundos": 3,
-    "msg": "painel: 220 cadastros (210 pessoas, 10 instituições, 21 estados), 8 visitantes previstos, 329 já recebidos"
+    "n": 221,
+    "segundos": 5,
+    "msg": "painel: 221 cadastros (211 pessoas, 10 instituições, 21 estados), 8 visitantes previstos, 329 já recebidos"
    },
    {
     "id": "sinais",
     "nome": "Notícias e editais",
     "ok": true,
     "ignorada": false,
-    "n": 137,
-    "segundos": 33,
-    "msg": "sinais: 697 lidos, 137 novos, 600 guardados (57 citam organizações) · editais: 5 novos, 78 guardados"
+    "n": 119,
+    "segundos": 34,
+    "msg": "sinais: 688 lidos, 119 novos, 600 guardados (58 citam organizações) · editais: 4 novos, 79 guardados"
    },
    {
     "id": "canais",
@@ -4195,7 +4195,7 @@
     "ok": false,
     "n": 0,
     "segundos": 0,
-    "msg": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"Invalid bearer token\"},\"request_id\":\"req_011CiJzBtztTfTxWPgasE7Dx\"}"
+    "msg": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"Invalid bearer token\"},\"request_id\":\"req_011CiKXg3PodnFK18Qhep89g\"}"
    },
    {
     "id": "contatos-ia",
@@ -4203,8 +4203,8 @@
     "ok": true,
     "ignorada": false,
     "n": 0,
-    "segundos": 1,
-    "msg": "contatos com IA: 12 organizações pesquisadas, 0 e-mails sugeridos, 0 confirmados na página-fonte, 0 recusados na verificação, 0 lideranças de P&D confirmadas"
+    "segundos": 0,
+    "msg": "contatos com IA: 4 organizações pesquisadas, 0 e-mails sugeridos, 0 confirmados na página-fonte, 0 recusados na verificação, 0 lideranças de P&D confirmadas"
    }
   ],
   "integridade": "ok"

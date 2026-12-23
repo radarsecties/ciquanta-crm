@@ -1,15 +1,15 @@
 {
- "coletadoEm": "2026-12-23T16:38:15.679Z",
+ "coletadoEm": "2026-12-23T23:31:08.321Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-23T13:38",
-  "total": 220,
-  "pessoas": 210,
+  "atualizado": "2026-12-23T20:31",
+  "total": 221,
+  "pessoas": 211,
   "instituicoes": 10,
   "ufs": 21,
-  "cidades": 83,
-  "fora": 0.6363636363636364,
+  "cidades": 84,
+  "fora": 0.6380090497737556,
   "porUf": [
    {
     "uf": "PB",
@@ -84,16 +84,16 @@
     "total": 5
    },
    {
-    "uf": "SC",
+    "uf": "BA",
     "pessoas": 4,
     "insts": 0,
     "total": 4
    },
    {
-    "uf": "BA",
-    "pessoas": 3,
+    "uf": "SC",
+    "pessoas": 4,
     "insts": 0,
-    "total": 3
+    "total": 4
    },
    {
     "uf": "PI",
@@ -141,7 +141,7 @@
   "regioes": [
    {
     "r": "Nordeste",
-    "n": 122
+    "n": 123
    },
    {
     "r": "Sudeste",
@@ -408,11 +408,11 @@
    },
    {
     "dia": "2026-12-23",
-    "n": 1,
-    "acum": 220
+    "n": 2,
+    "acum": 221
    }
   ],
-  "cad7": 19,
+  "cad7": 20,
   "prev": 8,
   "rec": 329,
   "img": 0.8770491803278688,
@@ -440,7 +440,7 @@
   "exp": [
    30,
    94,
-   76
+   77
   ],
   "atuantesUf": [
    {
@@ -491,52 +491,52 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 166,
+    "n": 167,
     "b": 9
    },
    {
     "r": "IA e computação quântica",
-    "n": 165,
+    "n": 166,
     "b": 9
    },
    {
     "r": "Algoritmos e software quântico",
-    "n": 138,
+    "n": 139,
     "b": 9
    },
    {
     "r": "Otimização",
-    "n": 101,
+    "n": 102,
     "b": 9
    },
    {
     "r": "Comunicação quântica",
-    "n": 82,
+    "n": 83,
     "b": 5
    },
    {
     "r": "Criptografia pós-quântica",
-    "n": 80,
+    "n": 81,
     "b": 4
    },
    {
     "r": "Hardware e qubits supercondutores",
-    "n": 73,
+    "n": 74,
     "b": 3
    },
    {
     "r": "Simulação de moléculas e materiais",
-    "n": 52,
+    "n": 53,
     "b": 7
    },
    {
     "r": "Materiais quânticos",
-    "n": 54,
+    "n": 55,
     "b": 3
    },
    {
     "r": "Sensores e metrologia quântica",
-    "n": 42,
+    "n": 43,
     "b": 5
    }
   ],
@@ -551,7 +551,7 @@
    },
    {
     "r": "Empreendedor(a)",
-    "n": 34
+    "n": 35
    },
    {
     "r": "Pesquisador(a)",
@@ -938,8 +938,8 @@
   },
   {
    "dia": "2026-12-23",
-   "cadastros": 220,
-   "pessoas": 210,
+   "cadastros": 221,
+   "pessoas": 211,
    "instituicoes": 10,
    "ufs": 21,
    "previstos": 8,

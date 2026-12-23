@@ -4559,7 +4559,27 @@
    "emails": [],
    "status": "ok",
    "buscaWebEm": "2026-12-23T16:38:51.768Z"
+  },
+  "ref-mckinsey-company-brasil": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-23T23:31:44.321Z"
+  },
+  "ref-bcg-brasil": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-23T23:31:44.451Z"
+  },
+  "ref-capgemini-brasil": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-23T23:31:44.528Z"
+  },
+  "ref-ntt-data-brasil": {
+   "emails": [],
+   "status": "ok",
+   "buscaWebEm": "2026-12-23T23:31:44.610Z"
   }
  },
- "atualizadoEm": "2026-12-23T16:38:51.833Z"
+ "atualizadoEm": "2026-12-23T23:31:44.690Z"
 }
