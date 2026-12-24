@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-23T23:31:42.484Z",
+ "atualizadoEm": "2026-12-24T16:30:44.204Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
   {
@@ -181,6 +181,16 @@
    "prazo": "",
    "fonte": "Google Notícias",
    "coletadoEm": "2026-12-14T00:55:09.101Z"
+  },
+  {
+   "id": "ed-acf9ee73eefb",
+   "titulo": "Novo edital do BNDES abre oportunidades de financiamento para projetos de patrimônio cultural",
+   "orgao": "www.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ1ZzVFltcl9QampDSk9kb2pFWlZMcU5ZbGpZRWN6MDhJZGRkZTNhOTJmdm5WaVB1aG00VUVsU25pNXZlSDVVVlZHUGJaRVotZ2pITENWQlNpQkdLd1BsNXpiODVPdVNidFhEelpEY0dmNERadWZKX2VKWFh3dU15QXlROFk3X0pjYXlOZy0xWFkxSEtpaV9FVlhRLVU3SlRmZGpCbFdPbTdMTEJOdjNBNnluQ1hzSy1ZYXlyUHRabldSRHZuQ3JjbUlaX3VoR2Zfb0hzOXJqWmladw?oc=5",
+   "publicado": "2026-12-11T08:00:00.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-24T16:30:32.736Z"
   },
   {
    "id": "ed-cfe0a03cd4fd",
