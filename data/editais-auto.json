@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-24T23:15:54.493Z",
+ "atualizadoEm": "2026-12-25T16:36:16.927Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
   {
@@ -21,6 +21,16 @@
    "prazo": "",
    "fonte": "Google Notícias",
    "coletadoEm": "2026-12-23T16:38:39.057Z"
+  },
+  {
+   "id": "ed-d3437b14cb54",
+   "titulo": "Chamada de Bolsas de Produtividade do CNPq recebe propostas até 7/1",
+   "orgao": "Campus Virtual Fiocruz",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PMXhXZFlJR0JtZmp6YjZVbDZ5QmN0WVlEUkJIZEtwQzlwQ1hEalZoWjZFRGNfQUpKaVhiaXlXY2FZX042eThyMHJOVW13emVJTS1xaUo3WG9Rd0pWZm8xdGNKSlljM0ZiNjNfZQ?oc=5",
+   "publicado": "2026-12-23T11:01:23.000Z",
+   "prazo": "2027-01-07",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-25T16:36:07.392Z"
   },
   {
    "id": "ed-1a5ca97b8114",

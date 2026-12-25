@@ -1,15 +1,15 @@
 {
- "coletadoEm": "2026-12-24T23:15:21.542Z",
+ "coletadoEm": "2026-12-25T16:35:44.597Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-24T20:15",
-  "total": 221,
-  "pessoas": 211,
+  "atualizado": "2026-12-25T13:35",
+  "total": 222,
+  "pessoas": 212,
   "instituicoes": 10,
   "ufs": 21,
   "cidades": 84,
-  "fora": 0.6380090497737556,
+  "fora": 0.6396396396396397,
   "porUf": [
    {
     "uf": "PB",
@@ -19,9 +19,9 @@
    },
    {
     "uf": "SP",
-    "pessoas": 30,
+    "pessoas": 31,
     "insts": 2,
-    "total": 32
+    "total": 33
    },
    {
     "uf": "PE",
@@ -145,7 +145,7 @@
    },
    {
     "r": "Sudeste",
-    "n": 52
+    "n": 53
    },
    {
     "r": "Sul",
@@ -413,22 +413,21 @@
    },
    {
     "dia": "2026-12-24",
+    "n": 1,
+    "acum": 222
+   },
+   {
+    "dia": "2026-12-25",
     "n": 0,
-    "acum": 221
+    "acum": 222
    }
   ],
-  "cad7": 16,
-  "prev": 8,
+  "cad7": 11,
+  "prev": 6,
   "rec": 329,
   "img": 0.8770491803278688,
   "not": 0.7049180327868853,
   "sessoes": [
-   {
-    "data": "2026-12-24",
-    "hora": "15:30",
-    "conf": 0,
-    "pend": 2
-   },
    {
     "data": "2027-01-05",
     "hora": "09:00",
@@ -444,7 +443,7 @@
   ],
   "exp": [
    30,
-   94,
+   95,
    77
   ],
   "atuantesUf": [
@@ -496,12 +495,12 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 167,
+    "n": 168,
     "b": 9
    },
    {
     "r": "IA e computação quântica",
-    "n": 166,
+    "n": 167,
     "b": 9
    },
    {
@@ -511,7 +510,7 @@
    },
    {
     "r": "Otimização",
-    "n": 102,
+    "n": 103,
     "b": 9
    },
    {
@@ -564,7 +563,7 @@
    },
    {
     "r": "Mestrando(a) ou doutorando(a)",
-    "n": 22
+    "n": 23
    },
    {
     "r": "Docente",
@@ -957,6 +956,15 @@
    "instituicoes": 10,
    "ufs": 21,
    "previstos": 8,
+   "recebidos": 329
+  },
+  {
+   "dia": "2026-12-25",
+   "cadastros": 222,
+   "pessoas": 212,
+   "instituicoes": 10,
+   "ufs": 21,
+   "previstos": 6,
    "recebidos": 329
   }
  ]
