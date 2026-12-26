@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-25T23:13:00.148Z",
+ "atualizadoEm": "2026-12-26T15:42:55.261Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
   {
@@ -81,6 +81,16 @@
    "prazo": "",
    "fonte": "Google Notícias",
    "coletadoEm": "2026-12-21T18:58:14.300Z"
+  },
+  {
+   "id": "ed-80af4612d964",
+   "titulo": "Finep abre edital de R$ 50 milhões para reciclagem",
+   "orgao": "Jornal Ponta Grossa",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdUFOUWF5dWo3b2xfOTc2MklSSzYxTldNbFVGejNRSS1SbF9FWlJvNi0zQ1h6VXpMbndkNEkxdTRZSEhYOHgtWmxqRmotalk4a0FYZ0dlTXVyc1AzaXhuUi1rZjRLTUFqRm16M0VqcU1HSzJnSGxSTlNyTkVwN3Vqd1dvMEhqVFlnRVhTUjU4UnlpNnNTR1RDTU93VmMzRGI1VjFR?oc=5",
+   "publicado": "2026-12-19T15:14:18.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-26T15:42:43.185Z"
   },
   {
    "id": "ed-e60d6adaafae",
