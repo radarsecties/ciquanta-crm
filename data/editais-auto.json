@@ -1,7 +1,17 @@
 {
- "atualizadoEm": "2026-12-26T15:42:55.261Z",
+ "atualizadoEm": "2026-12-27T16:11:30.756Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
+  {
+   "id": "ed-512c1a389370",
+   "titulo": "Cubo Itaú abre chamada para mapear deep techs voltadas à descarbonização industrial",
+   "orgao": "Startups",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkZ1lkNGhDMm5HeF9yaTFveVZ4cWpFbURjZmtLY0ZyMm00TkVGWGx5ZVhtT2hPdVlnZDRyTk92LTJxV3NhdWlYQw?oc=5",
+   "publicado": "2026-12-23T20:00:00.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-27T16:11:15.142Z"
+  },
   {
    "id": "ed-f2fbc7b3e776",
    "titulo": "FAPITEC/SE LANÇA EDITAL DO TECNOVA 4ª EDIÇÃO SERGIPE COM R$ 13,3 MILHÕES PARA APOIAR EMPRESAS INOVADORAS",
