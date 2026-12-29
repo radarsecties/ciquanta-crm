@@ -665,7 +665,8 @@
    "erro": "HTTP 504",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-29T17:17:07.764Z"
   },
   "ref-syngenta-brasil": {
    "verificadoEm": "2026-12-29T02:05:34.179Z",
@@ -895,7 +896,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-29T17:17:07.843Z"
   },
   "ref-cemaden": {
    "verificadoEm": "2026-11-17T18:35:29.870Z",
@@ -1399,7 +1401,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-29T17:17:07.924Z"
   },
   "ref-vale": {
    "verificadoEm": "2026-11-17T18:36:54.167Z",
@@ -1585,7 +1588,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-29T17:17:08.011Z"
   },
   "ref-siemens-brasil": {
    "verificadoEm": "2026-11-17T18:37:18.186Z",
@@ -1804,7 +1808,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-29T17:17:08.115Z"
   },
   "ref-motorola-mobility": {
    "verificadoEm": "2026-11-18T01:20:02.900Z",
@@ -2026,7 +2031,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-29T17:17:08.194Z"
   },
   "ref-bosch-brasil": {
    "verificadoEm": "2026-11-18T01:20:24.014Z",
@@ -2082,7 +2088,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-29T17:17:07.262Z"
   },
   "ref-embraer": {
    "verificadoEm": "2026-11-18T01:20:29.311Z",
@@ -2176,7 +2183,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-29T17:17:07.356Z"
   },
   "ref-tim-brasil": {
    "verificadoEm": "2026-11-18T01:20:44.570Z",
@@ -2203,7 +2211,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-29T17:17:07.435Z"
   },
   "ref-nokia-brasil": {
    "verificadoEm": "2026-11-18T01:20:51.043Z",
@@ -3073,7 +3082,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-29T17:17:07.516Z"
   },
   "ref-suframa": {
    "verificadoEm": "2026-11-18T18:05:29.234Z",
@@ -3513,7 +3523,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-29T17:17:07.594Z"
   },
   "ref-alice-bob": {
    "verificadoEm": "2026-11-18T18:06:21.425Z",
@@ -3540,7 +3551,8 @@
    "erro": "HTTP 403",
    "emails": [],
    "cnpj": "",
-   "linkedin": ""
+   "linkedin": "",
+   "buscaWebEm": "2026-12-29T17:17:07.680Z"
   },
   "ref-iqm-quantum-computers": {
    "verificadoEm": "2026-11-18T18:06:24.341Z",
@@ -4569,5 +4581,5 @@
    "buscaWebEm": "2026-12-23T23:31:44.610Z"
   }
  },
- "atualizadoEm": "2026-12-29T02:05:50.963Z"
+ "atualizadoEm": "2026-12-29T17:17:08.274Z"
 }

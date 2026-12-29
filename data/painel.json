@@ -1,21 +1,21 @@
 {
- "coletadoEm": "2026-12-29T02:04:58.297Z",
+ "coletadoEm": "2026-12-29T17:16:29.167Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-28T23:04",
-  "total": 247,
-  "pessoas": 235,
+  "atualizado": "2026-12-29T14:16",
+  "total": 248,
+  "pessoas": 236,
   "instituicoes": 12,
   "ufs": 22,
   "cidades": 87,
-  "fora": 0.6153846153846154,
+  "fora": 0.6129032258064516,
   "porUf": [
    {
     "uf": "PB",
-    "pessoas": 91,
+    "pessoas": 92,
     "insts": 4,
-    "total": 95
+    "total": 96
    },
    {
     "uf": "SP",
@@ -147,7 +147,7 @@
   "regioes": [
    {
     "r": "Nordeste",
-    "n": 144
+    "n": 145
    },
    {
     "r": "Sudeste",
@@ -441,9 +441,14 @@
     "dia": "2026-12-28",
     "n": 7,
     "acum": 247
+   },
+   {
+    "dia": "2026-12-29",
+    "n": 1,
+    "acum": 248
    }
   ],
-  "cad7": 30,
+  "cad7": 29,
   "prev": 6,
   "rec": 329,
   "img": 0.8770491803278688,
@@ -464,7 +469,7 @@
   ],
   "exp": [
    31,
-   106,
+   107,
    84
   ],
   "atuantesUf": [
@@ -520,12 +525,12 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 188,
+    "n": 189,
     "b": 10
    },
    {
     "r": "IA e computação quântica",
-    "n": 187,
+    "n": 188,
     "b": 11
    },
    {
@@ -539,18 +544,18 @@
     "b": 10
    },
    {
+    "r": "Criptografia pós-quântica",
+    "n": 94,
+    "b": 4
+   },
+   {
     "r": "Comunicação quântica",
     "n": 92,
     "b": 5
    },
    {
-    "r": "Criptografia pós-quântica",
-    "n": 93,
-    "b": 4
-   },
-   {
     "r": "Hardware e qubits supercondutores",
-    "n": 84,
+    "n": 85,
     "b": 3
    },
    {
@@ -580,7 +585,7 @@
    },
    {
     "r": "Empreendedor(a)",
-    "n": 37
+    "n": 38
    },
    {
     "r": "Pesquisador(a)",
@@ -1021,8 +1026,8 @@
   },
   {
    "dia": "2026-12-29",
-   "cadastros": 247,
-   "pessoas": 235,
+   "cadastros": 248,
+   "pessoas": 236,
    "instituicoes": 12,
    "ufs": 22,
    "previstos": 6,
