@@ -1,21 +1,21 @@
 {
- "coletadoEm": "2026-12-29T17:16:29.167Z",
+ "coletadoEm": "2026-12-29T23:56:13.803Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-29T14:16",
-  "total": 248,
-  "pessoas": 236,
+  "atualizado": "2026-12-29T20:56",
+  "total": 249,
+  "pessoas": 237,
   "instituicoes": 12,
   "ufs": 22,
   "cidades": 87,
-  "fora": 0.6129032258064516,
+  "fora": 0.6104417670682731,
   "porUf": [
    {
     "uf": "PB",
-    "pessoas": 92,
+    "pessoas": 93,
     "insts": 4,
-    "total": 96
+    "total": 97
    },
    {
     "uf": "SP",
@@ -147,7 +147,7 @@
   "regioes": [
    {
     "r": "Nordeste",
-    "n": 145
+    "n": 146
    },
    {
     "r": "Sudeste",
@@ -444,11 +444,11 @@
    },
    {
     "dia": "2026-12-29",
-    "n": 1,
-    "acum": 248
+    "n": 2,
+    "acum": 249
    }
   ],
-  "cad7": 29,
+  "cad7": 30,
   "prev": 6,
   "rec": 329,
   "img": 0.8770491803278688,
@@ -469,7 +469,7 @@
   ],
   "exp": [
    31,
-   107,
+   108,
    84
   ],
   "atuantesUf": [
@@ -524,14 +524,14 @@
   ],
   "temas": [
    {
+    "r": "IA e computação quântica",
+    "n": 189,
+    "b": 11
+   },
+   {
     "r": "Computação quântica",
     "n": 189,
     "b": 10
-   },
-   {
-    "r": "IA e computação quântica",
-    "n": 188,
-    "b": 11
    },
    {
     "r": "Algoritmos e software quântico",
@@ -544,14 +544,14 @@
     "b": 10
    },
    {
+    "r": "Comunicação quântica",
+    "n": 93,
+    "b": 5
+   },
+   {
     "r": "Criptografia pós-quântica",
     "n": 94,
     "b": 4
-   },
-   {
-    "r": "Comunicação quântica",
-    "n": 92,
-    "b": 5
    },
    {
     "r": "Hardware e qubits supercondutores",
@@ -589,7 +589,7 @@
    },
    {
     "r": "Pesquisador(a)",
-    "n": 37
+    "n": 38
    },
    {
     "r": "Mestrando(a) ou doutorando(a)",
@@ -1026,8 +1026,8 @@
   },
   {
    "dia": "2026-12-29",
-   "cadastros": 248,
-   "pessoas": 236,
+   "cadastros": 249,
+   "pessoas": 237,
    "instituicoes": 12,
    "ufs": 22,
    "previstos": 6,
