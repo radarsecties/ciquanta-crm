@@ -1,9 +1,9 @@
 {
- "coletadoEm": "2026-12-28T20:01:08.973Z",
+ "coletadoEm": "2026-12-29T02:04:58.297Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-28T17:01",
+  "atualizado": "2026-12-28T23:04",
   "total": 247,
   "pessoas": 235,
   "instituicoes": 12,
@@ -1012,6 +1012,15 @@
   },
   {
    "dia": "2026-12-28",
+   "cadastros": 247,
+   "pessoas": 235,
+   "instituicoes": 12,
+   "ufs": 22,
+   "previstos": 6,
+   "recebidos": 329
+  },
+  {
+   "dia": "2026-12-29",
    "cadastros": 247,
    "pessoas": 235,
    "instituicoes": 12,

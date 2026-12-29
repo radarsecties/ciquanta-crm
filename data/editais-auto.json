@@ -1,7 +1,27 @@
 {
- "atualizadoEm": "2026-12-28T20:01:58.708Z",
+ "atualizadoEm": "2026-12-29T02:05:33.763Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
+  {
+   "id": "ed-633d949d3d5d",
+   "titulo": "CNPq prorroga chamada de R$ 150,9 mi sobre clima",
+   "orgao": "O Fluminense",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2JuZ1hKSi11SVQ1NVc1WkltUk5RUnljbHNZX1A0WDd2ZDdPcVB6MkVweUVkeHlSSjJ2UWsxVkJnZHdqREdqVzVxSDJ6ZWExaV9mdkdQR3EtLTRaTG1xX18ycTRHT29GaGxxMlRBeUNFSm82WTBtM2xDQVdqZmpOZlVKRXpkajVwLUZ4XzRLRWo3ZWU5Uk1v?oc=5",
+   "publicado": "2026-12-29T01:33:00.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-29T02:05:23.760Z"
+  },
+  {
+   "id": "ed-118bf5e17980",
+   "titulo": "Governo Federal abre dois editais com R$ 5 milhões para financiar pesquisas sobre igualdade racial",
+   "orgao": "Âncora 1",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSU1SZER0UmdtbjFYZ2RNQVU4bzZfTGFxSzN1eEZ1dUE2V3RUMnhqaDQ3SGppcXVUMFJIelFXemlqNzMwLV8zSXVvcTdON3h5RlBCUTNVcWZXdXE3TFEyc1ZiS21GRy01elpfQlo0R2g4WTJXU2dHNzM5MXBwR0FjTm5KZElZYlMzSUFiTGtUWjE4Tzc0akh3Y1FsX0l2Y1hsRGRsSnp5ZXV6QklUUlhiT29DdEFZV2pDT2xUSHFBYkIyUGc?oc=5",
+   "publicado": "2026-12-28T19:01:00.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-29T02:05:21.805Z"
+  },
   {
    "id": "ed-512c1a389370",
    "titulo": "Cubo Itaú abre chamada para mapear deep techs voltadas à descarbonização industrial",
