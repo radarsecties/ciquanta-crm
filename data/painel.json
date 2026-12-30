@@ -1,15 +1,15 @@
 {
- "coletadoEm": "2026-12-29T23:56:13.803Z",
+ "coletadoEm": "2026-12-30T17:00:02.121Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-29T20:56",
-  "total": 249,
-  "pessoas": 237,
+  "atualizado": "2026-12-30T13:59",
+  "total": 250,
+  "pessoas": 238,
   "instituicoes": 12,
   "ufs": 22,
   "cidades": 87,
-  "fora": 0.6104417670682731,
+  "fora": 0.612,
   "porUf": [
    {
     "uf": "PB",
@@ -114,6 +114,12 @@
     "total": 3
    },
    {
+    "uf": "MT",
+    "pessoas": 2,
+    "insts": 0,
+    "total": 2
+   },
+   {
     "uf": "PA",
     "pessoas": 2,
     "insts": 0,
@@ -136,12 +142,6 @@
     "pessoas": 1,
     "insts": 0,
     "total": 1
-   },
-   {
-    "uf": "MT",
-    "pessoas": 1,
-    "insts": 0,
-    "total": 1
    }
   ],
   "regioes": [
@@ -159,7 +159,7 @@
    },
    {
     "r": "Centro-Oeste",
-    "n": 16
+    "n": 17
    },
    {
     "r": "Norte",
@@ -446,9 +446,14 @@
     "dia": "2026-12-29",
     "n": 2,
     "acum": 249
+   },
+   {
+    "dia": "2026-12-30",
+    "n": 1,
+    "acum": 250
    }
   ],
-  "cad7": 30,
+  "cad7": 29,
   "prev": 6,
   "rec": 329,
   "img": 0.8770491803278688,
@@ -469,7 +474,7 @@
   ],
   "exp": [
    31,
-   108,
+   109,
    84
   ],
   "atuantesUf": [
@@ -524,18 +529,18 @@
   ],
   "temas": [
    {
+    "r": "Computação quântica",
+    "n": 190,
+    "b": 10
+   },
+   {
     "r": "IA e computação quântica",
     "n": 189,
     "b": 11
    },
    {
-    "r": "Computação quântica",
-    "n": 189,
-    "b": 10
-   },
-   {
     "r": "Algoritmos e software quântico",
-    "n": 154,
+    "n": 155,
     "b": 10
    },
    {
@@ -544,14 +549,14 @@
     "b": 10
    },
    {
+    "r": "Criptografia pós-quântica",
+    "n": 95,
+    "b": 4
+   },
+   {
     "r": "Comunicação quântica",
     "n": 93,
     "b": 5
-   },
-   {
-    "r": "Criptografia pós-quântica",
-    "n": 94,
-    "b": 4
    },
    {
     "r": "Hardware e qubits supercondutores",
@@ -560,7 +565,7 @@
    },
    {
     "r": "Simulação de moléculas e materiais",
-    "n": 61,
+    "n": 62,
     "b": 7
    },
    {
@@ -577,7 +582,7 @@
   "categorias": [
    {
     "r": "Estudante de graduação",
-    "n": 64
+    "n": 65
    },
    {
     "r": "Profissional da indústria",
@@ -1028,6 +1033,15 @@
    "dia": "2026-12-29",
    "cadastros": 249,
    "pessoas": 237,
+   "instituicoes": 12,
+   "ufs": 22,
+   "previstos": 6,
+   "recebidos": 329
+  },
+  {
+   "dia": "2026-12-30",
+   "cadastros": 250,
+   "pessoas": 238,
    "instituicoes": 12,
    "ufs": 22,
    "previstos": 6,

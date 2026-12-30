@@ -1,7 +1,37 @@
 {
- "atualizadoEm": "2026-12-29T23:56:46.790Z",
+ "atualizadoEm": "2026-12-30T17:00:36.626Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
+  {
+   "id": "ed-d777911d125f",
+   "titulo": "CPFL Energia abre Chamada Pública de PD&I 2026 com foco em aterramento e robotização",
+   "orgao": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGZPTk5tWTVBLVppd1FlVmI1c2M2TW43Zm8tQS1vZ1J0WmdjekQ2aU1FdFpPTFMzckU2NzlhaDNyUWI4MEQxQmdqTi0yaDVneWI0TDJwNmJMRWc1SUpqcHRCaGtTMTcydGNCRjBYc3FJcTNUT3F5aktWOGktSnNNZGRob19KVFlZNUVKS1NiTDdIb0VlcXNRRGNVblJYLUlxOU5wUC1BSVVCc1FybUFCT0daWG4?oc=5",
+   "publicado": "2026-12-30T15:36:00.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-30T17:00:23.302Z"
+  },
+  {
+   "id": "ed-3e468213f08a",
+   "titulo": "Fapitec lança edital para apoiar e fortalecer as políticas públicas no estado de Sergipe",
+   "orgao": "reconcavobahia.com.br",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOajhwRTQ3cXVBTl9QaElrUmhGa2tSQkhibFFPbXItamJpejFNRWs0N3FmdDM0TlA0OHZzbTNnM0I2VFF0TTVWcnE5TWVkWUxaSkJNZU1kWnZwd21zbVZ2QnpQcVZERDEzYlBnakd3a29BV0QxbGV5TzVrOGJhdU9ORzNOUnZ0ZWVTTkFrSVF3NkFqd2RIa05uWnBOUXNJa2s1NW5uWDl2QUZvckozYk5JcURNeWcxblhsUHU3ajV6NU9zMWxMOTBVOTF2V2k?oc=5",
+   "publicado": "2026-12-30T12:13:06.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-30T17:00:27.161Z"
+  },
+  {
+   "id": "ed-12aa7e7ac621",
+   "titulo": "Fapitec abre edital com até 100 bolsas para estudantes",
+   "orgao": "Imprensa 24h",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSms2RmMyTlBDeDNscWxvWXh0REdkZWhITDVRSWVhNGpDMnEzeEl0UFpLUFRCdmpwejJncFkxeW1iM3hBZm1rZ2g2aHRNWmVPWHM5Tl9tdkc5TUc2azVhZm1aSzRzSkhNSmRPS1hpSFpRdWRPMGd0UGc3N3JZZ3p0bktJSGc?oc=5",
+   "publicado": "2026-12-30T01:36:51.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-30T17:00:27.161Z"
+  },
   {
    "id": "ed-633d949d3d5d",
    "titulo": "CNPq prorroga chamada de R$ 150,9 mi sobre clima",
