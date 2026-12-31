@@ -1,7 +1,84 @@
 {
- "atualizadoEm": "2026-12-30T17:00:36.623Z",
+ "atualizadoEm": "2026-12-31T00:03:46.002Z",
  "aviso": "Títulos e links de notícias públicas; o conteúdo pertence a cada veículo.",
  "itens": [
+  {
+   "id": "e6cf1487aecd",
+   "titulo": "Edital do BNDES com mais de R$ 20 milhões multiplica por três o valor arrecadado por projetos culturais do Norte e abre a primeira de 10 ondas",
+   "fonte": "Revista Amazônia",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN1A2REdudVJEczM4dUp5dFNsTDFudFFxWEs0WnJWNXY2WHVPSFd5dDB5VWh2VHotd0ZucUxxdDliQ1ZJeW00Uk8xZzlacVlfbUdkZ09OQmppamp3Q2t1Umd0NUR0Nk02WWdWNzdwa3FvU3hZZGRvRF9DTGp2Y1BCSWw1VEp5RlVIdmNn?oc=5",
+   "data": "2026-12-30T23:36:00.000Z",
+   "temas": [
+    "edital"
+   ],
+   "orgs": [
+    "ref-bndes",
+    "ref-criatec-bndes"
+   ],
+   "edital": true,
+   "resumo": "Edital do BNDES com mais de R$ 20 milhões multiplica por três o valor arrecadado por projetos culturais do Norte e abre a primeira de 10 ondas Revista Amazônia",
+   "coletadoEm": "2026-12-31T00:03:35.865Z"
+  },
+  {
+   "id": "d04618dc19b3",
+   "titulo": "Quantinuum participará da 2ª edição anual da série de eventos da Rosenblatt sobre computação quântica",
+   "fonte": "Estadão Blue Studio",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZTJnT2F1OFBCRmhoUmhXallNYkJkZlZyM3JTN2dFSUVLdnh3ZVg3NlNoQ1dqc1kzcXFRY0R5eTIwdFBEQWR6LS1fczBiZUNSZDgtbHo1cVcwcHhlZ0J4WG8wUHBvRHV0VjJxNC1mTVc0ck1BVkdPY0JxaEt4Mk8zM1ZGbEpFM0stVkFwVmhlcWtVZXNxdUNZeWtBd0pMeHFYV3hENU1ROHN0cWtzR2djVlNxZVpGazhOcFZ2RU1EdFRPMW9GS2NxYzBYR0htZ1NndDZwRTVPcVQ3U0xuNEFtZVZJdjZnanNOQWViOEZvQmVTVGF4a1FEVkJDbThqSnM?oc=5",
+   "data": "2026-12-30T21:28:40.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [
+    "ref-quantinuum"
+   ],
+   "edital": false,
+   "resumo": "Quantinuum participará da 2ª edição anual da série de eventos da Rosenblatt sobre computação quântica Estadão Blue Studio",
+   "coletadoEm": "2026-12-31T00:03:12.643Z"
+  },
+  {
+   "id": "5eaa45f20cc2",
+   "titulo": "CNPq abre edital de R$ 4 milhões contra feminicídio e violência de gênero",
+   "fonte": "Planeta Osasco",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDRldmxCM3lMNzFyd29ub2I1QjlVbjFVZllFN1hkVzNoUG5Ndy1yN3ZORnZBVnBzUWVEc1d1cTdYQktsVTdBUkhPODhpdW5ERFgzWDZBNkZxNzZIclBiMGlKd2IzQkNRNmxVZkpMZ2VHbmdDVW1FZmNiSk5iaUlRT2Nrb0poM2lhNUtGQXVRNEs3Uk0?oc=5",
+   "data": "2026-12-30T21:23:15.000Z",
+   "temas": [
+    "edital"
+   ],
+   "orgs": [
+    "ref-cnpq"
+   ],
+   "edital": true,
+   "resumo": "CNPq abre edital de R$ 4 milhões contra feminicídio e violência de gênero Planeta Osasco",
+   "coletadoEm": "2026-12-31T00:03:35.865Z"
+  },
+  {
+   "id": "68616e613713",
+   "titulo": "Alertas de IA elevam procura por criptografia pós-quântica",
+   "fonte": "Claudio Dantas",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FOHloQXREUDB6VUdQa21vZEptUGRrQURqdmFpY2NINkhZcTNqMG5DdXRtSzA5S3N1bnRUQ1VzeVdWUlUxVTJrVUpTOEc4a19xMVpBQ2gwMGE2cE5XV09pR1VSdFF6TEZ1TVBRNjBpYkNwYTRH?oc=5",
+   "data": "2026-12-30T18:57:44.000Z",
+   "temas": [
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Alertas de IA elevam procura por criptografia pós-quântica Claudio Dantas",
+   "coletadoEm": "2026-12-31T00:03:20.104Z"
+  },
+  {
+   "id": "ccafed99278c",
+   "titulo": "Atualização Izar do Ethereum: quando se tornará o ETH resistente à computação quântica?",
+   "fonte": "WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS183VjZCYVcxY1VHcG9nVjktdWhtNm9XLTdfNjNvcHRtTElndUlLa0hsX1VFX1RhSGJFRTVmYzU0UkwtUjZnTlpnY1F4ajhPbG1iWFhyV1RrczNOLUhqNTlYUnFkRVZxeERGdDQ2dGpZUzhKc2JvWHB2S0RlVWVZeGZEWDhZSnlIdndXME1mcXZuNnJ6ckd1OXNCSUhFaE5jTGhTbHd0MXZNRHRuMjhVaXV4VnJoNmtyTXROTmtkcUdkUQ?oc=5",
+   "data": "2026-12-30T17:54:59.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Atualização Izar do Ethereum: quando se tornará o ETH resistente à computação quântica? WEEX",
+   "coletadoEm": "2026-12-31T00:03:12.644Z"
+  },
   {
    "id": "d777911d125f",
    "titulo": "CPFL Energia abre Chamada Pública de PD&I 2026 com foco em aterramento e robotização",
@@ -31,6 +108,20 @@
    "edital": false,
    "resumo": "Cofundador da Zcash propõe provas pós-quânticas em semanas SpaceMoney",
    "coletadoEm": "2026-12-30T17:00:17.754Z"
+  },
+  {
+   "id": "74221bbb1df7",
+   "titulo": "Android 12 e versões posteriores, a criptografia pós-quântica chega em janeiro de 2027",
+   "fonte": "Meteora Web",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcEVlUWpsc21VRXh3T0FTaGlYR1FFZ2VQMV9Tb2Y3a2NYdFU3RzRsbXV2UmZxelFfcGo4eGptbW9VOWJRckpiNndvaDhFNUN4Vkpiem1TRjJBV0FSbFR4WG5lXzFCbmtBWkNqRDVpaERXamxTclR0ZlluTlMzSUdsSkFCWXh4dzVzdlRnNVBhbnpYbUVOQ0t6dVdGOW84cHdxajVMXw?oc=5",
+   "data": "2026-12-30T14:24:56.000Z",
+   "temas": [
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Android 12 e versões posteriores, a criptografia pós-quântica chega em janeiro de 2027 Meteora Web",
+   "coletadoEm": "2026-12-31T00:03:20.104Z"
   },
   {
    "id": "dc62dc6b8e35",
@@ -746,7 +837,8 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HWk9uQzNzMms4QlZXb1JiUTd2WW5RenRHdG1IMDJERlZ6bDlJUlpacFNsNlA0TzVCUUJlT0hIY1Y1N1RST09OX1BueXRDM3M3YmMycXlOeWJhTFZuYXFCWlRhTkFud0VGaXpTd1M1Yw?oc=5",
    "data": "2026-12-28T13:02:24.000Z",
    "temas": [
-    "quantica"
+    "quantica",
+    "financeiro"
    ],
    "orgs": [],
    "edital": false,
@@ -803,7 +895,8 @@
    "data": "2026-12-28T11:17:00.000Z",
    "temas": [
     "seguranca",
-    "agro"
+    "agro",
+    "quantica"
    ],
    "orgs": [],
    "edital": false,
@@ -866,6 +959,20 @@
    "edital": false,
    "resumo": "Atualização quântica do XRP em 2027: a Ripple pode proteger o XRP Ledger? WEEX",
    "coletadoEm": "2026-12-28T20:01:09.431Z"
+  },
+  {
+   "id": "72971051f17a",
+   "titulo": "Criptografia pós-quântica: um alerta para o setor bancário e de criptomoedas nos EUA.",
+   "fonte": "Bit2Me News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLTZLRjYyOE9rZkw5VFlUNzJtRW9MMzFrNEVSRmo5Tkx2ajNKS3k4N2dhNnQ1Qk9oN2dib3pva1BhRVJlTlNPT2VNWDF5VmFHZVNpQk53SUJVZmo3VmN0c3piS2lJSEtZOUIxMWt5MUlmcGtUSWQwUm5BLTVNVEZTMHlfTm8zTE5SYVY1TnpfRQ?oc=5",
+   "data": "2026-12-28T07:00:43.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Criptografia pós-quântica: um alerta para o setor bancário e de criptomoedas nos EUA. Bit2Me News",
+   "coletadoEm": "2026-12-31T00:03:12.644Z"
   },
   {
    "id": "ee019d6326ee",
@@ -1432,7 +1539,8 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00SHNWNDdwRGFhTkRBSEk1RDdwdlZzZG5lcG00VGtvOGhUMGFEUzFCYng3aGVMWktXZ1hKWnoxSHV4U25wUi1Xd1B6UUxXcG80aVRFSnVYc042c3BvVU1mWHFheVU1ZjEwcUFyejRn?oc=5",
    "data": "2026-12-24T16:32:16.000Z",
    "temas": [
-    "seguranca"
+    "seguranca",
+    "quantica"
    ],
    "orgs": [],
    "edital": false,
@@ -8584,106 +8692,6 @@
    "edital": false,
    "resumo": "Coinbase, PayPal e Ripple entre 83 empresas que se comprometem com planos para a era pós-quântica CoinMarketCap",
    "coletadoEm": "2026-12-11T02:38:27.768Z"
-  },
-  {
-   "id": "d65e860f6986",
-   "titulo": "Ethereum avalia dar mais poder a grandes validadores para enfrentar ameaças quânticas",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWS1Lc2V1UTJTdjN6UW1JYjNNT0FrU0JnQmphRFJ0cERvWGUxWDFsekdleDhmR1dYbkpidUhLOW1reHVNTWJDUDcxcDRGNktsT3Z0ZHViQm9tRWtZQk01N2cydWxka3VWVlQycDJ1TkNUUTRyYVBsN0VaQmVBbkRVVG9teXdFRFBOUXc?oc=5",
-   "data": "2026-12-10T20:52:35.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Ethereum avalia dar mais poder a grandes validadores para enfrentar ameaças quânticas TradingView",
-   "coletadoEm": "2026-12-15T06:38:59.884Z"
-  },
-  {
-   "id": "bd62e3033adf",
-   "titulo": "Computação quântica tem recorde de US$ 6,5 bi em aportes",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVXE1RzdPZzdOaTFORXZ6cW5VNk1NbTUtZV8wYXEzaXlLcW1FeEY2WEk1ZG9wUHdJVmIzS0FXU2dmdEoxT0dVX2xPRTdDR3U4WVJRZ0dnbV9veE1wMHdKV0w1eWJTS25SWVUwTW1NdWVXVVh5eXFnNUk5MDNRVHlJQWtSMWItS3p1TWc?oc=5",
-   "data": "2026-12-10T20:40:40.000Z",
-   "temas": [
-    "agro"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Computação quântica tem recorde de US$ 6,5 bi em aportes SpaceMoney",
-   "coletadoEm": "2026-12-11T02:38:35.761Z"
-  },
-  {
-   "id": "338b163d954a",
-   "titulo": "WhatsApp prepara criptografia pós-quântica com ícone de átomo",
-   "fonte": "Mobile Bit",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbF9OTlpnNmk3dVpJTEMzVlJJcnJEWmFlQzJTVDI0UUFnWkNOclR5ZmNnN0hyZlhiWGdPRmNxNlozMVN6ODdOZWF4SE1QMDlqM0w5NWhBM2NWaHJ1N3g5dXl3WkRKaUM1ZmlFRTRLLWtSclVxaFpGczJvZnBKZUI1YnhCT2dwbkJhZmh6WmhyYkxSUQ?oc=5",
-   "data": "2026-12-10T20:36:23.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "WhatsApp prepara criptografia pós-quântica com ícone de átomo Mobile Bit",
-   "coletadoEm": "2026-12-11T02:38:27.768Z"
-  },
-  {
-   "id": "530050bce75c",
-   "titulo": "Campinas e MCTI discutem regras para hub de tecnologias quânticas",
-   "fonte": "Portal Hortolândia",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOWxjOGZZdjFFMlhwWW9BVTNoa1RuUTNmR3lGNFY2Q0RVWGFtY2hVUFBQdmU5Z2dIbGtkTURQOVR4WWd4anl4MjhnYXk2R0cxd2ozVzJ4U0owaVRqcVFSTzBPV2JSV2lfbFVrT0RDcFg1SWM3VmhPemNxd1VNUENGLXZkMlptZUVsWEJwRmFmbGFnanpLVVBZTS1FR1NLcFJzNS1YNnVPem5kNG1qeHJ4U01uYlVCMkFQQmVpeUZ2MjFEZw?oc=5",
-   "data": "2026-12-10T20:30:29.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [
-    "ref-mcti"
-   ],
-   "edital": false,
-   "resumo": "Campinas e MCTI discutem regras para hub de tecnologias quânticas Portal Hortolândia",
-   "coletadoEm": "2026-12-11T02:38:22.059Z"
-  },
-  {
-   "id": "1adf317c38f5",
-   "titulo": "Campinas discute regulamentação de Hub Nacional de Tecnologias Quânticas",
-   "fonte": "Prefeitura de Campinas",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcjllZ1I4TGhBR0pxMDVKRnpkbnBUaGtCUzFEQ3FPZFQ0UmRnM1BkQlp3eDBjeFpyNkVnUXJmTHVybGdTRVBoYU9Mak5JaS1LaDRRQ1J0NzNOR0did0E2clhrOW1NVW9YWmJpeFIzLWY0NUJ0cHVUOXNtODFPSzEyYnFwa1kwcWxVcVZNWkw2bEhoUTk4ZlFPM3hQa2pHUHh0b1M0NXNLbzk0di0tME51VjF2ZUxhNldRaWVGOA?oc=5",
-   "data": "2026-12-10T20:24:38.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Campinas discute regulamentação de Hub Nacional de Tecnologias Quânticas Prefeitura de Campinas",
-   "coletadoEm": "2026-12-11T02:38:22.058Z"
-  },
-  {
-   "id": "c47e4daca5c8",
-   "titulo": "Bybit mira o 3º trimestre de 2027 para concluir a migração pós-quântica da plataforma",
-   "fonte": "CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWVdJbkhhSzl3WjRtajc1aXU4WXJfZnFyMnRyY25uOFMxb2Q2OEcxR1hQU3BFLXZxLURQMW8wTmxZbmF2NEhhdWFHY0xzbVhXMzRjcktqUHZRcllzRlM2eVdsY2xNU0VWUHc0T1VvUjJZbmZEZnFPdkFZRGFrbUNrTXQzSHJoUkJu?oc=5",
-   "data": "2026-12-10T20:18:00.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Bybit mira o 3º trimestre de 2027 para concluir a migração pós-quântica da plataforma CoinMarketCap",
-   "coletadoEm": "2026-12-11T02:38:27.767Z"
-  },
-  {
-   "id": "e0ba57484bd0",
-   "titulo": "Bitcoin pós-quântico pode destravar institucionais",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYWRRNFNjYVVIYVBneUhMM2QtTm1RUzB2ZWRLaV9uTzZBQU9RZFdEcFlQZE5RT0YzcFJSV01NMnE3R2x6ekpiZTFvcmotUklwdmNYRlVjZ3NxQTRWdWVuUzJzS3JyRV8wLTVZXzBhbWxfMFpETzFXdWhKdm5EMHZqUUJweXlrQjdqU2JSdC1IM09Pejh6SVhFb3lIdFU1Zw?oc=5",
-   "data": "2026-12-10T20:17:48.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Bitcoin pós-quântico pode destravar institucionais ativovirtual.com.br",
-   "coletadoEm": "2026-12-16T04:19:29.888Z"
   }
  ]
 }

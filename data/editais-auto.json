@@ -1,7 +1,27 @@
 {
- "atualizadoEm": "2026-12-30T17:00:36.626Z",
+ "atualizadoEm": "2026-12-31T00:03:46.005Z",
  "aviso": "Chamadas identificadas automaticamente em notícias; confirme prazo e regras na página oficial.",
  "itens": [
+  {
+   "id": "ed-e6cf1487aecd",
+   "titulo": "Edital do BNDES com mais de R$ 20 milhões multiplica por três o valor arrecadado por projetos culturais do Norte e abre a primeira de 10 ondas",
+   "orgao": "Revista Amazônia",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN1A2REdudVJEczM4dUp5dFNsTDFudFFxWEs0WnJWNXY2WHVPSFd5dDB5VWh2VHotd0ZucUxxdDliQ1ZJeW00Uk8xZzlacVlfbUdkZ09OQmppamp3Q2t1Umd0NUR0Nk02WWdWNzdwa3FvU3hZZGRvRF9DTGp2Y1BCSWw1VEp5RlVIdmNn?oc=5",
+   "publicado": "2026-12-30T23:36:00.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-31T00:03:35.865Z"
+  },
+  {
+   "id": "ed-5eaa45f20cc2",
+   "titulo": "CNPq abre edital de R$ 4 milhões contra feminicídio e violência de gênero",
+   "orgao": "Planeta Osasco",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDRldmxCM3lMNzFyd29ub2I1QjlVbjFVZllFN1hkVzNoUG5Ndy1yN3ZORnZBVnBzUWVEc1d1cTdYQktsVTdBUkhPODhpdW5ERFgzWDZBNkZxNzZIclBiMGlKd2IzQkNRNmxVZkpMZ2VHbmdDVW1FZmNiSk5iaUlRT2Nrb0poM2lhNUtGQXVRNEs3Uk0?oc=5",
+   "publicado": "2026-12-30T21:23:15.000Z",
+   "prazo": "",
+   "fonte": "Google Notícias",
+   "coletadoEm": "2026-12-31T00:03:35.865Z"
+  },
   {
    "id": "ed-d777911d125f",
    "titulo": "CPFL Energia abre Chamada Pública de PD&I 2026 com foco em aterramento e robotização",
