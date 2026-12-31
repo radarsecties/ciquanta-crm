@@ -1,7 +1,96 @@
 {
- "atualizadoEm": "2026-12-31T00:03:46.002Z",
+ "atualizadoEm": "2026-12-31T17:12:56.722Z",
  "aviso": "Títulos e links de notícias públicas; o conteúdo pertence a cada veículo.",
  "itens": [
+  {
+   "id": "6012fcbcd05f",
+   "titulo": "BNDES Mais Inovação mantém financiamento com TR até 2030",
+   "fonte": "Portal iG",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeWFsOHl1Z05TMHlhQUcyZEpickFjVjVUSWI0V3VyZzdQNXppVXF6RW0zYjFuZmpuVVVjYXQ1Q0ROeU5nblRRb1UxWEIwY19mWkl5ZlFDYzNGbWVUaDFQYU4tMUt3WHpxSElZMlU0VkdDbGZjelh4bTBwdDVhcFV4S1oybDJoQk5hb3NaTEUtQWdrWXZwZkx1ampJSHlnYjZaUmVmOTd2UnZwZGxXVDJNbFc0X3F6VkhpMjVRSG56Zmdfb28?oc=5",
+   "data": "2026-12-31T14:30:57.000Z",
+   "temas": [
+    "pdi"
+   ],
+   "orgs": [
+    "ref-bndes",
+    "ref-criatec-bndes"
+   ],
+   "edital": false,
+   "resumo": "BNDES Mais Inovação mantém financiamento com TR até 2030 Portal iG",
+   "coletadoEm": "2026-12-31T17:12:43.998Z"
+  },
+  {
+   "id": "5edb1df4780b",
+   "titulo": "Ceará reúne sete projetos de inovação industrial com apoio do NE 4.0",
+   "fonte": "Jornal do comércio do ceará",
+   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOSmJqR1JwQVBIdU91Q2ZYZUZySU1Ebl91M0pMeVgxTzNxbXYxNmdLWXlZZ2NrYXF6aE5YelJCczJPZUlMUXZHQWRKR0s4ODkxTkJmY3JjelZmNmhmUnJMMmVUUm4ybk92SldFM3haRGdDSU5ETDhXZkxyUWhZN3lkZFhXUzVWSU1sVTQ3SjMwWDBwV3B4WHVldjI5QlUtbTQ3eERDbFdsU3hfTHpBMW0zVEZmamc2ck9VUVU2TVVNa2pmTkl0S1hXaFBRQXkwUnZzQVNIaEtHOGpldm1aRk1EMVpfNS1POUxDZUduNGJBQ1BYOEFKaGNnamJ0dUowRlJaeXp6U1NkWU5ZTlFSSmRTdmd5YjBMLXJTQ2pKWldDTmxwSFpZeG5YaTlyandSVmJqUEkzTkRlaUw2TGs5R1E?oc=5",
+   "data": "2026-12-31T13:56:18.000Z",
+   "temas": [
+    "pdi"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Ceará reúne sete projetos de inovação industrial com apoio do NE 4.0 Jornal do comércio do ceará",
+   "coletadoEm": "2026-12-31T17:12:43.998Z"
+  },
+  {
+   "id": "887fbee3ad25",
+   "titulo": "Android 12 e versões seguintes recebem proteção pós-quântica",
+   "fonte": "TechBit",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHYU1VM3ZsSkdYSGNzWjVDRnBCRmR3S1pMRkF2TTdIZXdpUlZNdUwwR2k5c1BpSW5fVDU5M1lyMmRZUkJOZ0NOR1lwWW9pRmJvVElQVkNEUzRYQUR3eWNpOGprNmczUFByY3RGNXI1Y18?oc=5",
+   "data": "2026-12-31T10:44:00.000Z",
+   "temas": [
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Android 12 e versões seguintes recebem proteção pós-quântica TechBit",
+   "coletadoEm": "2026-12-31T17:12:31.982Z"
+  },
+  {
+   "id": "a8fa41b30561",
+   "titulo": "WhatsApp Implementa Encriptação Pós-Quântica Para Reforçar Segurança Das Conversas",
+   "fonte": "Diario Economico",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObGY0ZWFuMThvSFpEOWwyekZUVnZMYTRJcUYwNjV3cUtRMVlWWnFWMHVEX3F3V2tZdHdYM2tDNUFHNk9XcjJzQVptdGEyTmw2WVRCRHpwN3V1TS14aEc5WG5zOGRid2xSbUx4ZmpDXy1NdFliYkRObTQ3c1QwMVJQbkpDdEJEUFNqdlZGZExEVUJBYWNXLXExWkJLNGtsMW5vM2FjWlFlbkZEcFh3enZwVnBhS0Rlbm9IWG9YVm91a2l5MlozN1ZyQUFOM3hFYkwyLW1NM3JNYzAwT2drcWJQRkln?oc=5",
+   "data": "2026-12-31T09:56:44.000Z",
+   "temas": [
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "WhatsApp Implementa Encriptação Pós-Quântica Para Reforçar Segurança Das Conversas Diario Economico",
+   "coletadoEm": "2026-12-31T17:12:31.982Z"
+  },
+  {
+   "id": "040a928e169a",
+   "titulo": "EUA priorizam algoritmos para migração pós-quântica",
+   "fonte": "SpaceMoney",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbGVtMEJ5a0Z0Q0x1ZFJzcndEM3R5WXFVUEhsZHdiWXJYUnFyMkMxeU1qUk54bzU5MEhwTVF0Ul9iaTMzaTlrWVM0VDNHaEpzZVk1bHBoQVlzTWFQSldHcHhuZ2h2RlROY0FkVDJ0c2R0OFdLeGpzMnZ2TkRWWjRNdE45TDdSbWpiSWJhOWE4QjFTQQ?oc=5",
+   "data": "2026-12-31T08:17:00.000Z",
+   "temas": [
+    "quantica",
+    "seguranca",
+    "agro"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "EUA priorizam algoritmos para migração pós-quântica SpaceMoney",
+   "coletadoEm": "2026-12-31T17:12:24.693Z"
+  },
+  {
+   "id": "6324648ac338",
+   "titulo": "Ethereum sobe 6% após Vitalik Buterin revelar novo plano de defesa quântica",
+   "fonte": "Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWFVPOGFGMDYwb1NidFJSbWlGMTJDNjRwMWZYNklBOUJXVm5SM3llZVBBYWc0Z1kyLXBGWVFnY0NSNFdEQjZFZnNwcE1LcHdLV0pqR0p0b2FBbFIwX2lpV05IZkt4S2FxcFFEUG9UeFNQSkR5UzF6cTR1SHA0UHpRZUwyRWh2NDg3enZxQUhRMlk0RmZ0Y0M1VWdxS3JKZGVxQmx2cTNXS2ZVZTZiVkZ5UzRXdGdiNG1sX2NrY1NWRVNCdw?oc=5",
+   "data": "2026-12-31T05:48:11.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Ethereum sobe 6% após Vitalik Buterin revelar novo plano de defesa quântica Invezz",
+   "coletadoEm": "2026-12-31T17:12:24.692Z"
+  },
   {
    "id": "e6cf1487aecd",
    "titulo": "Edital do BNDES com mais de R$ 20 milhões multiplica por três o valor arrecadado por projetos culturais do Norte e abre a primeira de 10 ondas",
@@ -80,13 +169,28 @@
    "coletadoEm": "2026-12-31T00:03:12.644Z"
   },
   {
+   "id": "7b087c7f0f28",
+   "titulo": "Vitalik Buterin diz que proposta de contas do Ethereum seguras contra computação quântica foi muito atualizada",
+   "fonte": "Criptonizando",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTmJDcUw1Zy03OEpKMEFCUC1xcmcyS1kwWUZ0TE5uU1lHbHM4XzRfU2FhUW9Cdzhndld5Mi1COEpBdUJ5aVE4U1ltNy0tdF8zb3c4d3lwMUxkSUNqTktvNGxlck53eEdsSXp6MWlvWVM2RG9LclF1bm1lQUlYbjZWc2NjT0lZQ2hUYldKWA?oc=5",
+   "data": "2026-12-30T17:00:58.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Vitalik Buterin diz que proposta de contas do Ethereum seguras contra computação quântica foi muito atualizada Criptonizando",
+   "coletadoEm": "2026-12-31T17:12:24.691Z"
+  },
+  {
    "id": "d777911d125f",
    "titulo": "CPFL Energia abre Chamada Pública de PD&I 2026 com foco em aterramento e robotização",
    "fonte": "Brasil Inovador",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGZPTk5tWTVBLVppd1FlVmI1c2M2TW43Zm8tQS1vZ1J0WmdjekQ2aU1FdFpPTFMzckU2NzlhaDNyUWI4MEQxQmdqTi0yaDVneWI0TDJwNmJMRWc1SUpqcHRCaGtTMTcydGNCRjBYc3FJcTNUT3F5aktWOGktSnNNZGRob19KVFlZNUVKS1NiTDdIb0VlcXNRRGNVblJYLUlxOU5wUC1BSVVCc1FybUFCT0daWG4?oc=5",
    "data": "2026-12-30T15:36:00.000Z",
    "temas": [
-    "edital"
+    "edital",
+    "pdi"
    ],
    "orgs": [
     "ref-cpfl-energia"
@@ -459,6 +563,21 @@
    "coletadoEm": "2026-12-29T17:16:29.504Z"
   },
   {
+   "id": "fe6f8a91a88f",
+   "titulo": "Protocolo NEAR anuncia implementação de assinatura pós-quântica",
+   "fonte": "Coinfomania",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaFVwbm04WkN1QVRXeElGQVowV3FqNVAxRXhIbXBlSjZDV2tUX2VCMm1DQ1VWOFJqVWxmbm5IRW9EWHhVUVRERzNxa3E5U3IweWFFNEk0TzBvVGZmN1FTTzJYVHlWR0ZJWHptZ2otNVZ3M3RZdE5WNXBVQjREdU9JOTBQOFJrRW44U1FQUHh3?oc=5",
+   "data": "2026-12-29T08:57:12.000Z",
+   "temas": [
+    "quantica",
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Protocolo NEAR anuncia implementação de assinatura pós-quântica Coinfomania",
+   "coletadoEm": "2026-12-31T17:12:24.693Z"
+  },
+  {
    "id": "dcf2fd2f4099",
    "titulo": "O Parque de Alta Tecnologia da Cidade de Ho Chi Minh pretende atrair mais de US$ 1,6 bilhão em investimentos até 2027.",
    "fonte": "Vietnam.vn",
@@ -602,6 +721,20 @@
    "edital": false,
    "resumo": "UEA lança plataforma para integrar gestão de mais de 300 projetos de inovação Fato Amazônico",
    "coletadoEm": "2026-12-28T20:01:42.877Z"
+  },
+  {
+   "id": "839dfea0be3f",
+   "titulo": "Entenda o que é a ‘criptografia pós-quântica’ que protege mensagens do Whatsapp contra computadores do futuro",
+   "fonte": "VEJA",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWU9XQVN6Y0QyNnBzN0hBemZCVWlVdFRNdmFBUEpRejlEZ29sLUhmb3BhOXBPVkpJUTAyd09FVDVUZ3FiMXIyM3d5alkxZjZOMXFfTG54X3BDOFBrOFBGTWpmaDV2b3pxMkRKWEdVUVYyYV9SNWEwYWx0RTA3MVBHY1hibnJNWlZ6U2RHZXZEYWhsMjZHV1lPRXpKcERCa0RGdkRHYU9VeHBHeHNMcFBabTRqYUdUZmRmVndBdkgydDZWc3NzN20zell6NG9wMkZTc1liVDkyOHNkbnZpNEE?oc=5",
+   "data": "2026-12-28T18:07:39.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Entenda o que é a ‘criptografia pós-quântica’ que protege mensagens do Whatsapp contra computadores do futuro VEJA",
+   "coletadoEm": "2026-12-31T17:12:24.691Z"
   },
   {
    "id": "15a0d625887f",
@@ -8565,133 +8698,6 @@
    "edital": false,
    "resumo": "MCTI defende inovação como pilar da soberania e reforça compromisso de investimentos com o setor Agência de Notícias da Indústria",
    "coletadoEm": "2026-12-12T02:29:19.101Z"
-  },
-  {
-   "id": "8fa0b3cf058d",
-   "titulo": "Vitalik propõe reformulação dos validadores do Ethereum para segurança quântica",
-   "fonte": "Cointelegraph Brasil",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSTYtRThKWDFSOXVpTmIwTDdXRVUwZTVxczh0WXduNkVTSzBMbzZ3VmdzU3gzcmVKWm1RbjIxakY0MUVXcF9MV3hLMHdIX0xhREtwcTRWZjlmZzN4TmFsNnI5RWR2OWZOMHpBLW9pVFp1WnZoc2V5a0QtSVA0TzZnSXV4YTlrWmZkRXhuZm5CVjdMeWliUXhKUVRJaFp1bWdVTkZjVDRn?oc=5",
-   "data": "2026-12-10T23:35:45.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Vitalik propõe reformulação dos validadores do Ethereum para segurança quântica Cointelegraph Brasil",
-   "coletadoEm": "2026-12-11T02:38:20.173Z"
-  },
-  {
-   "id": "9d36d4c1269a",
-   "titulo": "Desenvolvedores do Ethereum delineiam proposta de consenso pós-quântico",
-   "fonte": "www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVUtRVzJPV1NlcGZNNjctR2pORm1CX2V0S3Y4U3J1ZzNjSklKUmxPZ012dEhaaUd1Q3R2NEd5V2VUSzVYZHVpeGlNU2RSSENxVUtzX0p1WnB6V1FfeHNNdlJCYlJBMFFWMEZlRFRKVjFXVUdVaU9mcnROVGdQZHNKc3FYdEQ0LXUtUjBzS0ZzYS1MVlpwQUZPTjc4UG9pSHZFQVdmQnNHQ2xTVkVyVTRCcUc1UjdwRkdKdU1IaGl6eS1zM0EwQV93ZQ?oc=5",
-   "data": "2026-12-10T22:44:53.000Z",
-   "temas": [
-    "energia",
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Desenvolvedores do Ethereum delineiam proposta de consenso pós-quântico www.tmgm.com",
-   "coletadoEm": "2026-12-11T02:38:33.830Z"
-  },
-  {
-   "id": "260d4b53ec56",
-   "titulo": "383.000 BTC saem de endereços expostos à computação quântica",
-   "fonte": "99Bitcoins",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMWxQenVFajB3ZzJFbk5jTzJ4R0ZoNW01TklPTGo4ZXJVZUREU0ptQTFrREE3aXFTVUJLTnlmZFBUUExtSEdKZTNhTnllYjc5THhxVEZCMG9rWU9hNEk2aFl1R1dmazhMMDVCV0VzSU1RVHpOWVNsdUxaSk9tVzZuZmZuYjFobUxzdnZ4NUEtNFgyc3FPWGs3cEhyWThPWWVDRzN5OTV6YTBza0RkU3VTalc5ZXAyZw?oc=5",
-   "data": "2026-12-10T22:11:59.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "383.000 BTC saem de endereços expostos à computação quântica 99Bitcoins",
-   "coletadoEm": "2026-12-15T06:38:59.889Z"
-  },
-  {
-   "id": "201eefd5806b",
-   "titulo": "Coinbase’s product readiness for post quantum and other cryptography updates",
-   "fonte": "Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTNnWDktMTJJb2xKWVZQcXBXOWhaQ2xFRzZKNVppVTltUUdVYUZ6S2ZQbHpyRU5yS1lwZkpyVWRpUHAxajRDWWFtZjd1SGJnLWZVVkN2OXVMU3R1Q256amI3YW9UVy1obkZ3MzFjSGxreGppR2ZLQ2VVUnFDNF82SG82dklIM2tkR1daVUtYMkJBc2xJeGJjZThxdWpnenYtaHI0Y01TS0ZYaXdDNGl0cw?oc=5",
-   "data": "2026-12-10T22:10:52.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Coinbase’s product readiness for post quantum and other cryptography updates Coinbase",
-   "coletadoEm": "2026-12-20T15:15:31.158Z"
-  },
-  {
-   "id": "ebf290cc288f",
-   "titulo": "Após agenda no MIT, Lucas Ribeiro destaca interesse de empresas em computador quântico da Paraíba",
-   "fonte": "WSCOM",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdHJXRWUtdnFfLUhPXzNscnlCTXNGUFVzZTl0UzRmVHc1d1BUa2xRY2pnUklkT1ppalhRQVFaT2ZHbmFmV2NRQmFidUcwV3NwNEFRZU9BX2stRC1UNlV3UnQyd1pJMHk4LWVlQU5QUlJNZ21YZ2NWMG5zQW9sX0N0aHlCRDlrWVZ6VHdGUkpIR19NRjEwWEJ1ekdMTmRhRTc3QXBTeUdsWWttOGhjNEJfZEUyN1FjQnQ0LWM0?oc=5",
-   "data": "2026-12-10T22:07:33.000Z",
-   "temas": [
-    "ciquanta"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Após agenda no MIT, Lucas Ribeiro destaca interesse de empresas em computador quântico da Paraíba WSCOM",
-   "coletadoEm": "2026-12-11T02:38:25.797Z"
-  },
-  {
-   "id": "a880de50a0cd",
-   "titulo": "Melius reafirma recomendação de compra da IBM com base no potencial da computação quântica",
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbW9LZnFNSm01LTR4TlRWRFd3NDNmSFNxY2Y1XzQ3eHFpdEVHbkJBNm92UkIwdkV3eEd2anlNYVFWVUpUZkxidU5pRUU5TkEtQlc3QVlrM0tiS1BmcTZrZW8wX3JwRmNKckJiR0gxeVlXeFhRRS1aVDhpTVczRHJWWC1aQUpiV0FvdUdhNlNiQk01Y0NjMGJ5OWY0eVBTR2o4dHVJWWRDN3JBM2ZOU05pUndIUzZRaTlENnJnVnJuYi03NkptaGpweVFRNFVmdGdxd0VpTDczWUg1eVgwVlZxOTgyVQ?oc=5",
-   "data": "2026-12-10T21:32:00.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Melius reafirma recomendação de compra da IBM com base no potencial da computação quântica Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "coletadoEm": "2026-12-11T02:38:20.175Z"
-  },
-  {
-   "id": "0030e0a6f8ae",
-   "titulo": "Campinas debate estruturação de Hub Nacional de Tecnologias Quânticas com sede na cidade",
-   "fonte": "Hora Campinas",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUdlN0FlMXRWRjd2T2VoSVdUWkc4emFOTmdXME1pVTJJYVkweGpkQlh2SnFMNURDSlJzbEpqR2NQT0RpY0pjdWtLMW0xSXJCSi1hVVRZVm9IaVBxaXBRenNzQmFSWTFobWJua3ZhbTRuX3JZTDM4UzV4MXd3Q0tiWnh0cUQwbU5CeFF5bWxKanNrNlkyR0RzSWs2dVFzejZoNEE?oc=5",
-   "data": "2026-12-10T21:30:15.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Campinas debate estruturação de Hub Nacional de Tecnologias Quânticas com sede na cidade Hora Campinas",
-   "coletadoEm": "2026-12-11T09:26:53.608Z"
-  },
-  {
-   "id": "0b2cb0a28172",
-   "titulo": "Coinbase define prazo de janeiro para atualizações de segurança quântica do Bitcoin",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xOUFlS0NvZHBGa2ltaFY0eXhzdjNBY0FVNUU4NGtZX1RPWXQwdHA1SFU2VTJ0WUxPVHllY0ZaY2lRMWticmtYc0luVHU2Y0M5LUlZRDBZU1FENEloX0lyTXVLZm4wNi13aWNFZTR6SQ?oc=5",
-   "data": "2026-12-10T21:29:16.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Coinbase define prazo de janeiro para atualizações de segurança quântica do Bitcoin TradingView",
-   "coletadoEm": "2026-12-11T09:26:51.764Z"
-  },
-  {
-   "id": "8049ef9bbc95",
-   "titulo": "Coinbase, PayPal e Ripple entre 83 empresas que se comprometem com planos para a era pós-quântica",
-   "fonte": "CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcW9oSmJpWWRIaUtIcFVpallZMFFUUWVUM2xtTnE0dlJTdEdvX3RDZDZ0dktmeFNxQ016XzJLQlpCWjdTMEV1N21IbjA1WksyZlBoajVReDhuNmVoREswd3hOYWtSeHlvZWpxQ2RtSkFvQXJ5OW9Gd00weERTbll2WlZmV0doRFhpV0psUWtGRGNyNXRnV20zbUxBdnNSNGc?oc=5",
-   "data": "2026-12-10T21:15:00.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Coinbase, PayPal e Ripple entre 83 empresas que se comprometem com planos para a era pós-quântica CoinMarketCap",
-   "coletadoEm": "2026-12-11T02:38:27.768Z"
   }
  ]
 }

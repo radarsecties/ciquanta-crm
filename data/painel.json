@@ -1,15 +1,15 @@
 {
- "coletadoEm": "2026-12-31T00:03:12.268Z",
+ "coletadoEm": "2026-12-31T17:12:24.369Z",
  "fonte": "Painel CIQUANTA (painelciquanta.secties.pb.gov.br)",
  "dados": {
   "ok": true,
-  "atualizado": "2026-12-30T21:03",
-  "total": 250,
-  "pessoas": 238,
+  "atualizado": "2026-12-31T14:12",
+  "total": 251,
+  "pessoas": 239,
   "instituicoes": 12,
   "ufs": 22,
   "cidades": 87,
-  "fora": 0.612,
+  "fora": 0.6135458167330677,
   "porUf": [
    {
     "uf": "PB",
@@ -42,13 +42,13 @@
     "total": 11
    },
    {
-    "uf": "GO",
-    "pessoas": 9,
+    "uf": "MG",
+    "pessoas": 10,
     "insts": 0,
-    "total": 9
+    "total": 10
    },
    {
-    "uf": "MG",
+    "uf": "GO",
     "pessoas": 9,
     "insts": 0,
     "total": 9
@@ -151,7 +151,7 @@
    },
    {
     "r": "Sudeste",
-    "n": 55
+    "n": 56
    },
    {
     "r": "Sul",
@@ -449,8 +449,13 @@
    },
    {
     "dia": "2026-12-30",
-    "n": 1,
-    "acum": 250
+    "n": 2,
+    "acum": 251
+   },
+   {
+    "dia": "2026-12-31",
+    "n": 0,
+    "acum": 251
    }
   ],
   "cad7": 29,
@@ -473,7 +478,7 @@
    }
   ],
   "exp": [
-   31,
+   32,
    109,
    84
   ],
@@ -491,12 +496,12 @@
     "n": 4
    },
    {
-    "r": "PB",
+    "r": "MG",
     "n": 3
    },
    {
-    "r": "MG",
-    "n": 2
+    "r": "PB",
+    "n": 3
    },
    {
     "r": "BA",
@@ -530,7 +535,7 @@
   "temas": [
    {
     "r": "Computação quântica",
-    "n": 190,
+    "n": 191,
     "b": 10
    },
    {
@@ -549,14 +554,14 @@
     "b": 10
    },
    {
+    "r": "Comunicação quântica",
+    "n": 94,
+    "b": 5
+   },
+   {
     "r": "Criptografia pós-quântica",
     "n": 95,
     "b": 4
-   },
-   {
-    "r": "Comunicação quântica",
-    "n": 93,
-    "b": 5
    },
    {
     "r": "Hardware e qubits supercondutores",
@@ -575,7 +580,7 @@
    },
    {
     "r": "Sensores e metrologia quântica",
-    "n": 49,
+    "n": 50,
     "b": 5
    }
   ],
@@ -589,11 +594,11 @@
     "n": 45
    },
    {
-    "r": "Empreendedor(a)",
-    "n": 38
+    "r": "Pesquisador(a)",
+    "n": 39
    },
    {
-    "r": "Pesquisador(a)",
+    "r": "Empreendedor(a)",
     "n": 38
    },
    {
@@ -1049,8 +1054,8 @@
   },
   {
    "dia": "2026-12-31",
-   "cadastros": 250,
-   "pessoas": 238,
+   "cadastros": 251,
+   "pessoas": 239,
    "instituicoes": 12,
    "ufs": 22,
    "previstos": 6,
