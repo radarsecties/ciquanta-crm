@@ -1,7 +1,78 @@
 {
- "atualizadoEm": "2027-01-01T17:24:51.881Z",
+ "atualizadoEm": "2027-01-02T00:12:36.204Z",
  "aviso": "Títulos e links de notícias públicas; o conteúdo pertence a cada veículo.",
  "itens": [
+  {
+   "id": "850ea9f92088",
+   "titulo": "Windows 11 27H2 prepara Secure Boot pós-quântico, opcional para fabricantes",
+   "fonte": "TecStudio",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNenZRWHhpU3Fmc241dXlqS3pabnEzdnB2NzdTVzlIdjhfRmh6VnRMNF9hX0hmUnBQbnY5M3BVU0dJS09yRWtEY1p4NEdlNGJiRExMYzY0ejdNdC1XekNtQmx1Z2N3enVaMmc1TmxuajRrRHE4bGNSNG1mOW9YMUxRZG1ZNEM2TnhuTmlNVXRTVVhDcVVkeS1MSG9ZV3BHeVRRbUFXdVR4TzBSZHRYYWF3RXRGcUY?oc=5",
+   "data": "2027-01-01T21:27:54.000Z",
+   "temas": [
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Windows 11 27H2 prepara Secure Boot pós-quântico, opcional para fabricantes TecStudio",
+   "coletadoEm": "2027-01-02T00:12:10.639Z"
+  },
+  {
+   "id": "1ce369e827a6",
+   "titulo": "XRP Ledger passa no teste de segurança quântica",
+   "fonte": "BitNotícias",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYTNfcERiUWNVWEk1RldaaGhlT2lLRGFMWUpWY1VVUERISVdJT3FESWd6VDJnNjlBdm5ROWJEbTZPVnJuNndxVmxIM2NFcTJpcy1HYTBSNHRjV044MHdRZXhleW5mSDAxRGJFekNHM2haR3ZMeWtwN1plLV9rVlplT0RlQ1ZFMm1sUEQ4ZzZDdw?oc=5",
+   "data": "2027-01-01T21:00:56.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "XRP Ledger passa no teste de segurança quântica BitNotícias",
+   "coletadoEm": "2027-01-02T00:12:03.153Z"
+  },
+  {
+   "id": "95f2a046008b",
+   "titulo": "Desenvolvedores do Bitcoin se unem em torno de proposta para resolver ameaça da computação quântica ao BTC",
+   "fonte": "BitNotícias",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeGRwSmUyaXJkOHRkMklXRWZjWTE3Z3p1SnZkVmtwc2JmR3lLRXRGbHlXT0I3eDZSLWZRR2tVUUZwTWg2N2tMVjFvY1U3TlNKWkItekY4Wi1HWjNNWEhtWm55dlFqdW9pT0ZmY0FqX3Rlb3M2VmdUY2RoekxtM1JvaVNzQWtQZ0FIY0JiemdlYw?oc=5",
+   "data": "2027-01-01T19:00:42.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Desenvolvedores do Bitcoin se unem em torno de proposta para resolver ameaça da computação quântica ao BTC BitNotícias",
+   "coletadoEm": "2027-01-02T00:12:03.152Z"
+  },
+  {
+   "id": "7a9f686294a3",
+   "titulo": "3 ações de computação quântica que podem ajudar a fazer fortuna",
+   "fonte": "WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUHllRjQtVFBlUjVlZktxZ1ZkOUtIRk9OZGRraHh2Ym5sXzF4MU11dnJRakVTcFRiamllUVJVMXptS0x0Z1k0LVVleW1uT2g2OEhUelZQMlRSTXYwckVpRjlITi0xZjZmMDNmWlJDY1cwdDBFbW80eW02VHlnWnQyZ3BjYWd0QUJCUnBkRDZuaEhzenlJU2VMUTdJUnJ4S0xuT3FmVEhISnZKVmRaVmNLcUJrakdjel9sei1CWDlWS21Yam8?oc=5",
+   "data": "2027-01-01T17:34:49.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "3 ações de computação quântica que podem ajudar a fazer fortuna WEEX",
+   "coletadoEm": "2027-01-02T00:12:03.152Z"
+  },
+  {
+   "id": "613d0d8f3ff5",
+   "titulo": "O Ethereum consegue manter o ritmo diante das ameaças da computação quântica e das novas medidas de segurança em análise?",
+   "fonte": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkRKeGJCUWpMLWcybkdlX1U3alRiMEdXT21rVm92a0lXT0lTN0lJSGhWSzZkOXU0UUQ4ZUh0R1k2S2tXZS14RWt5VVJkN2ZqYlpXLVdIZWNaMFNsN3diX2EzTldvWUVWWnA4LWd0VHhYOThVeDA2S3lpYndiWG9jWi1DaV9KcDNFa1RyNE80TkxoSDFOSDZMYk9HRkQ3OHFjQzdMTFJR?oc=5",
+   "data": "2027-01-01T17:25:49.000Z",
+   "temas": [
+    "quantica",
+    "energia"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "O Ethereum consegue manter o ritmo diante das ameaças da computação quântica e das novas medidas de segurança em análise? Traders Union",
+   "coletadoEm": "2027-01-02T00:12:03.154Z"
+  },
   {
    "id": "ecb7c83e03a0",
    "titulo": "Android se prepara para proteger celulares contra ameaças da computação quântica; entenda",
@@ -16,6 +87,20 @@
    "edital": false,
    "resumo": "Android se prepara para proteger celulares contra ameaças da computação quântica; entenda Site GLP4",
    "coletadoEm": "2027-01-01T17:24:19.313Z"
+  },
+  {
+   "id": "30884daaa9fa",
+   "titulo": "Criptomoedas resistentes à computação quântica em 2027: quais estão prontas?",
+   "fonte": "CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQkR1U29ZUFVpMk5sdjF1TnpwTUgyV1RvaTVjRjAtWmdiTHVja0RTZGx1UGFDc3NyNjlMYzljekZQS0U0NWZjN3BFOVRQZDJfWTBuR2VQbDduNEVtUUQ4WkMyZlBFejZ2WGZTSWNWSW9JMlROQkVzcHI2aEZOVWs4RUhFcXV6SWdTeUQ4d1dtZDZOUVBBdVIw?oc=5",
+   "data": "2027-01-01T17:00:00.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Criptomoedas resistentes à computação quântica em 2027: quais estão prontas? CoinMarketCap",
+   "coletadoEm": "2027-01-02T00:12:03.153Z"
   },
   {
    "id": "495728d336cb",
@@ -63,6 +148,21 @@
    "coletadoEm": "2027-01-01T17:24:26.770Z"
   },
   {
+   "id": "07757028faec",
+   "titulo": "NIST antecipa migração para criptografia pós-quântica",
+   "fonte": "A Notícia Digital",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUEpoODNSU1kyLXd2a3Q1X0NyNUZGSTd2UWx6Nk1xYUVEOGtQUnZwNmhhLTB0eHJiNGM5eC1jQ2Y2RWo2Wkh5b2tlUUd4QjRRWk1WenhzZElMQXJtTWpkd2UxdlpQQ2NQLVY1VlBtSGZuOWsxaTJ2eXM4NUY2cTdZTkJueUh1RXV0VFN1NmVqd3p4Nl9HU0wwRDNrMVJCVW1I?oc=5",
+   "data": "2027-01-01T00:35:00.000Z",
+   "temas": [
+    "quantica",
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "NIST antecipa migração para criptografia pós-quântica A Notícia Digital",
+   "coletadoEm": "2027-01-02T00:12:03.154Z"
+  },
+  {
    "id": "a7d02734f2c9",
    "titulo": "Blueshift lança Afterglow para verificação pós-quântica da finalidade na Solana | WEEX Notícias Cripto",
    "fonte": "WEEX",
@@ -75,6 +175,20 @@
    "edital": false,
    "resumo": "Blueshift lança Afterglow para verificação pós-quântica da finalidade na Solana | WEEX Notícias Cripto WEEX",
    "coletadoEm": "2027-01-01T17:24:26.771Z"
+  },
+  {
+   "id": "8d1f1b28932f",
+   "titulo": "Blueshift lança Afterglow para verificação pós-quântica da finalidade na Solana",
+   "fonte": "WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU1RHZlNaekhkb1NXTlg1X3AwYWxocE5pcGphMTZvVFZJNUZhdlc4aDBZNkdrdDk5TUFTWkZMYmZMd1NPRmlXMXlmLWpxWkZEU3dKNWZJSXJxdWZjRlJkNUsxU2VBaUVZNnBPQWZOdkVmNFhaMU5TRk9TRmh6SVhYd1FLUTNPa0hYN1JGLXVwVjVOMjFUSllWYXg5Rm5XdXZxZllSNzl5eHAwb2NsNTUwVzZLOW9oQ0ZPZDhPdDJlVkxrWDg0MV80M0gyNFhyM2U4SjdRTDJsLVNrUQ?oc=5",
+   "data": "2026-12-31T22:10:34.000Z",
+   "temas": [
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Blueshift lança Afterglow para verificação pós-quântica da finalidade na Solana WEEX",
+   "coletadoEm": "2027-01-02T00:12:10.639Z"
   },
   {
    "id": "ad0ae5f64649",
@@ -90,6 +204,34 @@
    "edital": false,
    "resumo": "Bitcoin: apostas na transição para o pós-quântico em junho de 2027 disparam WEEX",
    "coletadoEm": "2026-12-31T23:54:07.367Z"
+  },
+  {
+   "id": "c551a1fcff80",
+   "titulo": "Adam Back recomenda P-521 e SHRINCS como plano de contingência resistente à computação quântica para o Bitcoin",
+   "fonte": "WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVWljWmVFVU81N2Nzem9BZnJOa19qay1RcjQyT00zcnhlV1JiRXc3R1Q0blpyWWF4enI0TGZaV3N0Zm0yYUdhMW5uZ0taYUNvYVJocV9DZk8zWG00OS1pR1dUYVJBdEYwRmd2UGNfcDFhanlqMjRYbEh4eW9UOVRkampONldPSjlpLUxPck5XaG9wWmZoaG9KRURoa2I3TVNDREJwYW5hYTB3R1V4aTBQMnQ4cU9qcjB3WlZsRU1sN1FVaFZBRnh2eUd6T2dHSWVSN2ViTUxEU1hReUFDaFE?oc=5",
+   "data": "2026-12-31T21:44:07.000Z",
+   "temas": [
+    "quantica"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Adam Back recomenda P-521 e SHRINCS como plano de contingência resistente à computação quântica para o Bitcoin WEEX",
+   "coletadoEm": "2027-01-02T00:12:03.154Z"
+  },
+  {
+   "id": "c7f74bf06497",
+   "titulo": "As apostas na Bitcoin transição para o pós-quântico em junho de 2027 explodem",
+   "fonte": "Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGREdDQ4QVpxXzlVY2xIM1Rla3JFT19EVUMxS3BaMFh2VEFhRlRGUGVXaGJpeGJ0cVVQbG1yY0RFZVdCMlhsMkdRVjNPcXlCdWhWb3VJZThxeXQwakQtdVNhRnlSNEZMT1FzNzlBUHI3YVhOM3V5QlJEZHEtZURtQWEtcGg2ZUtkczRlRnFHZGRuSU9vLWZELUp0Zm9ja3FrVjRVakNJZnNoUFcwd1pmUHJn?oc=5",
+   "data": "2026-12-31T20:15:00.000Z",
+   "temas": [
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "As apostas na Bitcoin transição para o pós-quântico em junho de 2027 explodem Cointribune",
+   "coletadoEm": "2027-01-02T00:12:10.638Z"
   },
   {
    "id": "2be37af0f391",
@@ -488,6 +630,20 @@
    "edital": false,
    "resumo": "Claude aponta falha em criptografia pós-quântica ativovirtual.com.br",
    "coletadoEm": "2027-01-01T17:24:26.769Z"
+  },
+  {
+   "id": "e0ba57484bd0",
+   "titulo": "Bitcoin pós-quântico pode destravar institucionais",
+   "fonte": "ativovirtual.com.br",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYWRRNFNjYVVIYVBneUhMM2QtTm1RUzB2ZWRLaV9uTzZBQU9RZFdEcFlQZE5RT0YzcFJSV01NMnE3R2x6ekpiZTFvcmotUklwdmNYRlVjZ3NxQTRWdWVuUzJzS3JyRV8wLTVZXzBhbWxfMFpETzFXdWhKdm5EMHZqUUJweXlrQjdqU2JSdC1IM09Pejh6SVhFb3lIdFU1Zw?oc=5",
+   "data": "2026-12-30T08:00:00.000Z",
+   "temas": [
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "Bitcoin pós-quântico pode destravar institucionais ativovirtual.com.br",
+   "coletadoEm": "2027-01-02T00:12:10.638Z"
   },
   {
    "id": "868bc7b6571a",
@@ -2112,6 +2268,20 @@
    "coletadoEm": "2026-12-24T16:30:09.961Z"
   },
   {
+   "id": "ee3ab6f37653",
+   "titulo": "1 ETH para PQC - Ethereum para Post-Quantum Cat Cotação em tempo real",
+   "fonte": "Bleap",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fNEZaTHZKeVYtZXdsbXBiTHZvSHVFMFVIOWdQemlwWHMwMHJTcGZqUW0tdVNaOTZWWVYzWW96eFg2cWNaaTBOX1RrY2Y5Rlh4My1UWHJYVlRaWGNiWVhBa1E4TVRsbWdjaDFuTEtzU1ZfWl9V?oc=5",
+   "data": "2026-12-24T11:18:48.000Z",
+   "temas": [
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "1 ETH para PQC - Ethereum para Post-Quantum Cat Cotação em tempo real Bleap",
+   "coletadoEm": "2027-01-02T00:12:10.639Z"
+  },
+  {
    "id": "251546659f6e",
    "titulo": "A Era pós quântica já começou! Portugal está preparado?",
    "fonte": "ECO",
@@ -2166,6 +2336,20 @@
    "edital": false,
    "resumo": "1 XRP para PQC - Ripple para Post-Quantum Cat Cotação em tempo real Bleap",
    "coletadoEm": "2027-01-01T17:24:26.770Z"
+  },
+  {
+   "id": "34c1f9c4fa46",
+   "titulo": "WhatsApp, criptografia pós-quântica no Android e iPhone",
+   "fonte": "Meteora Web",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaFh5Z2FvY29EdE45a1RRYlZhemVXVWhrdDZyYkpVWHZBMjhOaHBndVpZSk5rSGxLSjQ5RmVFX1p0SXFfV3RTZkpibFZKN0RwX2pYY0tmOFh6cl9ybEFwOGtTREg3UmRNUnhLUjFBRWVoY252YW5ZYTVaN2VQQVhTaHpKM0pCUjVJNUxzQ0M2WlpCNUE?oc=5",
+   "data": "2026-12-24T08:00:00.000Z",
+   "temas": [
+    "seguranca"
+   ],
+   "orgs": [],
+   "edital": false,
+   "resumo": "WhatsApp, criptografia pós-quântica no Android e iPhone Meteora Web",
+   "coletadoEm": "2027-01-02T00:12:10.639Z"
   },
   {
    "id": "6ea34bc58841",
@@ -8505,199 +8689,6 @@
    "edital": false,
    "resumo": "Vietnã e Rússia promovem cooperação em pesquisa e desenvolvimento de tecnologia quântica. Vietnam.vn",
    "coletadoEm": "2026-12-12T02:29:01.917Z"
-  },
-  {
-   "id": "cbb8ac0c151e",
-   "titulo": "Google estima que 13 computadores quânticos poderiam quebrar bitcoin em 21 segundos",
-   "fonte": "BitNotícias",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOHEzOC1iSFNmWkl2RDJKT0w0bEJJRENXVFgtczZkU25uN2p3UktDVDZVLTN6bnU0V3dRdEJNVjlZZTdOVUozMWxhRTFXRDdrRFk3bUhMeWVKbVpXN1BOWjBIRnZZd2RIZm40T0JDZXJ2cThFRnpEX2JpSWZCNkkwQklHWDkxa1F2S3lJR2wySEdfWWZhbS1CVGMzaTVkU3Np?oc=5",
-   "data": "2026-12-11T18:30:00.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Google estima que 13 computadores quânticos poderiam quebrar bitcoin em 21 segundos BitNotícias",
-   "coletadoEm": "2026-12-12T09:56:35.541Z"
-  },
-  {
-   "id": "d3a9be101ea3",
-   "titulo": "Notícias de criptomoedas de hoje: Coinbase define data para a computação quântica, ETF de Bitcoin 3x despenca",
-   "fonte": "CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1emJ0QVptQnFHdDRuVUJUd1hCTjFjQnN0V3ZMb2ItU1R5ZVNPcloyMTRMdWY0NUlfVF82ZUh2SVBFQ2YyZ1NtSURMcEhtUF84Zm5DSHFSME96azJ3VVVLT3JZMHpOcTRYbUJ0RzZnV3dvU3lvbk9jT004Z1FIQjQ?oc=5",
-   "data": "2026-12-11T17:29:44.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Notícias de criptomoedas de hoje: Coinbase define data para a computação quântica, ETF de Bitcoin 3x despenca CoinMarketCap",
-   "coletadoEm": "2026-12-12T02:29:00.050Z"
-  },
-  {
-   "id": "904f2e62d05d",
-   "titulo": "Unicamp incentiva formação e pesquisa para Hub Nacional de Tecnologias Quânticas",
-   "fonte": "Jornal da Unicamp",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb0ZaeC1uRFJMODFZaEtvNlFFMmd0dzFpVk11OERzSklJckRPMzRrRFdwZlBoSzVVREFzMjhzZjJUS25BcjdpQXlTN1hUenpVUUFQa1VEdjFyUjZvaGVEdTZpbXU5OTlzLVVXbFJ5MW40X2VRX2YwNzZhV2N0QlRqWHdhdDU1SzR2WEZSS3JBNEprLVI2dUpXdnZiSDBmVl84ek5qdkh4TGJJQldreUlKcjlnaFhUV2V6cnZFOG4waHZ3UDI0Z2c?oc=5",
-   "data": "2026-12-11T16:16:16.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [
-    "ref-unicamp"
-   ],
-   "edital": false,
-   "resumo": "Unicamp incentiva formação e pesquisa para Hub Nacional de Tecnologias Quânticas Jornal da Unicamp",
-   "coletadoEm": "2026-12-12T02:29:01.916Z"
-  },
-  {
-   "id": "56b551dc0690",
-   "titulo": "Brasil vai investir R$ 60 milhões na criação de centro de pesquisa voltado a minerais críticos para a transição energética",
-   "fonte": "EMBRAPII",
-   "link": "https://embrapii.org.br/brasil-vai-investir-r-60-milhoes-na-criacao-de-centro-de-pesquisa-voltado-a-minerais-criticos-para-a-transicao-energetica/",
-   "data": "2026-12-11T15:34:53.000Z",
-   "temas": [
-    "pdi"
-   ],
-   "orgs": [
-    "ref-embrapii",
-    "ref-mcti"
-   ],
-   "edital": false,
-   "resumo": "Embrapii e MCTI lançam chamada para selecionar grupo de pesquisa para atuar em área estratégica à transição energética, mobilidade elétrica e descarbonização A Empresa Brasileira de Pesquisa e Inovação Industrial (Embrapii), em parceria com o Ministério da Ciência, Tecnologia e I",
-   "coletadoEm": "2026-12-12T02:29:30.711Z"
-  },
-  {
-   "id": "80dd2aea89ae",
-   "titulo": "Fsas Technologies debate em Lisboa preparação de Portugal para a era quântica",
-   "fonte": "Jornal Económico",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0EtejBac0pvUHFCa2FkUlQ1blNOWnZOYVlTeFZlNmExd1VDOWNtY3RfYWp3Vm94bGdVUy0zaXRyOGhPX3BYSXlab1VYd3pKZzlwTTFJQ1lKLVI2ZzVUS2xXdEc0NmI2akpRU0RuSGNsaldWcV9adG1KZ1JHOEdvOXZnWUxwSjlyeWtRYWFVcDhkclJ6bU1OS2dZS1ZwZk5SNmtsc2xrazlUWnRTSHZ2cjVSWUVfYV91QWpv?oc=5",
-   "data": "2026-12-11T15:18:52.000Z",
-   "temas": [
-    "saude",
-    "energia",
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Fsas Technologies debate em Lisboa preparação de Portugal para a era quântica Jornal Económico",
-   "coletadoEm": "2026-12-12T02:29:11.531Z"
-  },
-  {
-   "id": "dd8624052f9b",
-   "titulo": "Da universidade à indústria: Embrapii e IEL unem esforços para formar talentos em inovação",
-   "fonte": "EMBRAPII",
-   "link": "https://embrapii.org.br/da-universidade-a-industria-embrapii-e-iel-unem-esforcos-para-formar-talentos-em-inovacao/",
-   "data": "2026-12-11T15:13:33.000Z",
-   "temas": [
-    "pdi"
-   ],
-   "orgs": [
-    "ref-embrapii"
-   ],
-   "edital": false,
-   "resumo": "Parceria com o IEL levará pesquisadores para dentro das empresas, conectando a formação profissional ao desenvolvimento de novas tecnologias e aos desafios reais da indústria brasileira Preparar profissionais para uma indústria cada vez mais tecnológica é um dos desafios da educa",
-   "coletadoEm": "2026-12-12T02:29:30.712Z"
-  },
-  {
-   "id": "bb63a4c60247",
-   "titulo": "A tecnologia quântica pode permitir navegação sem GPS",
-   "fonte": "AERO Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTG9jN1Rud082ajhBajFxRWVSN0NKQi1FcWJhRGgxbVgtX1V1QXQ4MGU2RVBLZm8weXp4UlMzZy0tUHM0V1pzRHNPN1pqZEVfRldPMWgtT1lHejZGdTV4aExOazNQcXFKczBaY2FDODd0T1hxLXJHVEdMbUJxblNpdHJBLUF3OHdUNGfSAY8BQVVfeXFMUG5hQldRem0ySWxuTkpON1R0dmwtXzd2cUZNS1BkNXI5dmtNN1VaYzNXY28yUEpOZGkxSEdqcm15NFlObUZkajk5ZVdLUHpIa2gzNkgxZHB6UHBERmJSOGxocGx1S3NWNEJpRGxMUTBvcTRWU3Z2NkFIbV9PNmhDMExnVEd5UDlmZnR3S3FYbTA?oc=5",
-   "data": "2026-12-11T14:55:09.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "A tecnologia quântica pode permitir navegação sem GPS AERO Magazine",
-   "coletadoEm": "2026-12-12T02:29:01.917Z"
-  },
-  {
-   "id": "ca7e1c1d7603",
-   "titulo": "Embrapii amplia rede de inovação industrial com quatro novas unidades em áreas estratégicas para o país",
-   "fonte": "EMBRAPII",
-   "link": "https://embrapii.org.br/embrapii-amplia-rede-de-inovacao-industrial-com-quatro-novas-unidades-em-areas-estrategicas-para-o-pais/",
-   "data": "2026-12-11T14:45:07.000Z",
-   "temas": [
-    "pdi"
-   ],
-   "orgs": [
-    "ref-embrapii"
-   ],
-   "edital": false,
-   "resumo": "Instituições referência em alimentos, bioenergia, florestas plantadas e sistemas elétricos passam a apoiar empresas no desenvolvimento de tecnologias e novos produtos A rede de Unidades Embrapii passa a contar com quatro novas instituições credenciadas para atuar no desenvolvimen",
-   "coletadoEm": "2026-12-12T02:29:30.712Z"
-  },
-  {
-   "id": "5398aadeec09",
-   "titulo": "Swell: app de mensageria usa criptografia pós-quântica",
-   "fonte": "Mobile Time",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fTHozSmFackVxSHBLa25UV0N6Qk0tTTBaRlNCSjQtOENDamp6aWt5MEhkeHQ0OWNSUEpLRlJBdEltd0ZKMXdVeDFkblA2MGtlYWZqbG9ralM0U2p5VEVrUXV4VnhMempaN3FkTW1kS0pDRUtRZHc?oc=5",
-   "data": "2026-12-11T14:04:24.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Swell: app de mensageria usa criptografia pós-quântica Mobile Time",
-   "coletadoEm": "2026-12-20T15:15:31.157Z"
-  },
-  {
-   "id": "22001eacdb51",
-   "titulo": "Regulamentação de Hub de Tecnologias Quânticas avança em Campinas",
-   "fonte": "Folha de Valinhos",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOGxadWFtTG5SR00tYS1KbFpEZ3Jpd1dxbm1uam1FU3RXbWVEX2lmdUp1SnpFTnhGbHMydWpDeS0xLWlFUlR5WmFWVXRmakMxMjBiM2hDRk1fTFU0emMzN0gyRkdSZFhPektkWi1zVm5rSEpXbG5vN0VwNV9RcklrN2RfSVZEelFONnNid25uOHdVQThoWHpTdGd5d0ozdElyVWRFOUNWeEJsZGdMbDE0?oc=5",
-   "data": "2026-12-11T13:23:55.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Regulamentação de Hub de Tecnologias Quânticas avança em Campinas Folha de Valinhos",
-   "coletadoEm": "2026-12-14T00:54:51.058Z"
-  },
-  {
-   "id": "2165cb4b776f",
-   "titulo": "Zcash ativa assinaturas pós-quânticas em testnet",
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3VIbW9wSlBVVGJveWVXUTRaa29wQU1SYmlBRWlVSjBnZnYwRFZnSjJWaElrLXV3aC1BSzNQQUQ1Rl9lSUhlMFBwb2tqNGVfM0ViRW5OTzBjLURoSjZGd3dVOWIweFZoYkpKVzFta2RvakZYZGNnblpNcjcxbmNRbnhVTi1uUndRS3ZhcWthbFNyR3hneGlXYmt4b0ZKMmI2clVCOXBn?oc=5",
-   "data": "2026-12-11T13:17:00.000Z",
-   "temas": [
-    "energia"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Zcash ativa assinaturas pós-quânticas em testnet SpaceMoney",
-   "coletadoEm": "2026-12-12T09:56:48.921Z"
-  },
-  {
-   "id": "1cd346d5ad8d",
-   "titulo": "Co-fundador da Tezos propõe “chaves de resgate” de emergência em atualização pós-quântica",
-   "fonte": "Cointelegraph Brasil",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY2lpRG9JVDN0MUczOWNfTDJtaDN0ZmREUFI1Q1VnWmM4ZThHczY1Q1Q1NzhRRU5JT3VrdjBwWkQxcEZNU3pkaURRSTlON0t2aDcxcTBaTTVIamtUbkp1Y0JkdFEyekkxVnNhZWdRWlh0TnVycjhqYTZDZUVvN3VvX2xnb1AtUGdyQTFtak9tNDZybmZhVDJYa0R4amhvaDI3S3FUU2VJcw?oc=5",
-   "data": "2026-12-11T13:01:26.000Z",
-   "temas": [
-    "seguranca"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Co-fundador da Tezos propõe “chaves de resgate” de emergência em atualização pós-quântica Cointelegraph Brasil",
-   "coletadoEm": "2026-12-12T09:56:43.064Z"
-  },
-  {
-   "id": "e7a25a92359d",
-   "titulo": "Plano de endereços do Bitcoin resistentes à computação quântica: SHRINCS e P-521 explicados",
-   "fonte": "WEEX",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTE1xWllSc0JUeHAxT1c4dllNMEg1dG1FbmlheExpMmlQTnlKNGQ1N1Naclg5VTkybkt5YjhVTEZ3R2hLSU94TkY3cTNDZlY5Sy0tUlpZaExYajJ4SXNXOFVoVHBHOGI3U3RMUnJhdDVMemNpUXd0UWNyU3pjSmFuU1F6eFpzN21sVGRsMUxjQmJRQ2JuY0F2WWxYWEhLYzM2LTVZQThMV2FaZkFfVkI4S0xTaW9lS3IzUlY5SktYNHBOTVBjckE?oc=5",
-   "data": "2026-12-11T12:06:49.000Z",
-   "temas": [
-    "quantica"
-   ],
-   "orgs": [],
-   "edital": false,
-   "resumo": "Plano de endereços do Bitcoin resistentes à computação quântica: SHRINCS e P-521 explicados WEEX",
-   "coletadoEm": "2026-12-15T06:38:59.888Z"
   }
  ]
 }

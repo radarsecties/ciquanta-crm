@@ -834,41 +834,34 @@
    "buscaWebEm": "2026-11-25T02:47:55.618Z"
   },
   "ref-instituto-tecnologico-vale-itv": {
-   "verificadoEm": "2026-11-17T18:35:20.778Z",
+   "verificadoEm": "2027-01-02T00:12:42.596Z",
    "versao": 2,
    "status": "ok",
    "emails": [
     {
      "email": "itvds@itv.org",
      "papel": "Inovação e P&D",
-     "url": "https://www.itv.org/"
-    },
-    {
-     "email": "itvmi@itv.org",
-     "papel": "Inovação e P&D",
-     "url": "https://www.itv.org/comunicacao/itv-reforca-contribuicao-a-ciencia-e-inovacao-no-relatorio-pdi-2025-da-vale/"
+     "url": "https://www.itv.org/comunicacao/itv-conquista-1o-lugar-no-cbmina-2025-com-inovador-projeto-relacionado-a-fibra-optica-para-monitoramento-geotecnico-de-cavas-de-mina/"
     }
    ],
    "cnpj": "",
    "linkedin": ""
   },
   "ref-climatempo": {
-   "verificadoEm": "2026-11-17T18:35:21.821Z",
+   "verificadoEm": "2027-01-02T00:12:41.457Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/climatempo",
-   "buscaWebEm": "2026-12-10T07:55:48.393Z"
+   "linkedin": "https://www.linkedin.com/company/climatempo"
   },
   "ref-sao-martinho": {
-   "verificadoEm": "2026-11-17T18:35:26.304Z",
+   "verificadoEm": "2027-01-02T00:12:42.454Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/saomartinho",
-   "buscaWebEm": "2026-12-10T07:55:48.093Z"
+   "linkedin": "https://www.linkedin.com/company/saomartinho"
   },
   "ref-re-green": {
    "verificadoEm": "2026-12-21T18:58:28.410Z",
@@ -880,13 +873,13 @@
    "buscaWebEm": "2026-12-22T01:01:18.065Z"
   },
   "ref-inpe": {
-   "verificadoEm": "2026-11-17T18:35:27.356Z",
+   "verificadoEm": "2027-01-02T00:13:00.938Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
    "linkedin": "https://www.linkedin.com/company/inpe_2",
-   "buscaWebEm": "2026-11-19T18:18:28.787Z"
+   "buscaWebEm": "2027-01-02T00:14:19.342Z"
   },
   "ref-moss": {
    "verificadoEm": "2026-12-31T23:54:40.050Z",
@@ -898,25 +891,24 @@
    "linkedin": ""
   },
   "ref-cemaden": {
-   "verificadoEm": "2026-11-17T18:35:29.870Z",
+   "verificadoEm": "2027-01-02T00:12:41.749Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/cemaden",
-   "buscaWebEm": "2026-11-26T01:57:37.961Z"
+   "linkedin": "https://www.linkedin.com/company/cemaden"
   },
   "ref-eletrobras": {
-   "verificadoEm": "2026-11-17T18:35:31.487Z",
+   "verificadoEm": "2027-01-02T00:12:47.450Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "",
-   "buscaWebEm": "2026-11-19T18:18:28.848Z"
+   "linkedin": "https://www.linkedin.com/company/axia-energia",
+   "buscaWebEm": "2027-01-02T00:14:19.421Z"
   },
   "ref-inmet": {
-   "verificadoEm": "2026-11-17T18:35:35.250Z",
+   "verificadoEm": "2027-01-02T00:12:58.688Z",
    "versao": 2,
    "status": "ok",
    "emails": [
@@ -932,29 +924,28 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://linkedin.com/company/mapa-brasil",
-   "buscaWebEm": "2026-12-10T07:55:48.307Z"
+   "linkedin": "https://linkedin.com/company/mapa-brasil"
   },
   "ref-chesf": {
-   "verificadoEm": "2026-11-17T18:35:35.748Z",
+   "verificadoEm": "2027-01-02T00:12:48.906Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
    "linkedin": "https://www.linkedin.com/company/axia-energia",
-   "buscaWebEm": "2026-11-19T18:18:28.914Z"
+   "buscaWebEm": "2027-01-02T00:14:19.488Z"
   },
   "ref-ons": {
-   "verificadoEm": "2026-11-17T18:35:36.154Z",
+   "verificadoEm": "2027-01-02T00:12:46.445Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
    "linkedin": "https://www.linkedin.com/company/ons-operador-nacional-do-sistema-el",
-   "buscaWebEm": "2026-11-19T18:18:29.044Z"
+   "buscaWebEm": "2027-01-02T00:14:19.625Z"
   },
   "ref-mombak": {
-   "verificadoEm": "2026-11-17T18:35:36.714Z",
+   "verificadoEm": "2027-01-02T00:12:51.010Z",
    "versao": 2,
    "status": "ok",
    "emails": [
@@ -965,29 +956,27 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/mombak1",
-   "buscaWebEm": "2026-12-10T07:55:48.668Z"
+   "linkedin": "https://www.linkedin.com/company/mombak1"
   },
   "ref-neoenergia": {
-   "verificadoEm": "2026-11-17T18:35:43.529Z",
+   "verificadoEm": "2027-01-02T00:12:52.750Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
    "linkedin": "https://www.linkedin.com/company/neoenergia",
-   "buscaWebEm": "2026-11-20T00:56:20.361Z"
+   "buscaWebEm": "2027-01-02T00:14:19.760Z"
   },
   "ref-ambipar": {
-   "verificadoEm": "2026-11-17T18:35:45.468Z",
+   "verificadoEm": "2027-01-02T00:13:07.751Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/grupoambipar",
-   "buscaWebEm": "2026-12-10T07:55:48.486Z"
+   "linkedin": "https://www.linkedin.com/company/grupoambipar"
   },
   "ref-itaipu-binacional": {
-   "verificadoEm": "2026-11-17T18:35:48.161Z",
+   "verificadoEm": "2027-01-02T00:12:56.946Z",
    "versao": 2,
    "status": "ok",
    "emails": [
@@ -1004,19 +993,18 @@
    ],
    "cnpj": "",
    "linkedin": "https://www.linkedin.com/company/itaipu-binacional",
-   "buscaWebEm": "2026-11-19T18:18:29.107Z"
+   "buscaWebEm": "2027-01-02T00:14:19.687Z"
   },
   "ref-ccee": {
-   "verificadoEm": "2026-11-17T18:35:51.868Z",
+   "verificadoEm": "2027-01-02T00:13:12.388Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "03034433000156",
-   "linkedin": "https://pt.linkedin.com/company/c-mara-de-comercializa-o-de-energia-el-trica",
-   "buscaWebEm": "2026-11-26T01:57:38.133Z"
+   "linkedin": "https://pt.linkedin.com/company/c-mara-de-comercializa-o-de-energia-el-trica"
   },
   "ref-energisa": {
-   "verificadoEm": "2026-11-17T18:35:52.100Z",
+   "verificadoEm": "2027-01-02T00:13:03.108Z",
    "versao": 2,
    "status": "ok",
    "emails": [
@@ -1070,7 +1058,7 @@
    "buscaWebEm": "2026-12-31T23:55:09.226Z"
   },
   "ref-energisa-paraiba": {
-   "verificadoEm": "2026-11-17T18:35:52.921Z",
+   "verificadoEm": "2027-01-02T00:13:03.754Z",
    "versao": 2,
    "status": "ok",
    "emails": [
@@ -1114,40 +1102,40 @@
    "linkedin": "https://br.linkedin.com/company/energisa"
   },
   "ref-enel-brasil": {
-   "verificadoEm": "2026-11-17T18:35:59.830Z",
+   "verificadoEm": "2027-01-02T00:13:09.148Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
    "linkedin": "https://www.linkedin.com/company/enel-brasil",
-   "buscaWebEm": "2026-11-20T00:56:20.592Z"
+   "buscaWebEm": "2027-01-02T00:14:19.921Z"
   },
   "ref-cpfl-energia": {
-   "verificadoEm": "2026-11-17T18:36:00.220Z",
+   "verificadoEm": "2027-01-02T00:13:08.808Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
    "linkedin": "https://www.linkedin.com/company/cpfl",
-   "buscaWebEm": "2026-11-20T00:56:20.487Z"
+   "buscaWebEm": "2027-01-02T00:14:19.835Z"
   },
   "ref-cemig": {
-   "verificadoEm": "2026-11-17T18:36:02.074Z",
+   "verificadoEm": "2027-01-02T00:13:20.976Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-11-20T00:56:20.779Z"
+   "buscaWebEm": "2027-01-02T00:14:19.988Z"
   },
   "ref-copel": {
-   "verificadoEm": "2026-11-17T18:36:06.177Z",
+   "verificadoEm": "2027-01-02T00:13:12.866Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
    "linkedin": "https://br.linkedin.com/company/copel",
-   "buscaWebEm": "2026-11-20T00:56:20.872Z"
+   "buscaWebEm": "2027-01-02T00:14:20.056Z"
   },
   "ref-epe": {
    "verificadoEm": "2026-11-21T00:16:38.571Z",
@@ -1165,7 +1153,7 @@
    "buscaWebEm": "2026-11-26T01:57:38.056Z"
   },
   "ref-light": {
-   "verificadoEm": "2026-11-17T18:36:11.961Z",
+   "verificadoEm": "2027-01-02T00:13:13.888Z",
    "versao": 2,
    "status": "ok",
    "emails": [
@@ -1179,13 +1167,12 @@
    "linkedin": "https://www.linkedin.com/company/light"
   },
   "ref-engie-brasil": {
-   "verificadoEm": "2026-11-17T18:36:13.055Z",
+   "verificadoEm": "2027-01-02T00:13:11.625Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/engie-brasil",
-   "buscaWebEm": "2026-11-26T01:57:38.295Z"
+   "linkedin": "https://www.linkedin.com/company/engie-brasil"
   },
   "ref-auren-energia": {
    "verificadoEm": "2026-12-31T23:54:39.805Z",
@@ -1198,13 +1185,12 @@
    "buscaWebEm": "2026-12-31T23:55:09.617Z"
   },
   "ref-casa-dos-ventos": {
-   "verificadoEm": "2026-11-17T18:36:17.669Z",
+   "verificadoEm": "2027-01-02T00:13:13.037Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "http://linkedin.com/company/casa-dos-ventos-energias-renov-veis",
-   "buscaWebEm": "2026-12-11T09:27:30.878Z"
+   "linkedin": "http://linkedin.com/company/casa-dos-ventos-energias-renov-veis"
   },
   "ref-petrobras": {
    "verificadoEm": "2026-12-31T23:54:41.845Z",
@@ -1217,25 +1203,24 @@
    "buscaWebEm": "2026-12-31T23:55:09.152Z"
   },
   "ref-isa-energia-brasil": {
-   "verificadoEm": "2026-11-17T18:36:20.599Z",
+   "verificadoEm": "2027-01-02T00:13:21.451Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/isaenergiabrasil",
-   "buscaWebEm": "2026-11-26T01:57:38.452Z"
+   "linkedin": "https://www.linkedin.com/company/isaenergiabrasil"
   },
   "ref-shell-brasil": {
-   "verificadoEm": "2026-11-17T18:36:25.193Z",
+   "verificadoEm": "2027-01-02T00:13:19.399Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
    "linkedin": "",
-   "buscaWebEm": "2026-11-20T00:56:20.972Z"
+   "buscaWebEm": "2027-01-02T00:14:20.115Z"
   },
   "ref-cepel": {
-   "verificadoEm": "2026-11-17T18:36:28.682Z",
+   "verificadoEm": "2027-01-02T00:13:47.829Z",
    "versao": 2,
    "status": "ok",
    "emails": [
@@ -1247,16 +1232,15 @@
    ],
    "cnpj": "",
    "linkedin": "https://www.linkedin.com/company/cepel",
-   "buscaWebEm": "2026-11-19T18:18:28.976Z"
+   "buscaWebEm": "2027-01-02T00:14:19.552Z"
   },
   "ref-equinor-brasil": {
-   "verificadoEm": "2026-11-17T18:36:28.725Z",
+   "verificadoEm": "2027-01-02T00:13:18.062Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/equinor",
-   "buscaWebEm": "2026-11-20T00:56:21.057Z"
+   "linkedin": "https://www.linkedin.com/company/equinor"
   },
   "ref-taesa": {
    "verificadoEm": "2026-12-31T23:55:06.984Z",
@@ -1279,13 +1263,12 @@
    "buscaWebEm": "2026-12-31T23:55:09.696Z"
   },
   "ref-totalenergies-brasil": {
-   "verificadoEm": "2026-11-17T18:36:35.772Z",
+   "verificadoEm": "2027-01-02T00:13:22.172Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/totalenergies",
-   "buscaWebEm": "2026-11-20T00:56:21.150Z"
+   "linkedin": "https://www.linkedin.com/company/totalenergies"
   },
   "ref-acelen": {
    "verificadoEm": "2026-12-31T23:54:40.217Z",
@@ -1298,22 +1281,20 @@
    "buscaWebEm": "2026-12-31T23:55:09.775Z"
   },
   "ref-repsol-sinopec-brasil": {
-   "verificadoEm": "2026-11-17T18:36:38.460Z",
+   "verificadoEm": "2027-01-02T00:13:26.849Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/3007028",
-   "buscaWebEm": "2026-11-26T19:00:37.839Z"
+   "linkedin": "https://www.linkedin.com/company/3007028"
   },
   "ref-raizen": {
-   "verificadoEm": "2026-11-17T18:36:41.047Z",
+   "verificadoEm": "2027-01-02T00:13:26.592Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "33453598000123",
-   "linkedin": "https://www.linkedin.com/company/raizenoficial",
-   "buscaWebEm": "2026-11-26T19:00:38.139Z"
+   "linkedin": "https://www.linkedin.com/company/raizenoficial"
   },
   "ref-ibp-instituto-brasileiro-de-petroleo-e-g": {
    "verificadoEm": "2026-12-31T23:54:40.507Z",
@@ -1326,16 +1307,15 @@
    "buscaWebEm": "2026-12-31T23:55:09.850Z"
   },
   "ref-edp-brasil": {
-   "verificadoEm": "2026-11-17T18:36:45.779Z",
+   "verificadoEm": "2027-01-02T00:14:05.157Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "",
-   "buscaWebEm": "2026-11-26T01:57:38.217Z"
+   "linkedin": ""
   },
   "ref-galp-brasil": {
-   "verificadoEm": "2026-11-17T18:36:45.944Z",
+   "verificadoEm": "2027-01-02T00:13:32.857Z",
    "versao": 2,
    "status": "ok",
    "emails": [
@@ -1346,8 +1326,7 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/galp",
-   "buscaWebEm": "2026-11-26T19:00:37.773Z"
+   "linkedin": "https://www.linkedin.com/company/galp"
   },
   "ref-gerdau": {
    "verificadoEm": "2026-12-31T23:54:41.561Z",
@@ -1360,16 +1339,15 @@
    "buscaWebEm": "2026-12-31T23:55:09.925Z"
   },
   "ref-vibra-energia": {
-   "verificadoEm": "2026-11-17T18:36:50.249Z",
+   "verificadoEm": "2027-01-02T00:13:29.911Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/vibra-energia",
-   "buscaWebEm": "2026-12-11T09:27:30.959Z"
+   "linkedin": "https://www.linkedin.com/company/vibra-energia"
   },
   "ref-transpetro": {
-   "verificadoEm": "2026-11-17T18:36:50.646Z",
+   "verificadoEm": "2027-01-02T00:13:36.533Z",
    "versao": 2,
    "status": "ok",
    "emails": [
@@ -1380,17 +1358,15 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://br.linkedin.com/company/transpetro-petrobras-transporte",
-   "buscaWebEm": "2026-11-26T19:00:38.286Z"
+   "linkedin": "https://www.linkedin.com/company/transpetro-petrobras-transporte"
   },
   "ref-cbmm": {
-   "verificadoEm": "2026-11-17T18:36:53.562Z",
+   "verificadoEm": "2027-01-02T00:13:37.064Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/cbmm",
-   "buscaWebEm": "2026-11-20T00:56:21.334Z"
+   "linkedin": "https://www.linkedin.com/company/cbmm"
   },
   "ref-nexa-resources": {
    "verificadoEm": "2026-12-31T23:54:39.680Z",
@@ -1402,7 +1378,7 @@
    "linkedin": ""
   },
   "ref-vale": {
-   "verificadoEm": "2026-11-17T18:36:54.167Z",
+   "verificadoEm": "2027-01-02T00:13:39.191Z",
    "versao": 2,
    "status": "ok",
    "emails": [
@@ -1418,29 +1394,26 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/vale",
-   "buscaWebEm": "2026-11-20T00:56:21.242Z"
+   "linkedin": "https://www.linkedin.com/company/vale"
   },
   "ref-arcelormittal-brasil": {
-   "verificadoEm": "2026-11-17T18:36:55.336Z",
+   "verificadoEm": "2027-01-02T00:13:36.078Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://linkedin.com/company/arcelormittal-brasil",
-   "buscaWebEm": "2026-11-27T01:56:50.368Z"
+   "linkedin": "https://linkedin.com/company/arcelormittal-brasil"
   },
   "ref-unigel": {
-   "verificadoEm": "2026-11-17T18:36:59.620Z",
+   "verificadoEm": "2027-01-02T00:13:39.782Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/unigel",
-   "buscaWebEm": "2026-11-27T01:56:50.432Z"
+   "linkedin": "https://www.linkedin.com/company/unigel"
   },
   "ref-csn": {
-   "verificadoEm": "2026-11-17T18:37:00.948Z",
+   "verificadoEm": "2027-01-02T00:13:49.107Z",
    "versao": 2,
    "status": "ok",
    "emails": [
@@ -1479,7 +1452,7 @@
    "linkedin": "https://www.linkedin.com/company/companhiasiderurgicanacional"
   },
   "ref-alcoa-brasil": {
-   "verificadoEm": "2026-11-17T18:37:02.856Z",
+   "verificadoEm": "2027-01-02T00:13:44.138Z",
    "versao": 2,
    "status": "ok",
    "emails": [
@@ -1490,29 +1463,26 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "http://www.linkedin.com/company/alcoa",
-   "buscaWebEm": "2026-12-12T02:29:36.666Z"
+   "linkedin": "http://www.linkedin.com/company/alcoa"
   },
   "ref-dow-brasil": {
-   "verificadoEm": "2026-11-17T18:37:04.727Z",
+   "verificadoEm": "2027-01-02T00:13:44.258Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/2562",
-   "buscaWebEm": "2026-11-27T01:56:50.496Z"
+   "linkedin": "https://www.linkedin.com/company/2562"
   },
   "ref-grupo-boticario": {
-   "verificadoEm": "2026-11-17T18:37:07.129Z",
+   "verificadoEm": "2027-01-02T00:13:43.902Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "15026092529297",
-   "linkedin": "https://www.linkedin.com/company/grupo-boticario",
-   "buscaWebEm": "2026-11-27T01:56:50.621Z"
+   "linkedin": "https://www.linkedin.com/company/grupo-boticario"
   },
   "ref-suzano": {
-   "verificadoEm": "2026-11-17T18:37:08.537Z",
+   "verificadoEm": "2027-01-02T00:13:47.218Z",
    "versao": 2,
    "status": "ok",
    "emails": [
@@ -1528,8 +1498,7 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/suzano-international",
-   "buscaWebEm": "2026-11-20T17:49:54.168Z"
+   "linkedin": "https://www.linkedin.com/company/suzano-international"
   },
   "ref-weg": {
    "verificadoEm": "2026-12-31T23:54:40.341Z",
@@ -1542,31 +1511,28 @@
    "buscaWebEm": "2026-12-31T23:55:09.300Z"
   },
   "ref-usiminas": {
-   "verificadoEm": "2026-11-17T18:37:11.058Z",
+   "verificadoEm": "2027-01-02T00:13:58.310Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://br.linkedin.com/company/usiminas-s",
-   "buscaWebEm": "2026-11-27T01:56:50.285Z"
+   "linkedin": "https://br.linkedin.com/company/usiminas-s"
   },
   "ref-klabin": {
-   "verificadoEm": "2026-11-17T18:37:16.147Z",
+   "verificadoEm": "2027-01-02T00:13:53.885Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/klabin",
-   "buscaWebEm": "2026-11-27T01:56:50.682Z"
+   "linkedin": "https://www.linkedin.com/company/klabin"
   },
   "ref-natura": {
-   "verificadoEm": "2026-11-17T18:37:16.160Z",
+   "verificadoEm": "2027-01-02T00:14:01.520Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "",
-   "buscaWebEm": "2026-11-27T01:56:50.554Z"
+   "linkedin": ""
   },
   "ref-ambev": {
    "verificadoEm": "2026-12-31T23:54:40.581Z",
@@ -1588,16 +1554,15 @@
    "linkedin": ""
   },
   "ref-siemens-brasil": {
-   "verificadoEm": "2026-11-17T18:37:18.186Z",
+   "verificadoEm": "2027-01-02T00:13:53.784Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "",
-   "buscaWebEm": "2026-11-27T01:56:50.747Z"
+   "linkedin": ""
   },
   "ref-tupy": {
-   "verificadoEm": "2026-11-17T18:37:19.580Z",
+   "verificadoEm": "2027-01-02T00:13:59.171Z",
    "versao": 2,
    "status": "ok",
    "emails": [
@@ -1616,25 +1581,23 @@
    "linkedin": "https://www.linkedin.com/company/tupy"
   },
   "ref-grupo-moura": {
-   "verificadoEm": "2026-11-17T18:37:20.765Z",
+   "verificadoEm": "2027-01-02T00:13:57.721Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "09811654000170",
-   "linkedin": "https://www.linkedin.com/company/grupo-moura",
-   "buscaWebEm": "2026-11-27T01:56:50.866Z"
+   "linkedin": "https://www.linkedin.com/company/grupo-moura"
   },
   "ref-braskem": {
-   "verificadoEm": "2026-11-17T18:37:25.024Z",
+   "verificadoEm": "2027-01-02T00:14:06.500Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/braskem",
-   "buscaWebEm": "2026-11-20T00:56:21.435Z"
+   "linkedin": "https://www.linkedin.com/company/braskem"
   },
   "ref-romi": {
-   "verificadoEm": "2026-11-17T18:37:25.438Z",
+   "verificadoEm": "2027-01-02T00:14:05.872Z",
    "versao": 2,
    "status": "ok",
    "emails": [
@@ -1645,29 +1608,26 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/romi-sa",
-   "buscaWebEm": "2026-12-12T02:29:36.928Z"
+   "linkedin": "https://www.linkedin.com/company/romi-sa"
   },
   "ref-positivo-tecnologia": {
-   "verificadoEm": "2026-11-17T18:37:28.031Z",
+   "verificadoEm": "2027-01-02T00:14:01.764Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/25950",
-   "buscaWebEm": "2026-11-27T01:56:50.982Z"
+   "linkedin": "https://www.linkedin.com/company/25950"
   },
   "ref-samsung-brasil": {
-   "verificadoEm": "2026-11-17T18:37:28.186Z",
+   "verificadoEm": "2027-01-02T00:14:05.687Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "00280273000137",
-   "linkedin": "",
-   "buscaWebEm": "2026-11-20T17:49:54.362Z"
+   "linkedin": ""
   },
   "ref-ht-micron": {
-   "verificadoEm": "2026-11-17T18:37:42.299Z",
+   "verificadoEm": "2027-01-02T00:14:17.309Z",
    "versao": 2,
    "status": "ok",
    "emails": [
@@ -1678,17 +1638,15 @@
     }
    ],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/ht-micron-semicondutores-sa",
-   "buscaWebEm": "2026-11-20T17:49:54.299Z"
+   "linkedin": "https://www.linkedin.com/company/ht-micron-semicondutores-sa"
   },
   "ref-eneva": {
-   "verificadoEm": "2026-11-17T18:38:07.617Z",
+   "verificadoEm": "2027-01-02T00:14:14.942Z",
    "versao": 2,
    "status": "ok",
    "emails": [],
    "cnpj": "",
-   "linkedin": "https://www.linkedin.com/company/eneva",
-   "buscaWebEm": "2026-11-26T19:00:37.612Z"
+   "linkedin": "https://www.linkedin.com/company/eneva"
   },
   "ref-quati": {
    "emails": [],
@@ -4569,5 +4527,5 @@
    "buscaWebEm": "2026-12-23T23:31:44.610Z"
   }
  },
- "atualizadoEm": "2027-01-01T17:25:08.571Z"
+ "atualizadoEm": "2027-01-02T00:14:20.188Z"
 }
